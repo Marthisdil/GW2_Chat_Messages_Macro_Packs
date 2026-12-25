@@ -31,6 +31,7 @@ RULES = [
 
 _EMPTY = "_No response_"  # GitHub's text for a field left empty
 _LINK = re.compile(r"\[[^\n]*\]\((\S+)\)")
+_MAX_LINK = 1000
 _FILE = re.compile(r"https://github\.com/user-attachments/files/[0-9]{1,20}/[A-Za-z0-9._%()+-]{1,200}")
 _USE_THE_FORM = ("This isn't the form any more. Please use the form: open a new issue with \"Share a pack\", or put "
                  "the headings and the tick boxes back as they were.")
@@ -106,7 +107,7 @@ def _file_url(text: str) -> str:
         raise PackError("The pack's file is missing. Drag the .json file into the form.")
     if text.count("://") > 1 or "\n" in text:
         raise PackError("Please attach one file only. A pack is one export.")
-    link = _LINK.fullmatch(text)
+    link = _LINK.fullmatch(text) if len(text) <= _MAX_LINK else None  # a long text is slow to search
     url = link[1] if link else text
     if not _FILE.fullmatch(url):
         raise PackError("The file must be uploaded to the issue itself: drag the .json file into the form. A link to "

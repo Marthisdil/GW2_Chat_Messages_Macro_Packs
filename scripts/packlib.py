@@ -63,12 +63,8 @@ def clean_line(text: str, what: str, low: int, high: int) -> str:
 
 def clean_tags(text: str) -> list[str]:
     """The tags between the commas, in lower case, each once."""
-    tags = []
-    for part in text.lower().split(","):
-        if part.strip():
-            tag = clean_line(part, "tag", 1, MAX_TAG_LENGTH)
-            if tag not in tags:
-                tags.append(tag)
+    tags = list(dict.fromkeys(clean_line(part, "tag", 1, MAX_TAG_LENGTH)
+                              for part in text.lower().split(",") if part.strip()))
     if len(tags) > MAX_TAGS:
         raise PackError(f"Too many tags: {len(tags)}, at most {MAX_TAGS}.")
     return tags

@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: LGPL-3.0-only
 import re
+import time
 import unittest
 
 from support import ROOT, SAMPLES
@@ -78,6 +79,13 @@ class ShareFields(unittest.TestCase):
                 ("upload", "end.json")):
             with self.subTest(bad):
                 self.refused(changed(FILE, bad), why)
+
+    def test_crafted_values_take_no_time(self):  # an issue holds up to 65,536 characters
+        many_tags = ",".join(f"{number:x}" for number in range(13_000))
+        for old, new in ((FILE, "[" + "](" * 30_000), (FILE, "[](" * 20_000), ("Meta, Jade Sea, soo-won", many_tags)):
+            started = time.perf_counter()
+            self.refused(changed(old, new))
+            self.assertLess(time.perf_counter() - started, 0.5, new[:9])
 
     def test_choices_must_be_the_forms(self):
         self.refused(changed("\nMetas and world bosses\n", "\nMetas\n"), "Type")
