@@ -79,28 +79,35 @@ def _files_of(releases: list[dict], info: dict) -> list[dict]:
             for asset in release["assets"] if asset["name"] == name]
 
 
-def _check(api, packs: Path, commit: str, info: dict, data: bytes, assets: list[dict], known: set) -> None:
+def _check(api, packs: Path, commit: str, info: dict, data: bytes, assets: list[dict], known: dict) -> None:
     """A helper can change releases, and make one by hand: a release alone doesn't mean that a pack was approved."""
     digest = hashlib.sha256(data).hexdigest()
     if any((asset["digest"], asset["size"]) != (f"sha256:{digest}", len(data)) for asset in assets):
         raise PackError("The file in its release isn't the one on main.")
-    if (info["id"], info["version"], digest) not in known:
+    if known.get(info["id"]) != {**{field: info[field] for field in _KEPT}, "sha256": digest}:
         check_origin(api, packs / info["id"], info, commit)
 
 
-def _present(api) -> tuple[set, dict[int, str]]:
-    """What the website lists now, as (id, version, sha256), and its map names.
+def _present(api) -> tuple[dict[str, dict], dict[int, str]]:
+    """What the website says of each pack now, {id: fields}, and its map names.
 
-    It's deployed from main only, so what it lists was checked here before. Without it all is checked again.
+    It's deployed from main only, so what it says was checked here before. When it doesn't answer, the run
+    fails: to check all again could leave packs out, as an old approval may not count any more (a helper left).
     """
     address = urlsplit(website(api))
     try:
-        packs = json.loads(fetch(address.netloc, address.path + "packs.json", MAX_LIST))["packs"]
-        return ({(pack["id"], pack["version"], pack["sha256"]) for pack in packs},
+        data = fetch(address.netloc, address.path + "packs.json", MAX_LIST)
+    except ApiError as error:
+        if error.status != 404:
+            raise
+        return {}, {}  # the first time
+    try:
+        packs = json.loads(data)["packs"]
+        return ({pack["id"]: {field: pack[field] for field in (*_KEPT, "sha256")} for pack in packs},
                 _names_in([one for pack in packs for one in pack["maps"]]))
-    except (*_TROUBLE, KeyError, TypeError) as error:
-        print(for_log(f"Without the present list: {error!r}"))
-        return set(), {}
+    except (ValueError, RecursionError, KeyError, TypeError) as error:
+        print(for_log(f"The present list makes no sense: {error!r}"))
+        return {}, {}
 
 
 # --- What the lists say ------------------------------------------------------------------------

@@ -222,6 +222,33 @@ class WhatCounts(SiteCase):
         self.api.add_release("library-test-v2", ["library-test.json"], data=data)
         self.left_out("approv")
 
+    def test_what_it_says_about_a_listed_pack_is_approved_too(self):
+        self.publish()
+        self.build()
+        self.deploy()
+        path = "packs/library-test/info.json"
+        info = json.loads(self.api.files("main")[path])
+        for change in ({"official": True}, {"description": "Buy gold"}, {"name": "Other"}):
+            with self.subTest(change):
+                self.api.commit_to_main({path: dump({**info, **change})})  # with the same version and pack.json
+                self.left_out("pull request")
+        self.by_hand({path: dump({**info, "tags": ["better"]})})  # by the owner
+        self.assertEqual(self.build(), [])
+        self.assertEqual(self.read()["packs"][1]["tags"], ["better"])
+
+    def test_the_website_being_down_changes_nothing(self):
+        # An old approval may not count any more, so nothing is asked again because of a short outage.
+        self.publish()
+        self.build()
+        self.deploy()
+        self.api.permissions.clear()
+        before = (self.out / "packs.json").read_bytes()
+        for error in (ApiError(503, "made up"), TimeoutError("made up")):
+            with self.subTest(error), mock.patch("build_site.fetch", side_effect=error), \
+                    self.assertRaises(type(error)):
+                self.build()
+        self.assertEqual((self.out / "packs.json").read_bytes(), before)
+
     def test_a_website_that_makes_no_sense(self):
         self.publish()
         for data in (b"", b"[]", b"[" * 100_000, b"\xff", b'{"packs": 1}', b'{"packs": [1]}',
