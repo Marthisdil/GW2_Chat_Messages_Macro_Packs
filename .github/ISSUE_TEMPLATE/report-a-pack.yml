@@ -1,0 +1,29 @@
+name: Report a pack
+description: Something is wrong with a pack in the library, or it shouldn't be there.
+title: "[REPORT] "
+labels: ["report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for telling me. Use this for a mistake in a pack, a pack that breaks the rules, or
+        your own pack that you want taken down.
+
+        **Everyone can read this.** Leave out other players' names and anything private.
+
+  - type: input
+    id: pack
+    attributes:
+      label: Pack
+      description: The pack's id or name. The id is on the website, with the pack.
+      placeholder: end-of-dragons
+    validations:
+      required: true
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What's wrong?
+      description: Which chain or macro, what it says and what it should say, or why the pack shouldn't be in the library.
+    validations:
+      required: true

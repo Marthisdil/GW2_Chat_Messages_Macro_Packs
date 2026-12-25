@@ -1,0 +1,132 @@
+name: Share a pack
+description: Put your chains or macros into the pack library, for everyone who plays with Chat Messages.
+title: "[PACK] "
+labels: ["pack"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing a pack. You don't need git or any files but your export.
+
+        1. In the game, open the Chat Messages library and right-click a folder, chain or macro >
+           **Export** > **Save as a .json file**.
+        2. Click **Open exports folder** in the message that appears.
+        3. Fill in this form and drag the file into it.
+
+        **Everything here is public as soon as you send it, the file too**, also when the pack
+        isn't accepted. Hotkeys and link files are taken out before a pack is published; **notes
+        stay in**. Take out anything private first, above all other players' names.
+
+        A check answers in a comment within a few minutes. If something is wrong, edit this issue
+        and it checks again. Then I, or someone who helps me, read the pack before it's published.
+
+  - type: input
+    id: name
+    attributes:
+      label: Pack name
+      description: 3 to 60 characters. The folder in the game gets this name.
+      placeholder: "Dragon's End: fast run"
+    validations:
+      required: true
+
+  - type: input
+    id: description
+    attributes:
+      label: What is it for?
+      description: One or two sentences, at most 300 characters.
+      placeholder: Callouts for a fast Dragon's End, one chain from the camp to Soo-Won.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - Metas and world bosses
+        - Raids and strikes
+        - Fractals
+        - Dungeons
+        - WvW
+        - PvP
+        - Squad leading
+        - Guild
+        - Roleplay
+        - Fun and greetings
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      description: The language of the messages.
+      options:
+        - English
+        - German
+        - French
+        - Spanish
+        - Chinese
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: tags
+    attributes:
+      label: Tags
+      description: Words people may search for, with commas between them. At most 15, each at most 30 characters. Maps and names in the pack are found without tags.
+      placeholder: meta, jade sea, soo-won
+    validations:
+      required: false
+
+  - type: input
+    id: author
+    attributes:
+      label: Name to credit
+      description: Shown with the pack, at most 60 characters. It doesn't have to be your GitHub or account name.
+    validations:
+      required: true
+
+  - type: input
+    id: update_of
+    attributes:
+      label: New version of a pack
+      description: Only for a new version of a pack you shared before. Its id, which the website shows with the pack. Leave it empty for a new pack.
+      placeholder: dragons-end-fast-run
+    validations:
+      required: false
+
+  - type: upload
+    id: file
+    attributes:
+      label: The pack's file
+      description: One .json file exported by Chat Messages, at most 1 MB.
+    validations:
+      required: true
+      accept: ".json"
+
+  - type: checkboxes
+    id: translated
+    attributes:
+      label: Translation
+      description: Tick this if a program or an AI translated the messages. Players see a mark on the pack.
+      options:
+        - label: "The texts are machine-translated."
+
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you send it
+      description: |
+        [CC BY 4.0 in short](https://creativecommons.org/licenses/by/4.0/). ArenaNet's policies:
+        [macros](https://help.guildwars2.com/hc/en-us/articles/360013762153-Policy-Macros-and-Macro-Use) and
+        [the code of conduct](https://www.arena.net/en/legal/code-of-conduct).
+      options:
+        - label: "I made this pack, or I may share it."
+          required: true
+        - label: "I share it under CC BY 4.0: anyone may use, change and pass it on, and has to name me."
+          required: true
+        - label: "It follows ArenaNet's policies and holds no other player's name."
+          required: true
