@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A problem with the addon itself
+    url: https://github.com/Marthisdil/GW2_Chat_Messages/issues/new/choose
+    about: Something in Chat Messages went wrong, or you have an idea for it. This page is only for the packs.
