@@ -101,7 +101,7 @@ def apply(api, issue: int, folder: Path) -> None:
     pull = next((pull for pull in pulls if pull["state"] == "open"), None)
     errors, info = result["errors"], None
     if not errors:
-        main, fields = _Main(api), result["fields"]
+        main, fields = Main(api), result["fields"]
         try:
             earlier = _earlier(main, fields["update_of"], found["user"]["id"])
         except PackError as error:
@@ -181,7 +181,7 @@ def _with_fields(fields: dict, **more) -> dict:
     return {**{key: value for key, value in fields.items() if key != "update_of"}, **more}
 
 
-class _Main:
+class Main:
     """packs/ as it is on main now, and the commit that was."""
 
     def __init__(self, api):
@@ -189,11 +189,15 @@ class _Main:
         self.sha = api.get("git/ref/heads/main")["object"]["sha"]
         self.tree = api.get(f"git/commits/{self.sha}")["tree"]["sha"]
         self._packs = self._entries(self._entries(self.tree)["packs"])
-        self.retired = set(self._read(self._packs["retired.json"]))
+        self.retired = self._read(self._packs["retired.json"])  # {id: date}
         self.ids = {name for name in self._packs if valid_id(name)}
 
     def info(self, pack_id: str) -> dict:
-        return self._read(self._entries(self._packs[pack_id])["info.json"])
+        return self._read(self._entries(self.folder(pack_id))["info.json"])
+
+    def folder(self, pack_id: str) -> str:
+        """git's name for the pack's folder."""
+        return self._packs[pack_id]
 
     def _entries(self, sha: str) -> dict[str, str]:
         return folder_entries(self._api, sha)
@@ -214,7 +218,7 @@ def read_json(api, blob: str):
     return json.loads(base64.b64decode(api.get(f"git/blobs/{blob}")["content"]))
 
 
-def _earlier(main: _Main, pack_id: str, account: int) -> dict | None:
+def _earlier(main: Main, pack_id: str, account: int) -> dict | None:
     """info.json of the pack that gets a new version. A PackError is for the submitter."""
     if not pack_id:
         return None
@@ -231,12 +235,12 @@ def _earlier(main: _Main, pack_id: str, account: int) -> dict | None:
     return info
 
 
-def _info(fields: dict, issue: dict, earlier: dict | None, main: _Main) -> dict:
+def _info(fields: dict, issue: dict, earlier: dict | None, main: Main) -> dict:
     """The dates are the issue's, so that the same submission always gives the same file."""
     created = issue["created_at"]
     kept = {"id": earlier["id"], "version": earlier["version"] + 1, "added": earlier["added"],
             "official": earlier["official"]} if earlier else \
-        {"id": make_id(fields["name"], main.ids | main.retired, issue["number"]), "version": 1, "added": created,
+        {"id": make_id(fields["name"], main.ids | set(main.retired), issue["number"]), "version": 1, "added": created,
          "official": False}
     info = _with_fields(fields, **kept, updated=created,
                         submitter={"id": issue["user"]["id"], "name": issue["user"]["login"]})
@@ -251,23 +255,37 @@ def _branch(issue: int) -> str:
 
 
 def pulls_of(api, issue: int) -> list[dict]:
-    """The pull requests of this submission. A fork can have a branch of the same name."""
-    head = f"{api.repo.split('/')[0]}:{_branch(issue)}"
-    return [pull for pull in api.get_all("pulls", head=head, state="all")
-            if pull["head"]["ref"] == _branch(issue) and pull["base"]["ref"] == "main"
+    """The pull requests of this submission."""
+    return pulls_from(api, _branch(issue))
+
+
+def pulls_from(api, branch: str) -> list[dict]:
+    """The pull requests from this branch into main. A fork can have a branch of the same name."""
+    return [pull for pull in api.get_all("pulls", head=f"{api.repo.split('/')[0]}:{branch}", state="all")
+            if pull["head"]["ref"] == branch and pull["base"]["ref"] == "main"
             and (pull["head"]["repo"] or {}).get("full_name") == api.repo]
 
 
-def _head(api, issue: int) -> str | None:
+def head_of(api, branch: str) -> str | None:
     try:
-        return api.get(f"git/ref/heads/{_branch(issue)}")["object"]["sha"]
+        return api.get(f"git/ref/heads/{branch}")["object"]["sha"]
     except ApiError as error:
         if error.status != 404:
             raise
         return None
 
 
-def _commit(api, main: _Main, issue: int, info: dict, files: dict[str, str]) -> str:
+def commit_on_main(api, main: Main, branch: str, there: bool, tree: str, message: str) -> str:
+    """A new commit on main as it is, with this tree. The branch gets it, whatever it held before."""
+    made = api.send("POST", "git/commits", {"message": message, "tree": tree, "parents": [main.sha]})["sha"]
+    if there:
+        api.send("PATCH", f"git/refs/heads/{branch}", {"sha": made, "force": True})
+    else:
+        api.send("POST", "git/refs", {"ref": f"refs/heads/{branch}", "sha": made})
+    return made
+
+
+def _commit(api, main: Main, issue: int, info: dict, files: dict[str, str]) -> str:
     """The branch's commit with these files: the one that's there if it's just that, else a new one on main."""
     entries = [{"path": f"packs/{info['id']}/{name}", "mode": "100644", "type": "blob", "content": text}
                for name, text in files.items()]
@@ -275,20 +293,15 @@ def _commit(api, main: _Main, issue: int, info: dict, files: dict[str, str]) -> 
     def tree_on(tree):
         return api.send("POST", "git/trees", {"base_tree": tree, "tree": entries})["sha"]
 
-    head = _head(api, issue)
+    head = head_of(api, _branch(issue))
     if head:
         there = api.get(f"git/commits/{head}")
         parents = [parent["sha"] for parent in there["parents"]]
         if len(parents) == 1 and api.get(f"compare/main...{parents[0]}")["status"] in ("identical", "behind") \
                 and tree_on(api.get(f"git/commits/{parents[0]}")["tree"]["sha"]) == there["tree"]["sha"]:
             return head
-    made = api.send("POST", "git/commits", {"message": f"Add {info['id']}, version {info['version']}",
-                                            "tree": tree_on(main.tree), "parents": [main.sha]})["sha"]
-    if head:
-        api.send("PATCH", f"git/refs/heads/{_branch(issue)}", {"sha": made, "force": True})
-    else:
-        api.send("POST", "git/refs", {"ref": f"refs/heads/{_branch(issue)}", "sha": made})
-    return made
+    return commit_on_main(api, main, _branch(issue), head is not None, tree_on(main.tree),
+                          f"Add {info['id']}, version {info['version']}")
 
 
 # --- The texts: a player's words only through md_code, md_list and cut_md ---
@@ -351,7 +364,7 @@ def withdraw(api, issue: int) -> None:
     for pull in pulls:
         if pull["state"] == "open":
             api.send("PATCH", f"pulls/{pull['number']}", {"state": "closed"})
-    if _head(api, issue):
+    if head_of(api, _branch(issue)):
         api.send("DELETE", f"git/refs/heads/{_branch(issue)}", None)
 
 

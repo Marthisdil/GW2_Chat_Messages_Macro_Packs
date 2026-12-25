@@ -44,7 +44,11 @@ That comes later.
 
 Is there a mistake in a pack, or does one break the rules? Use the form
 [Report a pack](https://github.com/Marthisdil/GW2_Chat_Messages_Macro_Packs/issues/new?template=report-a-pack.yml).
-Use it too if you want your own pack taken down. Copies that players already imported stay with them.
+
+**To have your own pack taken down,** use the same form, from the GitHub account you sent the pack with.
+The pack is then no longer on the website and its downloads are deleted. That's final: its id is never
+used again. Two things stay: the copies that players already imported, and what this repository's history
+and your issue show.
 
 A problem with the addon itself goes to
 [the addon's own page](https://github.com/Marthisdil/GW2_Chat_Messages/issues/new/choose).

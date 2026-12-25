@@ -70,3 +70,19 @@ Reports come in as issues with the label `report`.
   version with the form.
 - **It breaks the rules above:** tell me. Only I can take a pack down, and that's final: its id is never
   used again, so a fixed one has to come back as a new pack.
+- **Its author wants it taken down:** tell me too.
+
+### Taking a pack down (only me)
+
+1. Does the author ask for it? Then the report has to come from the account that sent the pack: it's
+   under `submitter` in `packs/<id>/info.json`. If the name is another one, compare the number:
+   `https://api.github.com/users/<name>` shows it as `id`.
+2. **Actions > Take a pack down > Run workflow**, with the pack's id. After a minute there's a pull
+   request "Take down ...". It deletes the pack's folder and adds one line to `packs/retired.json`,
+   nothing else.
+3. Approve it and merge it. Publishing deletes the pack's releases and takes it off the website, within
+   a few minutes.
+4. Answer the report and close it. If a new version of the pack is still waiting, close its issue too.
+
+GitHub says that the pull request has a conflict? Then `main` changed in the meantime: run the workflow
+again with the same id, and approve it again.

@@ -82,8 +82,9 @@ class FakeApi:
         base = self._trees[self.commits[self.commits[self._head(pull)]["parents"][0]]["tree"]]
         changed = {path: data for path, data in self._trees[self.commits[self._head(pull)]["tree"]].items()
                    if base.get(path) != data}
-        assert all(before.get(path) == base.get(path) for path in changed), "a conflict"
-        self.commit_to_main(changed)
+        gone = set(base) - set(self._trees[self.commits[self._head(pull)]["tree"]])
+        assert all(before.get(path) == base.get(path) for path in {*changed, *gone}), "a conflict"
+        self.commit_to_main(changed, removed=gone)
         self._from[self.branches["main"]] = [number]
         pull.update(state="closed", merged_at="2026-12-25T14:00:00Z")
 
@@ -144,7 +145,7 @@ class FakeApi:
                 return commit and {"sha": sha, "tree": {"sha": commit["tree"]},
                                    "parents": [{"sha": parent} for parent in commit["parents"]]}
             case ["git", "trees", sha]:
-                return self._tree(sha)
+                return self._tree(sha, query.get("recursive"))
             case ["git", "blobs", sha]:
                 return {"encoding": "base64", "content": base64.encodebytes(self._blobs[sha]).decode()}
             case ["pulls"]:
@@ -174,8 +175,14 @@ class FakeApi:
             case ["POST", "git", "trees"]:
                 files = dict(self._trees[body["base_tree"]])
                 for entry in body["tree"]:
-                    assert set(entry) == {"path", "mode", "type", "content"} and entry["mode"] == "100644"
-                    files[entry["path"]] = entry["content"].encode()
+                    assert entry["mode"] == "100644" and entry["type"] == "blob"
+                    if "sha" in entry:  # without a file of that name GitHub refuses it
+                        assert set(entry) == {"path", "mode", "type", "sha"} and entry["sha"] is None
+                        self._refuse(entry["path"] not in files)
+                        del files[entry["path"]]
+                    else:
+                        assert set(entry) == {"path", "mode", "type", "content"}
+                        files[entry["path"]] = entry["content"].encode()
                 return {"sha": self._add_tree(files)}
             case ["POST", "git", "commits"]:
                 return {"sha": self._add_commit(body["tree"], body["parents"], body["message"])}
@@ -213,7 +220,7 @@ class FakeApi:
                 self.issues[int(number)].update(body)
                 return self.issues[int(number)]
             case ["POST", "pulls"]:
-                self._refuse(any(pull["branch"] == body["head"] and pull["state"] == "open"
+                self._refuse(any(pull["branch"] == body["head"] and pull["repo"] == self.repo and pull["state"] == "open"
                                  for pull in self.pulls.values()) or body["head"] not in self.branches)
                 number = 100 + len(self.pulls)
                 self.pulls[number] = {"number": number, "branch": body["head"], "base": body["base"], "state": "open",
@@ -290,9 +297,14 @@ class FakeApi:
             waiting += self.commits[one]["parents"]
         return found
 
-    def _tree(self, sha):
+    def _tree(self, sha, recursive=None):
         if sha not in self._trees:
             return None
+        if recursive:
+            folders = {path.rpartition("/")[0] for path in self._trees[sha] if "/" in path}
+            return {"truncated": False, "tree": [
+                *({"path": path, "type": "tree", "sha": "made up"} for path in folders),
+                *({"path": path, "type": "blob", "sha": _blob_sha(data)} for path, data in self._trees[sha].items())]}
         below = {}
         for path, data in self._trees[sha].items():
             first, _, rest = path.partition("/")
