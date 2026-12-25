@@ -2,11 +2,14 @@
 name: Tests
 
 # On every push but the bot's own branches, whose packs check-submission has checked already. A pull
-# request from this repository was tested by its push, so only one from a fork runs here again.
+# request from this repository was tested by its push, so only one from a fork runs here again. One that
+# only changes packs starts nothing: GitHub would hold the run back on each of the bot's pull requests
+# ("1 workflow awaiting approval") and call it failed after the merge.
 on:
   push:
     branches-ignore: ["submission-*", "take-down-*"]
   pull_request:
+    paths-ignore: ["packs/**"]
   workflow_dispatch:
 
 permissions: {}
