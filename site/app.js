@@ -35,7 +35,8 @@ const count = (number, one, many) => `${number.toLocaleString("en")} ${number ==
 const day = (date) => date.slice(0, 10);
 
 async function read(path) {
-  const answer = await fetch(path, { signal: AbortSignal.timeout(SECONDS * 1000) });
+  // Not from the browser's copy without asking: a new list with old messages would be wrong.
+  const answer = await fetch(path, { cache: "no-cache", signal: AbortSignal.timeout(SECONDS * 1000) });
   if (!answer.ok) throw new Error(`${path}: ${answer.status}`);
   return answer.json();
 }
@@ -197,7 +198,8 @@ function detailsOf(pack) {
       ...fact("Maps", pack.maps.map((map) => map.name || `map ${map.id}`).join(", ")),
       ...fact("Tags", pack.tags.join(", ")),
       ...fact("Version", `${pack.version}, from ${day(pack.updated)}`),
-      ...fact("Downloads", downloadsOf(pack, ratings).toLocaleString("en")), ...fact("Id", pack.id)),
+      ...fact("Downloads", `${downloadsOf(pack, ratings).toLocaleString("en")} (counted once a day)`),
+      ...fact("Id", pack.id)),
     messages,
   ];
 }
