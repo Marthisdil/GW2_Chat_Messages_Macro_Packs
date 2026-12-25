@@ -1,0 +1,119 @@
+# SPDX-License-Identifier: LGPL-3.0-only
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+from support import ROOT, SAMPLE, SAMPLES, chain, line, macro, pack
+from fake_api import FakeApi
+from local_server import LocalServer
+from github_api import ApiError
+from packlib import dump
+from submission import read
+
+FAKE = [sys.executable, str(ROOT / "tests" / "fake_pack_check.py")]
+GOOD = (SAMPLES / "issue_share.md").read_text(encoding="utf-8")
+PATH = "/user-attachments/files/123/end.json"
+
+
+class Read(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.out = Path(temp.name) / "out"
+        self.server, self.api = LocalServer(self), FakeApi()
+        self.api.add_issue(7, GOOD)
+        self.file(SAMPLE)
+
+    def file(self, value):
+        self.server.answers[PATH] = (200, {}, value if isinstance(value, bytes) else dump(value))
+
+    def read(self):
+        read(self.api, 7, FAKE, self.out)
+        result = json.loads((self.out / "result.json").read_bytes())
+        self.assertEqual(set(result), {"issue", "ok", "errors", "cleaned", "points", "fields"})
+        self.assertEqual((self.out / "pack.json").exists(), result["ok"])
+        self.assertEqual(result["ok"], not result["errors"])
+        return result
+
+    def test_a_good_one(self):
+        result = self.read()
+        self.assertEqual((result["issue"], result["ok"], result["errors"]), (7, True, []))
+        self.assertEqual(result["fields"]["name"], "Dragon's End: fast run")
+        self.assertNotIn("file_url", result["fields"])
+        self.assertEqual((self.out / "pack.json").read_bytes(), dump(SAMPLE))
+
+    def test_points_and_what_was_cleaned(self):
+        self.file({**pack(chains=[chain("Meta", macro("Hi", line("/dance")))]), "fake_cleaned": ["Hotkeys"],
+                   "fake_points": [{"kind": "advanced", "where": "Meta", "text": "x"}]})
+        result = self.read()
+        self.assertEqual([point["kind"] for point in result["points"]], ["advanced", "command"])
+        self.assertEqual(result["cleaned"], ["Hotkeys"])
+
+    def test_refused_by_pack_check(self):
+        self.file({"fake": "refuse"})
+        result = self.read()
+        self.assertEqual(len(result["errors"]), 1)
+        self.assertIn("Dragon's End: fast run: refused at format 2", result["errors"][0])
+        self.assertEqual(result["fields"]["type"], "metas")
+
+    def test_a_check_that_could_not_run_answers_nothing(self):
+        self.file({"fake": "crash"})
+        with self.assertRaisesRegex(RuntimeError, "made up"):
+            self.read()
+        self.assertFalse((self.out / "result.json").exists())
+
+    def test_not_the_form(self):
+        self.api.add_issue(7, "hello")
+        result = self.read()
+        self.assertIn("use the form", result["errors"][0])
+        self.assertEqual(result["fields"], {})
+        self.assertEqual(self.server.seen, [])
+
+    def test_an_issue_without_text(self):
+        self.api.add_issue(7, None)
+        self.assertFalse(self.read()["ok"])
+
+    def test_a_file_over_1_mb(self):
+        self.file(b" " * (1024 * 1024 + 1))
+        self.assertIn("too big", self.read()["errors"][0])
+
+    def test_a_file_that_is_gone(self):
+        self.server.answers.clear()
+        self.assertFalse(self.read()["ok"])
+
+    def test_github_being_down_answers_nothing(self):
+        self.server.answers[PATH] = (503, {}, b"")
+        with self.assertRaises(ApiError):
+            self.read()
+        self.assertFalse((self.out / "result.json").exists())
+
+    def test_too_many_names(self):
+        def names(size):  # {"library":["aaa..."]} is 16 bytes and the name
+            return pack([macro("é" * ((size - 16) // 2), line("Hi"))])
+        self.file(names(32 * 1024))
+        self.assertTrue(self.read()["ok"])
+        self.file(names(32 * 1024 + 2))
+        self.assertIn("names", self.read()["errors"][0])
+
+    def test_nothing_is_left_of_an_earlier_run(self):
+        self.read()
+        self.file({"fake": "refuse"})
+        self.assertFalse(self.read()["ok"])
+        self.file({"fake": "crash"})
+        with self.assertRaises(RuntimeError):
+            self.read()
+        self.assertEqual(list(self.out.iterdir()), [])
+
+    def test_only_an_open_submission(self):
+        for change in ({"labels": ["report"]}, {"state": "closed"}, {"pull_request": {}}):
+            with self.subTest(change):
+                self.api.add_issue(7, GOOD, **change)
+                with self.assertRaisesRegex(RuntimeError, "Issue 7"):
+                    self.read()
+        self.assertEqual(self.server.seen, [])
+
+
+if __name__ == "__main__":
+    unittest.main()
