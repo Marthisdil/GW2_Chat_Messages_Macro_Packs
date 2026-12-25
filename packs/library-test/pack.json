@@ -9,7 +9,7 @@
             "lines": [
               {
                 "channel": "say",
-                "message": "Hello, this is a test of the pack library"
+                "message": "Hello, this is version 2 of the test"
               }
             ],
             "name": "Hello",
@@ -23,7 +23,17 @@
               }
             ],
             "name": "Ready",
-            "note": "A note, to see that notes stay in.",
+            "type": "macro"
+          },
+          {
+            "lines": [
+              {
+                "channel": "squad",
+                "message": "Thanks everyone!",
+                "squad_broadcast": false
+              }
+            ],
+            "name": "Thanks",
             "type": "macro"
           }
         ],

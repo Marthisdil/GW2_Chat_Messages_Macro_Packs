@@ -1,16 +1,17 @@
 # `Library Test`
 
-`Two macros to try the pack library.`
+`Three macros to try a new version.`
 
-By `Marthisdil`. Other, English. Version 1.
+By `Marthisdil`. Other, English. Version 2.
 
 ## Library
 
 ```
 Folder: Library Test
   Macro: Hello
-    [Say] Hello, this is a test of the pack library
+    [Say] Hello, this is version 2 of the test
   Macro: Ready
-    Note: A note, to see that notes stay in.
     [Party] Ready? Then let's go!
+  Macro: Thanks
+    [Squad] Thanks everyone!
 ```
