@@ -5,7 +5,7 @@ from unittest import mock
 
 import support  # noqa: F401 (the path to scripts/)
 import github_api
-from github_api import Api, ApiError, download
+from github_api import Api, ApiError, Once, download, fetch
 from local_server import LocalServer
 from packlib import PackError
 
@@ -73,6 +73,24 @@ class TheApi(unittest.TestCase):
         self.assertIn("issues/7", str(caught.exception))
         self.assertNotIn("\n", str(caught.exception))
         self.assertNotIn("##[", str(caught.exception))
+
+    def test_once(self):
+        self.answer("issues/7", {"number": 7})
+        self.answer("issues?state=open&per_page=100&page=1", [1])
+        self.answer("issues?state=all&per_page=100&page=1", [1, 2])
+        once = Once(self.api)
+        for _ in range(2):
+            self.assertEqual(once.get("issues/7"), {"number": 7})
+            self.assertEqual(once.get_all("issues", state="open"), [1])
+            self.assertEqual(once.get_all("issues", state="all"), [1, 2])
+        self.assertEqual((len(self.server.seen), once.repo), (3, "some-player/packs"))
+
+    def test_once_asks_again_after_an_error(self):
+        once = Once(self.api)
+        with self.assertRaises(ApiError):
+            once.get("issues/7")
+        self.answer("issues/7", 7)
+        self.assertEqual(once.get("issues/7"), 7)
 
     def test_the_token_never_follows_a_redirect(self):
         self.server.answers["/repos/some-player/packs/issues/7"] = to(STORE + "/x")
@@ -167,6 +185,33 @@ class Download(unittest.TestCase):
             with self.assertRaises(TimeoutError):
                 download(URL, 10)
         self.assertLessEqual(now[0], 40)
+
+
+class Fetch(unittest.TestCase):
+    """A file of a website that isn't GitHub's API."""
+
+    def setUp(self):
+        self.server = LocalServer(self)
+
+    def test_it(self):
+        for status in (200, 206):  # 206 is the maps' answer when some ids don't exist
+            self.server.answers["/x?ids=1,2"] = (status, {}, b"[]")
+            self.assertEqual(fetch("example.org", "/x?ids=1,2", 2), b"[]")
+        method, host, _, headers, _ = self.server.seen[0]
+        self.assertEqual((method, host), ("GET", "example.org"))
+        self.assertNotIn("Authorization", headers)
+
+    def test_no_answer_that_counts(self):
+        for answer in ((404, {}, b""), (500, {}, b""), to("https://example.org/y")):
+            self.server.answers["/x"] = answer
+            with self.subTest(answer), self.assertRaises(ApiError):
+                fetch("example.org", "/x", 9)
+        self.assertEqual(len(self.server.seen), 3)
+
+    def test_too_big(self):
+        self.server.answers["/x"] = (200, {}, b"123")
+        with self.assertRaises(PackError):
+            fetch("example.org", "/x", 2)
 
 
 if __name__ == "__main__":

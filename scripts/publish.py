@@ -23,7 +23,7 @@ from pathlib import Path
 from approval import approved, submission_of
 from check_packs import ROOT, for_log, load_pin, read_info, run_check
 from contents import contents_md, md_code
-from github_api import Api, ApiError
+from github_api import Api, ApiError, Once
 from packlib import LANGUAGES, TYPES, PackError, valid_id
 from submission import BOT_ID, LABEL, folder_entries, post_comment, pulls_of, read_json
 
@@ -45,27 +45,27 @@ def website(api, pack_id: str = "") -> str:
 
 # --- What's there ------------------------------------------------------------------------------
 
-def _versions(releases: list[dict]) -> dict[str, set[int]]:
+def versions_of(releases: list[dict]) -> dict[str, set[int]]:
     """The published versions of each pack. A draft, or a release without its file, isn't one."""
     found = {}
     for release in releases:
-        pack_id, version = _split(release["tag_name"])
-        if pack_id and _is_whole(release, pack_id):
+        pack_id, version = split_tag(release["tag_name"])
+        if pack_id and is_whole(release, pack_id):
             found.setdefault(pack_id, set()).add(version)
     return found
 
 
-def _split(tag: str) -> tuple[str, int]:
+def split_tag(tag: str) -> tuple[str, int]:
     match = _TAG.fullmatch(tag)
     return (match[1], int(match[2])) if match and valid_id(match[1]) else ("", 0)
 
 
-def _is_whole(release: dict, pack_id: str) -> bool:
+def is_whole(release: dict, pack_id: str) -> bool:
     return not release["draft"] and any(asset["name"] == f"{pack_id}.json" and asset["state"] == "uploaded"
                                         for asset in release["assets"])
 
 
-def _retired(packs: Path) -> set[str]:
+def retired(packs: Path) -> set[str]:
     return set(json.loads((packs / "retired.json").read_bytes()))
 
 
@@ -73,7 +73,7 @@ def _retired(packs: Path) -> set[str]:
 
 def waiting(api, packs: Path) -> list[str]:
     """The folders whose version isn't published, and those that nobody can tell it of."""
-    return _waiting(packs, _versions(api.get_all("releases")))
+    return _waiting(packs, versions_of(api.get_all("releases")))
 
 
 def _waiting(packs: Path, versions: dict[str, set[int]]) -> list[str]:
@@ -95,15 +95,16 @@ def verify(api, packs: Path, commit: str, command: list[str]) -> dict:
 
     Only what's wrong with a pack refuses it. When GitHub or PackCheck has a problem, the run fails.
     """
-    versions, result = _versions(api.get_all("releases")), {"good": [], "refused": []}
+    api = Once(api)
+    versions, result = versions_of(api.get_all("releases")), {"good": [], "refused": []}
     for name in _waiting(packs, versions):
         version = None
         try:
             info = read_info(packs / name)
             version = info["version"]
-            _check_version(info, versions.get(name, set()), _retired(packs))
+            _check_version(info, versions.get(name, set()), retired(packs))
             _check_files(packs / name, info, command)
-            _check_origin(api, packs / name, info, commit)
+            check_origin(api, packs / name, info, commit)
         except PackError as error:
             result["refused"].append({"folder": name, "version": version, "why": str(error)[:MAX_WHY]})
         else:
@@ -132,7 +133,7 @@ def _check_files(folder: Path, info: dict, command: list[str]) -> None:
         raise PackError("contents.md doesn't say what's in the pack.")
 
 
-def _check_origin(api, folder: Path, info: dict, commit: str) -> None:
+def check_origin(api, folder: Path, info: dict, commit: str) -> None:
     """The pack came with an approved pull request, and is still what was approved."""
     newest = api.get("commits", path=f"packs/{folder.name}", sha=commit, per_page=1)
     pulls = [pull for one in newest for pull in api.get_all(f"commits/{one['sha']}/pulls")
@@ -183,12 +184,12 @@ def release(api, packs: Path, commit: str, result: dict) -> None:
     """Takes only ids and versions from the result. Everything else is read from main again."""
     _check_result(packs, result)
     releases = api.get_all("releases")  # with the drafts, which only this job can see
-    for pack_id in sorted(_retired(packs)):
-        for tag in sorted({one["tag_name"] for one in releases if _split(one["tag_name"])[0] == pack_id}):
+    for pack_id in sorted(retired(packs)):
+        for tag in sorted({one["tag_name"] for one in releases if split_tag(one["tag_name"])[0] == pack_id}):
             _delete(api, tag, releases)
     if result["refused"]:
         _report(api, result["refused"])
-    versions, failed = _versions(releases), []
+    versions, failed = versions_of(releases), []
     for one in result["good"]:
         if one["version"] in versions.get(one["id"], ()):
             continue

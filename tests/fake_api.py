@@ -87,9 +87,12 @@ class FakeApi:
         self._from[self.branches["main"]] = [number]
         pull.update(state="closed", merged_at="2026-12-25T14:00:00Z")
 
-    def add_release(self, tag, assets=(), draft=False):
+    def add_release(self, tag, assets=(), draft=False, data=b"", downloads=0):
+        """data is what's in its files."""
+        file = {"state": "uploaded", "size": len(data), "digest": "sha256:" + hashlib.sha256(data).hexdigest(),
+                "download_count": downloads}
         release = {"id": 1 + max([one["id"] for one in self.releases], default=0), "tag_name": tag, "draft": draft,
-                   "assets": [{"name": name, "state": "uploaded"} for name in assets]}
+                   "assets": [{"name": name, **file} for name in assets]}
         self.releases.append(release)
         if not draft:
             self.tags.add(tag)
