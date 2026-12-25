@@ -32,7 +32,7 @@ _LIKE_A_VERSION = re.compile(r"-v[0-9]+\Z")  # a release is called <id>-v<versio
 _WINDOWS = re.compile(r"con|prn|aux|nul|(com|lpt)[1-9]")  # no folder can have such a name
 _DATE = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z")
 _ACCOUNT = re.compile(r"[A-Za-z0-9_-]{1,39}")
-_HIDDEN = ("Cc", "Cf", "Cs", "Co")
+_HIDDEN = ("Cc", "Cf", "Cs", "Co", "Zl", "Zp")
 
 
 class PackError(Exception):
@@ -42,7 +42,7 @@ class PackError(Exception):
 # --- Texts -------------------------------------------------------------------------------------
 
 def is_hidden(char: str) -> bool:
-    """Control, direction-changing, invisible and private characters."""
+    """Control, direction-changing, invisible and private characters, and Unicode's line breaks."""
     return unicodedata.category(char) in _HIDDEN
 
 
