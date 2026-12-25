@@ -19,7 +19,8 @@ def check(request, out):
         print("PackCheck couldn't run: made up", file=sys.stderr)
         return 2
     errors = [f"{asked['name']}: refused at format {asked['max_format']}\n::error::x ##[error]"]
-    result = {"ok": how != "refuse", "errors": errors if how == "refuse" else [], "cleaned": [], "points": []}
+    result = {"ok": how != "refuse", "errors": errors if how == "refuse" else [], "cleaned": pack.get("fake_cleaned", []),
+              "points": pack.get("fake_points", [])}
     Path(out, "result.json").write_text(json.dumps(result), encoding="utf-8")
     if how == "refuse":
         return 1

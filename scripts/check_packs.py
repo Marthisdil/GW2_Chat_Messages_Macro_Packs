@@ -56,16 +56,23 @@ def _read_info(folder: Path) -> dict:
 
 
 def _check_pack(command: list[str], pack: Path, name: str, max_format: int) -> list[str]:
+    data = pack.read_bytes()
+    result, made = run_check(command, data, name, max_format)
+    if made is None:
+        return result["errors"]
+    return [] if made == data else ["pack.json isn't the file PackCheck makes of it"]
+
+
+def run_check(command: list[str], data: bytes, name: str, max_format: int) -> tuple[dict, bytes | None]:
+    """PackCheck's result for a file, and the pack it makes of it: None when it's refused."""
     with tempfile.TemporaryDirectory() as temp:
         out = Path(temp)
-        request = out / "request.json"
-        request.write_text(json.dumps({"pack": str(pack.resolve()), "name": name, "max_format": max_format}),
-                           encoding="utf-8")
-        if _run(command, "check", str(request), str(out)).returncode:
-            return json.loads((out / "result.json").read_bytes())["errors"]
-        if (out / "pack.json").read_bytes() != pack.read_bytes():
-            return ["pack.json isn't the file PackCheck makes of it"]
-    return []
+        request, sent = out / "request.json", out / "sent.json"
+        sent.write_bytes(data)
+        request.write_text(json.dumps({"pack": str(sent), "name": name, "max_format": max_format}), encoding="utf-8")
+        refused = _run(command, "check", str(request), str(out)).returncode
+        result = json.loads((out / "result.json").read_bytes())
+        return result, None if refused else (out / "pack.json").read_bytes()
 
 
 def _run(command: list[str], *arguments: str) -> subprocess.CompletedProcess:
