@@ -388,6 +388,15 @@ class StrangersTexts(Case):
         self.apply(8, errors=["\u3164" * 1000] * 51)
         self.assertLessEqual(len(self.comment(8)), 60_000)
 
+    def test_hidden_characters_cannot_bury_a_point(self):
+        kinds = ("web", "account", "command", "broadcast", "hidden", "note", "characters", "advanced", "recipient", "more")
+        for hidden in ("\u3164", "\U000e0061", "\u3164`"):
+            with self.subTest(hidden):
+                self.apply(points=[{"kind": kind, "where": hidden * 300, "text": f"{kind}.example" + hidden * 300}
+                                   for kind in kinds])
+                for kind in kinds:
+                    self.assertIn(f"{kind}.example", self.api.pulls[100]["body"])
+
     def test_a_short_pack_is_not_cut(self):
         self.apply()
         self.assertNotIn("only the start", self.api.pulls[100]["body"])

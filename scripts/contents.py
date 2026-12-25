@@ -128,13 +128,18 @@ def points_md(found: list[dict], room: int) -> str:
     parts = []
     for kind, some in kinds.items():
         title = f"**{_KIND_TITLES.get(kind) or md_code(kind)}**"
-        lines = [": ".join(md_code(_short(text)) for text in (point["where"], point["text"]) if text) for point in some]
+        lines = [_point_md(point["where"], point["text"]) for point in some]
         parts.append(f"{title}\n\n{md_list(lines, room // len(kinds) - len(title) - 4)}")
     return "\n\n".join(parts)
 
 
-def _short(text: str) -> str:
-    return text if len(text) <= 250 else text[:250] + "..."
+def _point_md(where: str, text: str) -> str:
+    """At most 2,800 characters, though a hidden one takes up to 9. The place is the less important part."""
+    return ": ".join(md_code(part) for part in (_short(_shown(where), 150), _short(text, 250)) if part)
+
+
+def _short(text: str, length: int) -> str:
+    return text if len(text) <= length else text[:length] + "..."
 
 
 def _with_paths(pack: dict):

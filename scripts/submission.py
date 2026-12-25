@@ -292,7 +292,7 @@ def _pull_text(api, issue: int, info: dict, result: dict, contents: str) -> str:
     if info["machine_translated"]:
         parts.append("The texts are machine-translated.")
     parts += _cleaned(result["cleaned"])
-    stands_out = points_md(result["points"], 25_000) or "Nothing stands out. Please read it all the same."
+    stands_out = points_md(result["points"], 30_000) or "Nothing stands out. Please read it all the same."
     parts += ["## To look at", stands_out, "## The pack"]
     text = "\n\n".join(parts) + "\n\n"
     whole = f"https://github.com/{api.repo}/blob/{_branch(issue)}/packs/{info['id']}/contents.md"
