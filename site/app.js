@@ -197,7 +197,8 @@ function detailsOf(pack) {
       ...fact("Maps", pack.maps.map((map) => map.name || `map ${map.id}`).join(", ")),
       ...fact("Tags", pack.tags.join(", ")),
       ...fact("Version", `${pack.version}, from ${day(pack.updated)}`),
-      ...fact("Downloads", downloadsOf(pack, ratings).toLocaleString("en")), ...fact("Id", pack.id)),
+      ...fact("Downloads", `${downloadsOf(pack, ratings).toLocaleString("en")} (counted once a day)`),
+      ...fact("Id", pack.id)),
     messages,
   ];
 }
