@@ -129,6 +129,50 @@ class Again(ImportCase):
                          ("Better words.", 1, "2026-12-26T09:00:00Z"))
         self.assertIn("Better words.", (self.packs / "two-maps" / "contents.md").read_text(encoding="utf-8"))
 
+    def stop_at(self, name):
+        """An import that can't write this file, for example because another program has it open."""
+        real = Path.write_bytes
+
+        def write(path, data):
+            if path.name == name:
+                raise PermissionError("made up")
+            return real(path, data)
+        with mock.patch.object(Path, "write_bytes", write), self.assertRaises(PermissionError):
+            self.run_import(LATER)
+
+    def whole(self, pack_id, text):
+        made, folder = self.info(pack_id), self.packs / pack_id
+        data = json.loads((folder / "pack.json").read_bytes())
+        self.assertIn(text, (folder / "contents.md").read_text(encoding="utf-8"))
+        self.assertEqual((folder / "contents.md").read_bytes(), contents_md(made, data).encode())
+        return made["version"]
+
+    def test_the_next_run_finishes_one_that_stopped(self):
+        for number, name in enumerate(("contents.md", "info.json", "pack.json")):
+            with self.subTest(name):
+                before = self.info("two-maps")["version"]
+                self.add("en", "two-maps", callouts("Two Maps", f"Form up at gate {number}"))
+                self.stop_at(name)
+                self.run_import(LATER)
+                self.assertGreater(self.whole("two-maps", f"gate {number}"), before)
+
+    def test_the_next_run_finishes_a_new_pack(self):
+        ABOUT["new-map"] = ("Callouts for a new map.", "a boss")
+        self.add("en", "new-map", callouts("New Map"))
+        for name in ("contents.md", "info.json", "pack.json"):
+            with self.subTest(name):
+                self.stop_at(name)
+        self.assertEqual(self.run_import(LATER), ["new-map: version 1"])
+        self.assertEqual(self.whole("new-map", "Form up"), 1)
+
+    def test_the_next_run_finishes_another_description(self):
+        ABOUT["two-maps"] = ("Better words.", "first boss")
+        for name in ("contents.md", "info.json"):
+            with self.subTest(name):
+                self.stop_at(name)
+        self.run_import(LATER)
+        self.assertEqual(self.whole("two-maps", "Better words."), 1)
+
 
 class Refused(ImportCase):
     def test_one_bad_pack_stops_them_all(self):

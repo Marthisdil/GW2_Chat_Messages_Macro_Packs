@@ -86,9 +86,10 @@ def import_packs(command: list[str], source: Path, packs: Path, max_format: int,
         if what:
             folder = packs / info["id"]
             folder.mkdir(exist_ok=True)
-            (folder / "pack.json").write_bytes(data)
-            (folder / "info.json").write_bytes(dump(info))
+            # In this order the next run sees that one which stopped here isn't finished: pack.json still differs.
             (folder / "contents.md").write_bytes(contents_md(info, json.loads(data)).encode())
+            (folder / "info.json").write_bytes(dump(info))
+            (folder / "pack.json").write_bytes(data)
             changed.append(f"{info['id']}: {what}")
     return changed
 
@@ -130,7 +131,7 @@ def _made(command: list[str], file: Path, pack: str, language: str, packs: Path,
             "tags": clean_tags(tags), "author": "Chat Messages", "submitter": {"id": OWNER_ID, "name": "Marthisdil"},
             "version": 1, "added": date, "updated": date, "official": True, "machine_translated": language != "en"}
     what = "version 1"
-    if (packs / pack_id).exists():
+    if (packs / pack_id / "pack.json").exists():  # it's written last, so without it the pack is still new
         old = read_info(packs / pack_id)
         if not old["official"]:
             raise PackError(f"{pack_id}: a player's pack has this id.")
