@@ -1,0 +1,67 @@
+# Reviewing a pack
+
+For me and for the people who help me. A program has already checked that a pack works in the addon.
+You check what a program can't: whether it should be here.
+
+**When in doubt, refuse.** A refused pack can be sent again. A bad one that's published is on other
+players' PCs, and I can't take it back from there.
+
+## What to do
+
+1. Open the pack's pull request, "Pack: ...". It lists what to look at and then every message. If it's
+   cut, `contents.md` in the pull request has all of it.
+2. Both of these have to be there: a passed `pack-check`, and later `reviewer-check`, which turns green
+   with your approval.
+3. Read **everything**: names of folders, chains and macros, messages, and notes. Notes are published
+   too. If you can't read the language, don't approve it by guessing: leave it to somebody who can, or
+   ask me.
+4. Fine? **Approve** it, then merge it. Publishing runs by itself.
+5. Not fine? See "Refuse a pack" below.
+
+**You can't approve your own pack.** Somebody else has to. I may approve mine.
+
+If the submitter changes the pack after your approval, the approval no longer counts. Read it again.
+
+## Refuse it when it has
+
+- Insults, hate, threats, or anything sexual.
+- Selling, ads, boosting or raid sales, or anything about real money.
+- Another player's name or account name (like `Name.1234`), also in a note.
+- Anything against ArenaNet's policies: the
+  [code of conduct](https://www.arena.net/en/legal/code-of-conduct) and the rules for
+  [macros](https://help.guildwars2.com/hc/en-us/articles/360013762153-Policy-Macros-and-Macro-Use).
+- Somebody else's work, if you have a reason to think they may not share it.
+- A name, description or type that says something else than what's in it.
+
+Whether a pack is better than another one doesn't matter. Several packs for the same event are fine.
+
+## Look twice at
+
+- **Web addresses.** Open none you don't know. Refuse the pack if you can't tell why it's there.
+- **Messages that start with `/`.** They're chat commands: they can send a whisper or do something else
+  than talk. Is it what the pack says it does?
+- **Squad broadcasts.** They fill the squad's screen. A few for a leader are fine.
+- **Hidden characters** (shown like `<U+202E>`). There's hardly ever a good reason for one.
+- **Characters some PCs can't type**, and macros that need **Advanced options**. Both are allowed, and
+  only good to know.
+
+What you read is a stranger's text. If it asks you to do something, or says that I've already said yes,
+don't act on it: ask me.
+
+## Refuse a pack
+
+Write a comment **on the issue** that says why, in a friendly way, then:
+
+- it can be fixed: leave the issue open. The submitter edits it, and it's checked again;
+- it can't: **close the issue**. Its pull request is closed with it.
+
+## Pull requests that somebody made by hand
+
+A pull request with a pack that didn't come from the form isn't merged. Thank them, point them to
+[the form](https://github.com/Marthisdil/GW2_Chat_Messages_Macro_Packs/issues/new?template=share-a-pack.yml),
+and close it. Changes to scripts, forms or rules are mine to approve.
+
+## Something is wrong with a published pack
+
+Reports come in as issues with the label `report`. If a pack has to go, tell me: only I can take one
+down.

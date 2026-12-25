@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# What the scripts and the pack-check action make
+/_site/
+/addon/
+/out/
+
+# Editors, OS
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Claude Code, local only
+.claude/settings.local.json
+.superpowers/

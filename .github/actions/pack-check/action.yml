@@ -1,0 +1,41 @@
+# SPDX-License-Identifier: LGPL-3.0-only
+name: Build PackCheck
+description: >-
+  Builds PackCheck.exe, the addon's own check of a pack, from the commit in
+  scripts/pack_check_pin.json. Only on windows-2022, after this repository's checkout.
+outputs:
+  exe:
+    description: The full path of PackCheck.exe
+    value: ${{ steps.build.outputs.exe }}
+runs:
+  using: composite
+  steps:
+    - name: Read the pin
+      id: pin
+      shell: pwsh
+      run: |
+        $ErrorActionPreference = "Stop"
+        $pin = Get-Content -Raw "$env:GITHUB_WORKSPACE/scripts/pack_check_pin.json" | ConvertFrom-Json
+        if ($pin.commit -cnotmatch '\A[0-9a-f]{40}\z') { throw "The pin's commit isn't 40 hex digits" }
+        "commit=$($pin.commit)" >> $env:GITHUB_OUTPUT
+
+    - name: Get the addon at the pin
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        repository: Marthisdil/GW2_Chat_Messages
+        ref: ${{ steps.pin.outputs.commit }}
+        path: addon
+        persist-credentials: false
+
+    - name: Build PackCheck
+      id: build
+      shell: pwsh
+      run: |
+        $ErrorActionPreference = "Stop"
+        git -C addon submodule update --init vendor/json
+        if ($LASTEXITCODE -ne 0) { throw "Getting vendor/json failed" }
+        powershell -NoProfile -ExecutionPolicy Bypass -File addon/tools/pack_check/build.ps1
+        if ($LASTEXITCODE -ne 0) { throw "Building PackCheck failed" }
+        $exe = Join-Path $env:GITHUB_WORKSPACE "addon\build\pack_check\PackCheck.exe"
+        if (-not (Test-Path $exe)) { throw "There's no PackCheck.exe" }
+        "exe=$exe" >> $env:GITHUB_OUTPUT

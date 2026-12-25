@@ -1,0 +1,5 @@
+# Who has to approve a change. The last line that fits a file counts, so packs have no owner here (a
+# helper may approve them), but taking one down is mine alone.
+* @Marthisdil
+/packs/
+/packs/retired.json @Marthisdil

@@ -1,0 +1,104 @@
+# SPDX-License-Identifier: LGPL-3.0-only
+name: Tests
+
+# On every push but the bot's own branches, whose packs check-submission has checked already. A pull
+# request from this repository was tested by its push, so only one from a fork runs here again.
+on:
+  push:
+    branches-ignore: ["submission-*", "take-down-*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  python:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.fork
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Unit tests
+        run: python -m unittest discover -s tests
+      - name: Check the workflows
+        run: |
+          python -m pip install --disable-pip-version-check check-jsonschema==0.40.0
+          python -m check_jsonschema --builtin-schema vendor.github-workflows .github/workflows/*.yml
+          python -m check_jsonschema --builtin-schema vendor.github-actions .github/actions/*/action.yml
+
+  site:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.fork
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: The website's tests
+        if: hashFiles('tests/site/*.test.mjs') != '' # there's no website yet
+        run: node --test tests/site/*.test.mjs
+
+  # Building PackCheck takes minutes, so only for a change to a pack or to how packs are checked.
+  changed:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.fork
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      packs: ${{ steps.look.outputs.packs }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Look for changed packs
+        id: look
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          case "$GITHUB_EVENT_NAME:$GITHUB_REF" in
+            pull_request:*) from=$(git rev-parse HEAD^1) ;; # HEAD is the merge into main
+            push:refs/heads/main) from=$BEFORE ;;
+            push:*) from=$(git merge-base origin/main HEAD) ;;
+            *) from= ;; # by hand: check them all
+          esac
+          packs=true
+          if [ -n "$from" ]; then
+            files=$(git diff --name-only "$from" HEAD -- 'packs/*/*' scripts/pack_check_pin.json \
+              scripts/check_packs.py .github/actions/pack-check)
+            if [ -z "$files" ]; then packs=false; fi
+          fi
+          echo "Check the packs: $packs"
+          echo "packs=$packs" >> "$GITHUB_OUTPUT"
+
+  packs:
+    needs: changed
+    if: needs.changed.outputs.packs == 'true'
+    runs-on: windows-2022
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Build PackCheck
+        id: pack-check
+        uses: ./.github/actions/pack-check
+      - name: Check every pack
+        env:
+          PACK_CHECK: ${{ steps.pack-check.outputs.exe }}
+        run: python scripts/check_packs.py "$env:PACK_CHECK"
