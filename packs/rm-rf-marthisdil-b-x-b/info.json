@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-25T18:37:37Z",
+  "author": "Marthisdil",
+  "description": "Test $(whoami) and ${{ github.token }}",
+  "id": "rm-rf-marthisdil-b-x-b",
+  "language": "en",
+  "machine_translated": false,
+  "name": "`; rm -rf / # @Marthisdil <b>x</b>",
+  "official": false,
+  "submitter": {
+    "id": 98221,
+    "name": "Marthisdil"
+  },
+  "tags": [
+    "test"
+  ],
+  "type": "other",
+  "updated": "2026-12-25T18:37:37Z",
+  "version": 1
+}

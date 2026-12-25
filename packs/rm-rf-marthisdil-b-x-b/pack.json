@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "kind": "export",
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "lines": [
+              {
+                "channel": "say",
+                "message": "Hello, this is a test of the pack library"
+              }
+            ],
+            "name": "Hello",
+            "type": "macro"
+          },
+          {
+            "lines": [
+              {
+                "channel": "party",
+                "message": "Ready? Then let's go!"
+              }
+            ],
+            "name": "Ready",
+            "note": "A note, to see that notes stay in.",
+            "type": "macro"
+          }
+        ],
+        "name": "`; rm -rf / # @Marthisdil <b>x</b>",
+        "type": "folder"
+      }
+    ]
+  }
+}
