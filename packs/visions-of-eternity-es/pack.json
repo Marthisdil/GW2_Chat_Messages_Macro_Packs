@@ -1,0 +1,284 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Paquete Visions of Eternity (ES): Litoral del Naufragio: Reyerta de los Venadoasolador (Litoral del Naufragio, mapa 1595).\nInicio (UTC): 00:40 02:40 04:40 06:40 08:40 10:40 12:40 14:40 16:40 18:40 20:40 22:40\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Hammerhart Rumble! 3221796, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:50 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Reyerta de los Venadoasolador pronto en Hondonadas Retorcidas! Al escuadrón en la Taberna Canach [&BJEPAAA=] El teletransportador \"Found\" del almacén de la taberna lleva rápido."
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Jessica y Jimmy comparten una barra de vida. Hay que mirar la carga magnética (más o menos) y tomar el teletransportador correcto: la carga errónea no hace daño.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Polaridad",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La carga cambia cada 25%: cambiar de arena y romper las barras de desafío de las dos cúpulas de conductos del centro.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cambios",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Al 25% los dos jefes vuelven a la arena central. Vigilar el cronómetro: al llegar a cero, saltar al agua antes de que la máquina explote.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Último asalto",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Los Venadoasolador han caído! ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1595
+            ],
+            "name": "Litoral del Naufragio: Reyerta de los Venadoasolador",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Visions of Eternity (ES): Bosquezuelo Estelar: Secretos del bosquezuelo (Bosquezuelo Estelar, mapa 1593).\nInicio (UTC): 01:40 03:40 05:40 07:40 09:40 11:40 13:40 15:40 17:40 19:40 21:40 23:40\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Secrets of the Weald 3221797, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:50 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Secretos del bosquezuelo pronto en el Claustro de las Estrellas! Al escuadrón en la expedición del Priorato [&BJ4PAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Repartirse entre los Excavators norte, este y sur. Ponerse en el campo azul giratorio para dañarlos. Romper desafío al 50%, matar gólems al 75% y 25%.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Excavators",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Los tres Excavators deben morir en los 30 segundos tras el primero, o se reparan. Dejarlos con poca vida y rematar a la vez.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Tiempo de los Excavators",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Gwyllian: quien se convierta en conejo, que salte a por los orbes flotantes; luego, romper su barra de desafío.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Senescal",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Secretos del bosquezuelo completado! ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1593
+            ],
+            "name": "Bosquezuelo Estelar: Secretos del bosquezuelo",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Visions of Eternity (ES): Jardín de la Eternidad: Cadenas ancestrales (Jardín de la Eternidad, mapa 1622).\nInicio (UTC): 01:15 03:15 05:15 07:15 09:15 11:15 13:15 15:15 17:15 19:15 21:15 23:15\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Shackles of the Ancients 3221798, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:50 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Cadenas ancestrales pronto en el Jardín de la Eternidad! Al escuadrón, reunión en Descanso del Peregrino [&BPwPAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Repartirse entre las cámaras oeste, norte y este: capturar y mantener las tres y matar a los campeones de la Inquisa.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "La Forja",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Reparar los conductos oeste, sur y este, reunirse en el centro de la forja y destruir las cadenas del All Seer.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Reparaciones",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Liberar almas de los relicarios y matar a las criaturas mejoradas para cortar las seis cadenas.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "El All Seer",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "El All Seer está sometido. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1622
+            ],
+            "name": "Jardín de la Eternidad: Cadenas ancestrales",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Visions of Eternity (ES): Hondonadas del Manantial de Ley: Profundidades de la crueldad (Hondonadas del Manantial de Ley, mapa 1633).\nInicio (UTC): 02:00 05:00 08:00 11:00 14:00 17:00 20:00 23:00\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Depths of Cruelty 3221795, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:50 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Profundidades de la crueldad pronto en Hondonadas del Manantial de Ley! Al escuadrón en la Sala de Asamblea [&BDYQAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "En 3: Adytum del Decano [&BB8QAAA=], Auguratorium y Distribuidor de Ley. Capturar las tres zonas de cada lugar.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Grietas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Mantener la grieta mientras otros luchan con el gólem en el Núcleo Navarium. Al 75% y 50% echa a todos de la arena: hay que relevarse. Todos al 25%.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gólem",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "En 2 para las plataformas centrales: Project 5388 y Sujeto gamma. Luego rescatar a los cautivos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Experimentos",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡A la plataforma superior a por Kuda y su creación!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Kuda",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Kuda ha caído! El mapa se cierra pronto: recoger el botín y salir. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1633
+            ],
+            "name": "Hondonadas del Manantial de Ley: Profundidades de la crueldad",
+            "type": "chain"
+          }
+        ],
+        "name": "Visions of Eternity (ES)",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

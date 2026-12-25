@@ -1,0 +1,657 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Living World Season 4 pack: Istan: Palawadan (Domain of Istan, map 1263).\nStarts (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Palawadan, Jewel of Istan (meta event) 3087509, event timer data 3217039.\nBuilt 2026-12-23 04:11 UTC with tools/meta_pack (facts read 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Palawadan soon in Istan! Join the squad, waypoint Chalon Docks [&BAkLAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill Joko's champions to open the way into Palawadan.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Breach",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Clear the north and south Awakened forces, kill the loyalist leaders and tear down Joko's statue.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Raid",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Sink the ships bringing corsair reinforcements.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Docks",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill Awakened Archon Iberu!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Iberu",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Grab supplies while you can. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1263
+            ],
+            "name": "Istan: Palawadan",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Living World Season 4 pack: Istan: Sunspear Uprising (Domain of Istan, map 1263).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Sunspear Uprising 3052698, event timer data 3217039.\nBuilt 2026-12-23 04:11 UTC with tools/meta_pack (facts read 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Sunspear Uprising in Istan: join the squad! Intercept the corpse caravans and fight Joko's forces. Champion's Dawn [&BBoLAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Great Hall: break through the main gate, clear the courtyard and kill the Mordant Crescent Captain (15 minutes).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gate",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Destroy Joko's mesmerizing fountains and defeat Warden Amala!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Warden",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Grab the supply stashes. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1263
+            ],
+            "name": "Istan: Sunspear Uprising",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Living World Season 4 pack: Sandswept Isles: Gathering Storms (Sandswept Isles, map 1271).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Gathering Storms 3036147, event timer data 3217039.\nBuilt 2026-12-23 04:11 UTC with tools/meta_pack (facts read 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Gathering Storms in the Sandswept Isles! Join the squad, waypoint Anniogel Encampment [&BCULAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill the elementals and destroy the stormcaller echoes.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Elementals",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Help Elder Rhona track down the source of the storm.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Rhona",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Defeat Zohaqan in his cove!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Zohaqan",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The weather is calm. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1271
+            ],
+            "name": "Sandswept Isles: Gathering Storms",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Living World Season 4 pack: Sandswept Isles: The Specimen Chamber (Sandswept Isles, map 1271).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The Specimen Chamber 3003001, event timer data 3217039.\nBuilt 2026-12-23 04:11 UTC with tools/meta_pack (facts read 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "The Specimen Chamber in the Sandswept Isles! Join the squad, waypoint Atholma [&BEMLAAA=] The way in is by Tunnel Access Epsilon."
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Portals around Rata Primus: hold out at the vault door until the lasers run out of power (7 minutes).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Defense",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Inside: beat two random simulacrum bosses one after the other (15 minutes).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Simulacra",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Both bosses return together: they share health, so hit either one.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Both",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The test subjects are down. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1271
+            ],
+            "name": "Sandswept Isles: The Specimen Chamber",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Living World Season 4 pack: Domain of Kourna: Scarab Plague (Domain of Kourna, map 1288).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Containing the Scarab Plague 3070116, event timer data 3217039.\nBuilt 2026-12-23 04:11 UTC with tools/meta_pack (facts read 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Containing the Scarab Plague in Kourna! Join the squad, waypoint Allied Encampment [&BFcLAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Collect spare parts from the Awakened and Inquest, and destroy the north, southeast and southwest control pylons.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Prepare",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Guard the saboteurs and secure the west, north and east cannons, then reprogram them to fire on the facility.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cannons",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "End the plague experiments before the necrotic field returns.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Experiments",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Well done. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1288
+            ],
+            "name": "Domain of Kourna: Scarab Plague",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Living World Season 4 pack: Jahai Bluffs: Death-Branded Shatterer (Jahai Bluffs, map 1301).\nEscorts (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00\nShatterer (UTC): 01:15 03:15 05:15 07:15 09:15 11:15 13:15 15:15 17:15 19:15 21:15 23:15\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Dangerous Prey 3203295, event timer data 3217039.\nBuilt 2026-12-23 04:11 UTC with tools/meta_pack (facts read 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Death-Branded Shatterer soon in Jahai Bluffs! Join the squad, waypoint Soul's Vendetta [&BIMLAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Feed the Awakened from the garrison, protect the junundu and escort the DERVs to the Shatterer Trenches.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Prepare",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Destroy the Death-Branded Shatterer! Venta Pass [&BJMLAAA=]",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Shatterer",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The Shatterer is down. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1301
+            ],
+            "name": "Jahai Bluffs: Death-Branded Shatterer",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Living World Season 4 pack: Jahai Bluffs: Hunt the Hunter (Jahai Bluffs, map 1301).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Hunt the Hunter 2712610, event timer data 3217039.\nBuilt 2026-12-23 04:11 UTC with tools/meta_pack (facts read 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Hunt the Hunter in Jahai Bluffs! Join the squad, waypoint Yatendi Village [&BH4LAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Bring lost supplies to Second Spears Koja and Nimani.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Supplies",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Gather dolyak meat as bait for the Branded hydra.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Bait",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill the champion Branded hydra!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Hydra",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The supply routes are safe. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1301
+            ],
+            "name": "Jahai Bluffs: Hunt the Hunter",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Living World Season 4 pack: Thunderhead Peaks: Thunderhead Keep (Thunderhead Peaks, map 1310).\nStarts (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Thunderhead Keep (meta event) 3175199, event timer data 3217039.\nBuilt 2026-12-23 04:11 UTC with tools/meta_pack (facts read 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Thunderhead Keep soon! Join the squad, waypoint History's End [&BLsLAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Clear the Branded from the keep, then repair the defenses and place mines.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Clear",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill invaders near the charging crystals to fill the resonance crystal. Kill the riftstalkers west and east.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Crystal",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill the Wrathbringer before the Brandstorm arrives (20 minutes)!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Wrathbringer",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Back to the Forge! Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1310
+            ],
+            "name": "Thunderhead Peaks: Thunderhead Keep",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Living World Season 4 pack: Thunderhead Peaks: The Oil Floes (Thunderhead Peaks, map 1310).\nStarts (UTC): 00:45 02:45 04:45 06:45 08:45 10:45 12:45 14:45 16:45 18:45 20:45 22:45\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The Oil Floes 3066913, event timer data 3217039.\nBuilt 2026-12-23 04:11 UTC with tools/meta_pack (facts read 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "The Oil Floes soon in Thunderhead Peaks! Join the squad, waypoint Revolution's Heart [&BKYLAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Protect Miner Mikhail and the oil drills.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Drills",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Clean the three oil spills with the reclamation pumps.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Spills",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill Sulypix before it drains the reclaimed oil (15 minutes).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Sulypix",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The drills are running. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1310
+            ],
+            "name": "Thunderhead Peaks: The Oil Floes",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Living World Season 4 pack: Dragonfall: Break the Crystal Dragon (Dragonfall, map 1317).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The Battle of Dragonfall 3179690, Olmakhan Camp Operations 3179694, Crystal Bloom Camp Operations 3179695, Mist Warden Camp Operations 3179693, Break the Crystal Dragon 3179688, event timer data 3217039.\nBuilt 2026-12-23 04:11 UTC with tools/meta_pack (facts read 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Dragonfall meta! Join the squad, waypoint Pact Command [&BN4LAAA=] Three camps must all reach tier 4."
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escort out to a camp: Mist Wardens (southeast), Olmakhan (southwest, Underworld) or Crystal Bloom (northwest, Burning Forest).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Camps",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Raise camp influence: do nearby events and revive fallen allies. Higher tiers bring collect and field test events.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Influence",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "All camps tier 4: protect the ley reflector engineers in all three areas and build the Brandstorm disruptors.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Ley lines",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The storm falls: engage Kralkatorrik!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Kralkatorrik",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Well fought. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1317
+            ],
+            "name": "Dragonfall: Break the Crystal Dragon",
+            "type": "chain"
+          }
+        ],
+        "name": "Living World Season 4",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

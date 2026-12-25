@@ -1,0 +1,401 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Paket Janthir Wilds (DE): Tiefland-Küste: Sleuth Brawlfields (Tiefland-Küste, Karte 1550).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Sleuth Brawlfields 2906827, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:51 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Sleuth Brawlfields an der Tiefland-Küste: Kommt zum Zuschauen und Kämpfen in die Kodan-Arena! Kommt in den Trupp."
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tretet in die Arena zum Kämpfen. Übungskämpfe und Jungtier-Training wechseln sich ab, alle 3 bis 5 Minuten.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Kämpfe",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Setzt euch auf einen Platz oder sprecht mit Brushing Branches für Anfeuerungs-Fertigkeiten.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Anfeuern",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Barbed Vale betritt den Ring: Zeigt, was ihr könnt!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Finale",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Gute Kämpfe! Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1550
+            ],
+            "name": "Tiefland-Küste: Sleuth Brawlfields",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Janthir Wilds (DE): Janthir Syntri: Of Mists and Monsters (Janthir Syntri, Karte 1554).\nBeginn (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Of Mists and Monsters 3210976, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:51 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Bald Of Mists and Monsters in Janthir Syntri! Kommt in den Trupp, Wegmarke Geplagte Ebene [&BCoPAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Gleichmäßig aufteilen: Nord zu Decima (Kindle Barrens), Süd zu Greer (Infested Quag). Beide Titanen müssen innerhalb von 30 Sekunden sterben.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Aufteilen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Decima: mind. 3 Spieler in die grüne Linie zu den Leitungen. Greer: 3 auf jeden grünen Kreis. Rot und Lila meiden; Reinigungen in den Süden bringen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Mechaniken",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Bei 75% und 25%: Trotzleiste brechen, dann mit der Kriegsklaue gegen den Uhrzeigersinn um den Boss durch die Tore reiten.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Kriegsklaue-Phase",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Den Titanen bleibt das Festmahl verwehrt. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1554
+            ],
+            "name": "Janthir Syntri: Of Mists and Monsters",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Janthir Wilds (DE): Nebelbrand-Ödland: Tal der Qual (Nebelbrand-Ödland, Karte 1575).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Survey: Into the Valley of Agony 2947880, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:51 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Survey: Into the Valley of Agony (Nord-Lane, Nebelbrand-Ödland)! Kommt in den Trupp, Wegmarke Sammelpunkt der Allianz [&BFAPAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Sammelt Nebel-Energie von gefallenen Gegnern, werft sie in das Jade-Konstrukt und eskortiert es durch das Tal.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Eskorte",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Je nach Verlauf: Konstrukt überladen, es gegen die Titanen am Leben halten oder Yagon und das gefangene Konstrukt besiegen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Finale",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Die Spectral Agony ist vorerst vorbei. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1575
+            ],
+            "name": "Nebelbrand-Ödland: Tal der Qual",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Janthir Wilds (DE): Nebelbrand-Ödland: Wraith's Pass (Nebelbrand-Ödland, Karte 1575).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Survey: Wraith's Pass 3037218, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:51 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Survey: Wraith's Pass (mittlere Lane, Nebelbrand-Ödland)! Kommt in den Trupp, Wegmarke Sammelpunkt der Allianz [&BFAPAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Helft zuerst dem Vermessungsteam: Bögen und Betäubungsmittel bauen oder die Golems programmieren und zum Ruineneingang bringen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Vorbereiten",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Findet und zerstört die Quelle des Geruchs aus dem Nebel-Abfluss.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Marsch",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Letzter Schritt: Die Kreaturen für die Forschung betäuben oder das Gebiet räumen, während die Golems Proben nehmen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Vermessung",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Vermessung geschafft! Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1575
+            ],
+            "name": "Nebelbrand-Ödland: Wraith's Pass",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Janthir Wilds (DE): Nebelbrand-Ödland: Blood Phenom's Corridor (Nebelbrand-Ödland, Karte 1575).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Survey: The Blood Phenom's Corridor 2950408, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:51 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Survey: The Blood Phenom's Corridor (Süd-Lane, Nebelbrand-Ödland)! Kommt in den Trupp, Wegmarke Sammelpunkt der Allianz [&BFAPAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Eskortiert Gelehrte Ciana von der Abtei zu den südlichen Ruinen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Eskorte",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Dann entweder mit der Kriegsklaue Blutsteinproben erschnüffeln und Ciana bewachen oder die Scanner vor Bienen schützen und die Geister zur Ruhe bringen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Mitte",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Haltet Manikaz davon ab, sein Ritual zu vollenden!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Manikaz",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Das Südteam hat sich im Labor eingerichtet. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1575
+            ],
+            "name": "Nebelbrand-Ödland: Blood Phenom's Corridor",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Janthir Wilds (DE): Bava Nisos: A Titanic Voyage (Bava Nisos, Karte 1574).\nBeginn (UTC): 01:20 03:20 05:20 07:20 09:20 11:20 13:20 15:20 17:20 19:20 21:20 23:20\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: A Titanic Voyage 3158862, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:51 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Bald A Titanic Voyage in Bava Nisos! Kommt in den Trupp, Wegmarke Mantels Ankunft [&BGEPAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Speist Titanspawn-Energie in Livias Zauber, dann verfolgt sie in den Titanen und besiegt Lextalion the Merciless.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Livia",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Teilt euch auf Nord, Mitte, Süd auf und meldet euch bei eurem Kontakt bereit: Die Allianz greift die Organkammern an, sobald alle drei bereit sind.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Organe",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Brecht die Membranen: Turtle- oder Skyscale-Belagerungsschaden, oder reißt mit der Kette eurer Kriegsklaue Trümmer herunter.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Barrieren",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Greift North Lung, das Titanenherz und South Lung an, bevor Spectral Agony den Körper flutet.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Angriff",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Saevus Saxum ist schwer verwundet! Treffpunkt im Perikard-Nexus. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1574
+            ],
+            "name": "Bava Nisos: A Titanic Voyage",
+            "type": "chain"
+          }
+        ],
+        "name": "Janthir Wilds (DE)",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

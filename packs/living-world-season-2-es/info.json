@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-25T21:01:40Z",
+  "author": "Chat Messages",
+  "description": "Callouts for Dry Top and the Silverwastes: the crash site, the sandstorm, the breach and the Vinewrath.",
+  "id": "living-world-season-2-es",
+  "language": "es",
+  "machine_translated": true,
+  "name": "Living World Season 2 (ES)",
+  "official": true,
+  "submitter": {
+    "id": 98221,
+    "name": "Marthisdil"
+  },
+  "tags": [
+    "lws2",
+    "ls2",
+    "sandstorm",
+    "crash site",
+    "breach",
+    "vinewrath"
+  ],
+  "type": "metas",
+  "updated": "2026-12-25T21:01:40Z",
+  "version": 1
+}

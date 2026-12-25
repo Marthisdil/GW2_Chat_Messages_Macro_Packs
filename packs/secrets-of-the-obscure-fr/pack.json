@@ -1,0 +1,348 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Pack Secrets of the Obscure (FR) : Archipel de l'observatoire céleste : Tour du Sorcier (Archipel de l'observatoire céleste, carte 1510).\nDébut (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : Unlocking the Wizard's Tower 3221803, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:52 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "\"Déverrouiller la Tour du sorcier\" bientôt à l'Archipel de l'observatoire céleste ! Rejoignez l'escouade à Lumière de Droknar [&BL4NAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Récoltez de l'Essence of Awe autour de Lumière de Droknar.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Awe",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Dispersez-vous sur les cinq îles pour d'autres essences : Mech Zone 03, Marches célestes, Promenade de Rata Novus, Garenhoff dévastée, Maguuma primitive.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Essences",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Lyhr forge la clé à Droknar's Forge : récoltez de l'essence pour que la forge tourne !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Forge",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Purgez la corruption Kryptis de Lyhr près de Lumière de Droknar.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Purification",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La cour de la Tour du Sorcier est ouverte un moment. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1510
+            ],
+            "name": "Archipel de l'observatoire céleste : Tour du Sorcier",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack Secrets of the Obscure (FR) : Amnytas : La défense d'Amnytas (Amnytas, carte 1517).\nDébut (UTC): 00:00 02:00 04:00 06:00 08:00 10:00 12:00 14:00 16:00 18:00 20:00 22:00\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : The Defense of Amnytas 3221800, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:52 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "La défense d'Amnytas bientôt ! Rejoignez l'escouade, point de passage Bastion du Naturel [&BDQOAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Six failles à tentacules à fermer en 25 minutes : répartissez-vous entre les bastions, tuez le tentacule de Nourys et fermez la faille.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Failles",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Aidez à invoquer les six gardiens : Équilibre, Savoir, Naturel, Force, Avatar céleste et Obscur.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gardiens",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Battez Nourys, the Eyes of the Abyss, sur la flèche. Défendez L'Aiguillon du monde contre les tentacules et les tourelles Kryptis.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Nourys",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La barrière tient. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1517
+            ],
+            "name": "Amnytas : La défense d'Amnytas",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack Secrets of the Obscure (FR) : Nayos intérieur : Chemin vers Heitor (Nayos intérieur, carte 1526).\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : The Road to Heitor 3094490, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:52 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Chemin vers Heitor dans Nayos intérieur ! Faites les événements pour préparer la Garde astrale, puis rejoignez l'escouade au Camp de la Garde astrale [&BGYOAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Surchargez les balises sud et nord : ramassez les résidus émotionnels et portez la flamme de la balise.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Balises",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tenez la zone pendant que la barrière de la porte d'Heitor tombe, puis tuez General Ignaxious.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Porte",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Le territoire d'Heitor est dégagé. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1526
+            ],
+            "name": "Nayos intérieur : Chemin vers Heitor",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack Secrets of the Obscure (FR) : Nayos intérieur : Les crocs qui grincent (Nayos intérieur, carte 1526).\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : The Fangs That Gnash 3080360, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:52 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Les crocs qui grincent à Nyedra ! Rejoignez l'escouade, point de passage du bivouac avancé [&BHYOAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Séparez-vous : escortez Major Emund à la Fortress of the Founding (Abraxces), ou Frode au camp Kryptis (Valthrog).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Attaque",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Les deux côtés pris : percez les loyalistes jusqu'à Nyedra.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Nyedra",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Abattez la vouivre d'Eparch, Knaebelag the Terror !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Knaebelag",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Nyedra est libérée des loyalistes. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1526
+            ],
+            "name": "Nayos intérieur : Les crocs qui grincent",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack Secrets of the Obscure (FR) : Nayos intérieur : Into the Spider's Lair (Nayos intérieur, carte 1526).\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : Into the Spider's Lair 3117449, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:52 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Into the Spider's Lair (Zakiros) s'ouvre quand Chemin vers Heitor et Les crocs qui grincent sont finis. Rejoignez l'escouade !"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Chassez le brouillard maléfique : désactivez les tours extractrices et battez Gatekeeper Vialgos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Brume",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Séparez-vous : Aiguillon de la rédemption (libérer les prisonniers, puis Karax) ou Aiguillon de la création (détruire le nid, puis Charybda).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Flèches",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Eparch : 10 à 12 joueurs sur les champions et failles, les autres sur Eparch. Les failles ouvertes le renforcent.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Failles",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Prenez l'accord rouge (Rage) pour les dégâts de puissance et gardez-le actif.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Accords",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Eparch se retire ! La carte ferme bientôt. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1526
+            ],
+            "name": "Nayos intérieur : Into the Spider's Lair",
+            "type": "chain"
+          }
+        ],
+        "name": "Secrets of the Obscure (FR)",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

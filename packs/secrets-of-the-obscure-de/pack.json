@@ -1,0 +1,348 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Paket Secrets of the Obscure (DE): Himmelswacht-Archipel: Turm des Zauberers (Himmelswacht-Archipel, Karte 1510).\nBeginn (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Unlocking the Wizard's Tower 3221803, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:52 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Bald \"Den Turm des Zauberers entriegeln\" im Himmelswacht-Archipel! Kommt in den Trupp bei Droknars Licht [&BL4NAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Sammelt Essence of Awe rund um Droknars Licht.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Awe",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Verteilt euch auf die fünf Inseln für mehr Essenzen: Mech Zone 03, Himmelwärts-Sümpfe, Promenade von Rata Novus, Verwüstetes Garrenhoff, Ur-Maguuma.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Essenzen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Lyhr schmiedet den Schlüssel an Droknar's Forge: Sammelt Essenz, um die Schmiede am Laufen zu halten!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Schmiede",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Reinigt Lyhr bei Droknars Licht von der Verderbnis der Kryptis.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Reinigen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Der Hof des Turms des Zauberers ist eine Weile offen. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1510
+            ],
+            "name": "Himmelswacht-Archipel: Turm des Zauberers",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Secrets of the Obscure (DE): Amnytas: Die Verteidigung von Amnytas (Amnytas, Karte 1517).\nBeginn (UTC): 00:00 02:00 04:00 06:00 08:00 10:00 12:00 14:00 16:00 18:00 20:00 22:00\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The Defense of Amnytas 3221800, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:52 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Bald die Verteidigung von Amnytas! Kommt in den Trupp, Wegmarke Bastion des Natürlichen [&BDQOAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Sechs Tentakel-Risse in 25 Minuten schließen: auf die Bastionen verteilen, den Tentacle of Nourys töten und den Riss schließen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Risse",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Helft, die sechs Wächter zu beschwören: Gleichgewicht, Wissen, Natürliches, Stärke, Himmlisches und Obskures.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Wächter",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Besiegt Nourys, the Eyes of the Abyss, auf dem Turm. Verteidigt den Weltenturm vor Tentakeln und Kryptis-Geschützen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Nourys",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Die Barriere hält. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1517
+            ],
+            "name": "Amnytas: Die Verteidigung von Amnytas",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Secrets of the Obscure (DE): Inneres Nayos: Der Weg zu Heitor (Inneres Nayos, Karte 1526).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The Road to Heitor 3094490, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:52 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Der Weg zu Heitor im Inneren Nayos! Macht die Events, um die Astralwache vorzubereiten, dann in den Trupp beim Astralwachen-Lager [&BGYOAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Ladet die Leuchtfeuer im Süden und Norden auf: Sammelt emotionale Überreste und tragt die Flamme des Leuchtfeuers.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Leuchtfeuer",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Haltet das Gebiet, während die Barriere an Heitors Tor fällt, dann tötet General Ignaxious.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Tor",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Heitors Gebiet ist frei. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1526
+            ],
+            "name": "Inneres Nayos: Der Weg zu Heitor",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Secrets of the Obscure (DE): Inneres Nayos: The Fangs That Gnash (Inneres Nayos, Karte 1526).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The Fangs That Gnash 3080360, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:52 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "The Fangs That Gnash in Nyedra! Kommt in den Trupp, Wegmarke Vorstoß-Biwak [&BHYOAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Teilt euch auf: Major Emund zur Fortress of the Founding eskortieren (Abraxces) oder Frode zum Kryptis-Lager (Valthrog).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Angriff",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Beide Seiten erobert: Kämpft euch durch die Getreuen nach Nyedra.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Nyedra",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Holt euch Eparchs Wyvern, Knaebelag the Terror!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Knaebelag",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Nyedra ist frei von Getreuen. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1526
+            ],
+            "name": "Inneres Nayos: The Fangs That Gnash",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Secrets of the Obscure (DE): Inneres Nayos: Into the Spider's Lair (Inneres Nayos, Karte 1526).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Into the Spider's Lair 3117449, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:52 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Into the Spider's Lair (Zakiros) öffnet, sobald Der Weg zu Heitor und The Fangs That Gnash beide fertig sind. Kommt in den Trupp!"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Vertreibt den bösartigen Nebel: Schaltet die Extraktor-Türme aus und besiegt Gatekeeper Vialgos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Nebel",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Teilt euch auf: Turm der Erlösung (Gefangene befreien, dann Karax) oder Turm der Schöpfung (Brutstätte zerstören, dann Charybda).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Türme",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Eparch: etwa 10 bis 12 Spieler auf Champions und Risse, alle anderen auf Eparch. Offene Risse machen ihn stärker.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Risse",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Nehmt die rote Einstimmung (Rage) für mehr Kraftschaden auf und haltet sie aktiv.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Einstimmungen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Eparch zieht sich zurück! Die Karte schließt bald. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1526
+            ],
+            "name": "Inneres Nayos: Into the Spider's Lair",
+            "type": "chain"
+          }
+        ],
+        "name": "Secrets of the Obscure (DE)",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

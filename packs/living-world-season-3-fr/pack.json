@@ -1,0 +1,410 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Pack Living World Season 3 (FR) : Marais de la pierre de sang : Gouffre de la pierre de sang (Marais de la pierre de sang, carte 1165).\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : Bloodstone Maw (meta event) 2912632, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:58 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Gouffre de la pierre de sang au Marais de la pierre de sang ! Rejoignez l'escouade, point de passage des Profondeurs du Gouffre [&BD8JAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tuez les Sentinelles de jade avant qu'elles ne drainent la pierre de sang (quatre lieux).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Sentinelles",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Dispersez le Gardien délié au fond du gouffre. Si tous les boss de jade tombent, un légendaire apparaît dans la Cavern of Unseen Lights.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gardien",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Terminé. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1165
+            ],
+            "name": "Marais de la pierre de sang : Gouffre de la pierre de sang",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack Living World Season 3 (FR) : Marais de la pierre de sang : Étendues fragmentées (Marais de la pierre de sang, carte 1165).\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : Fragmented Wastes (meta event) 2921980, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:58 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Failles des Étendues fragmentées au Marais de la pierre de sang ! Rejoignez l'escouade, point de passage Niveau zéro [&BEEJAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Fermez les huit failles : tuez les bêtes qui sortent des failles ardentes, glaciales et grondantes.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Failles",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Toutes les failles fermées : tuez l'énorme élémentaire de pierre de sang à Bloodstone's Shell !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Élémentaire",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1165
+            ],
+            "name": "Marais de la pierre de sang : Étendues fragmentées",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack Living World Season 3 (FR) : Marais de la pierre de sang : esprits des canyons (Marais de la pierre de sang, carte 1165).\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : The spirits mostly come out at night. Mostly... 3066807, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:58 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Esprits des Canyons hantés au Marais de la pierre de sang (méta de nuit) : rejoignez l'escouade ! Point de passage Belvédère du zélote [&BE4JAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La nuit : exorcisez les esprits en colère dans les canyons.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Exorcisme",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Battez les esprits en colère tour à tour : Ehrin, Nyle, Josa et Lloyd, puis escortez Alari Doubletranchant.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Esprits",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Les canyons sont calmes. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1165
+            ],
+            "name": "Marais de la pierre de sang : esprits des canyons",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack Living World Season 3 (FR) : Confins de Givramer : Beacons of Koda (Confins de Givramer, carte 1178).\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : Beacons of Koda 2395196, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:58 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Beacons of Koda aux Confins de Givramer ! Rejoignez l'escouade, point de passage de l'Accueil de Koda [&BIEJAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Allumez les neuf braseros de Koda avant la tempête et gardez-les allumés.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Allumer",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Blizzard de Jormag : séparez-vous, défendez et rallumez les braseros.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Blizzard",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tuez les neuf champions de Jormag et gardez les braseros allumés !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Champions",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La Koda's Flame brûle : cherchez avec elle les trésors dans la glace. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1178
+            ],
+            "name": "Confins de Givramer : Beacons of Koda",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack Living World Season 3 (FR) : Lac Doric : contrôle du Blanc-Manteau (Lac Doric, carte 1185).\nSaidra (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00\nSylveglèbe-la-Neuve (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45\nNoran (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : Lake Doric White Mantle Control 3175913, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:58 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Combats des colonies du Lac Doric : rejoignez l'escouade ! La cible est annoncée 5 minutes avant. Débarcadère de Doric [&BK0JAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Refuge de Saidra [&BK0JAAA=] Sylveglèbe-la-Neuve [&BLQJAAA=] Noran's Homestead [&BK8JAAA=]",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Colonies",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Défendez ou reprenez la colonie annoncée. Tous sur place !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Combat",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Bien combattu. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1185
+            ],
+            "name": "Lac Doric : contrôle du Blanc-Manteau",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack Living World Season 3 (FR) : Plage des sirènes : réseau des sanctuaires (Plage des sirènes, carte 1203).\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : Orrian Shrine Power Grid 2648853, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:58 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Réseau énergétique orrien des sanctuaires à la Plage des sirènes ! Rejoignez l'escouade, point de passage Camp Reconquête [&BO8JAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Séparez-vous en quatre : alimentez les sanctuaires nord-est, nord-ouest, sud-est et sud-ouest.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Énergie",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Défendez les quatre sanctuaires et gardez le réseau alimenté.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Défense",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Le réseau est rétabli. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1203
+            ],
+            "name": "Plage des sirènes : réseau des sanctuaires",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack Living World Season 3 (FR) : Mont Draconis : massacrer les destructeurs (Mont Draconis, carte 1195).\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : Cull the destroyers 3180962, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:58 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Massacrer les destructeurs au Mont Draconis ! Rejoignez l'escouade, point de passage du Débarcadère du marin [&BL0JAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Décimez les destructeurs qui se rassemblent (sept groupes).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Amas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Détruisez les grappes de terriers et les champions qui les gardent (quatre).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Terriers",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tuez les deux lieutenants destructeurs de la Boiling Sea, ouest et est.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Lieutenants",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Les destructeurs sont massacrés. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1195
+            ],
+            "name": "Mont Draconis : massacrer les destructeurs",
+            "type": "chain"
+          }
+        ],
+        "name": "Living World Season 3 (FR)",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

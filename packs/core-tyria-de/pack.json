@@ -1,0 +1,2316 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Paket Core Tyria (DE): Flammenkamm-Steppe: Der Ogerangriff (Flammenkamm-Steppe, Karte 20).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The Ogre Assault 2713323, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Der Ogerangriff: Kommt in den Trupp, Treffpunkt beim Splitterkamm-Fort [&BFEDAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Verteidigt das Splitterkamm-Fort oder erobert es zurück, dann verteidigt das Feindwacht-Lager.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Forts",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Helft Fynn und Kor, den Rußpfannen-Kral anzugreifen und den Oger-Bestienmeister herauszulocken.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Rußpfannen-Kral",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              20
+            ],
+            "name": "Flammenkamm-Steppe: Der Ogerangriff",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Flammenkamm-Steppe: Die Stahlaugen-Spanne (Flammenkamm-Steppe, Karte 20).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The Steeleye Span 2878044, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Die Stahlaugen-Spanne: Kommt in den Trupp, Treffpunkt bei der Stahlaugen-Spanne [&BPoBAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Verteidigt die Nord- und Südmauer der Stahlaugen-Spanne.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Mauern",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Beschützt Tribun Stahlgriff; wenn die Spanne fällt, erobert sie zurück.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Tribun",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              20
+            ],
+            "name": "Flammenkamm-Steppe: Die Stahlaugen-Spanne",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Diessa-Plateau: Ein Fest des Fleisches (Diessa-Plateau, Karte 32).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: A Celebration of Meat 2646332, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Ein Fest des Fleisches: Kommt in den Trupp, Treffpunkt beim Schlachterblock [&BF8BAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Helft beim Fleischoberfest: Rinder, Wurm-Eier, der Ebenenwurm und die Feuerwerkswerfer.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Fest",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              32
+            ],
+            "name": "Diessa-Plateau: Ein Fest des Fleisches",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Diessa-Plateau: Kämpfe der Flammen-Legion (Diessa-Plateau, Karte 32).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Flame Legion Battles 2648312, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Kämpfe der Flammen-Legion: Kommt in den Trupp, Treffpunkt bei Incendio Templum [&BGIBAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Erobert das Blutklingen-Sägewerk und die anderen Punkte zurück, dann Incendio Templum.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Einnehmen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Zerstört die Bildnisse und haltet den Tempel: Das öffnet den Weg in Rhands Brunnen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Bildnisse",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              32
+            ],
+            "name": "Diessa-Plateau: Kämpfe der Flammen-Legion",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Diessa-Plateau: Der Ansturm der Schaufler (Diessa-Plateau, Karte 32).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The Dredge Assault 2649518, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Der Ansturm der Schaufler: Kommt in den Trupp, Treffpunkt beim Blutklippen-Steinbruch [&BMQDAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Vertreibt die Schaufler aus dem Blutklippen-Steinbruch und verhindert, dass sie Ausrüstung stehlen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Steinbruch",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Haltet die Barrikade an den Höhlen von Mauldau auf oder zerstört sie und holt die Ausrüstung zurück.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Barrikade",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              32
+            ],
+            "name": "Diessa-Plateau: Der Ansturm der Schaufler",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Felder der Verwüstung: Oger-Kriege (Felder der Verwüstung, Karte 21).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Ogre Wars 3180574, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Oger-Kriege: Kommt in den Trupp, Treffpunkt bei der Front an der Blutschluchtwacht [&BEwBAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Erobert die Blutschluchtwacht und die Pioniersenke von den Ogern.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Wachten",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Sprecht in der Blutschluchtwacht mit Maybri Schattenpirscher, um den Faulbär-Kral anzugreifen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Kral",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              21
+            ],
+            "name": "Felder der Verwüstung: Oger-Kriege",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Feuerherzhügel: Angriff auf Atrox (Feuerherzhügel, Karte 22).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Assault on Atrox: Uniting the Grawl 2791987, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Angriff auf Atrox: Kommt in den Trupp, Treffpunkt an der Front vor Atrox Castrum [&BB0CAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Rekrutiert die drei Grawl-Stämme (Harpyien, Gottes Schädel, Glutschlund).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Grawl",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet den Zenturio und nehmt Atrox Castrum ein; Schwertschmetter und Blutschwert müssen am Leben bleiben.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Atrox",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              22
+            ],
+            "name": "Feuerherzhügel: Angriff auf Atrox",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Feuerherzhügel: Buloh-Kreuzung (Feuerherzhügel, Karte 22).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The Battle for Buloh Crossing 2791989, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Buloh-Kreuzung: Kommt in den Trupp, Treffpunkt bei Vidius Castrum [&BBwCAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Beschützt die Ingenieure bei der Belagerung und holt die Flammen-Legion von den Kanonen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Belagerung",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet den Tribun der Flammen-Legion in Vidius Castrum.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Tribun",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              22
+            ],
+            "name": "Feuerherzhügel: Buloh-Kreuzung",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Feuerherzhügel: Zitadelle der Flamme (Feuerherzhügel, Karte 22).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The Battle for the Citadel of Flame and Senecus Castrum 2791971, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Zitadelle der Flamme: Kommt in den Trupp, Treffpunkt bei Senecus Castrum [&BCQCAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Stoppt den Versorgungskarren, helft dann Sancia Sprengfeuer bei der Sabotage und nehmt Senecus Castrum ein.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Castrum",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Haltet die Feuerschalen gelöscht und eskortiert Razen den Räuber zu den Toren der Flamme.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Tore",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              22
+            ],
+            "name": "Feuerherzhügel: Zitadelle der Flamme",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Feuerherzhügel: Paktfeldzug (Feuerherzhügel, Karte 22).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The Pact Campaign Against the Flame Legion 2791988, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Paktfeldzug: Kommt in den Trupp, Treffpunkt beim Schneegrat-Lager [&BCECAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Sammelt Eiskerne und bewacht dann die Elementare des Pakts, während sie die Türme angreifen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Kerne",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Zerstört das Tor der Vorgas-Festung und stoßt vor.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Vorgas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              22
+            ],
+            "name": "Feuerherzhügel: Paktfeldzug",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Eisenmark: Den Brand verschlingen (Eisenmark, Karte 25).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Devouring the Brand 2726008, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Den Brand verschlingen: Kommt in den Trupp, Treffpunkt beim Brandwacht-Lager [&BOkBAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Beschützt Schildwächter Peitschenschweif beim Zähmen eines Belagerungsverschlingers.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Verbündeter",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Bahnt einen Weg über den Desolann-See, befreit Schildwachen aus Kristallen und zerstört Verschlinger-Nester.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Marsch",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet die Gebrandmarkte Verschlinger-Königin!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Königin",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              25
+            ],
+            "name": "Eisenmark: Den Brand verschlingen",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Ebenen von Aschfurt: Schlacht im Gewölbe (Ebenen von Aschfurt, Karte 19).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Battle in the Vault 3042678, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Schlacht im Gewölbe: Kommt in den Trupp, Treffpunkt beim Anwesen des alten Herzogs (Barradin's Vaults) [&BPgGAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Besiegt Ivor Blattschuss, Pitney und Farrah Cappo, dann Horace.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gewölbe",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              19
+            ],
+            "name": "Ebenen von Aschfurt: Schlacht im Gewölbe",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Ebenen von Aschfurt: Schlacht um die Stadt Ascalon (Ebenen von Aschfurt, Karte 19).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The Battle for Ascalon City 2627031, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Schlacht um die Stadt Ascalon: Kommt in den Trupp, Treffpunkt bei der Stadt Ascalon [&BIcBAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Zerstört die zwei geisterhaften Trébuchets und die Soldaten- und Gelehrtenstatuen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Statuen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet Belagerungsmeister Lormar!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Lormar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              19
+            ],
+            "name": "Ebenen von Aschfurt: Schlacht um die Stadt Ascalon",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Gendarran-Felder: Siedlung Ascalon (Gendarran-Felder, Karte 24).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Assault on Ascalon Settlement 2713198, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Siedlung Ascalon: Kommt in den Trupp, Treffpunkt bei der Siedlung Ascalon [&BI8BAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Verteidigt die Nebo-Terrasse gegen die Zentauren, eskortiert die Waffenlieferung und befreit Gefangene.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Halten",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Events gegen Felshunde und Tamini-Mogule schwächen die Angriffe.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Verbündete",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              24
+            ],
+            "name": "Gendarran-Felder: Siedlung Ascalon",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Harathi-Hinterland: Donnerfels (Harathi-Hinterland, Karte 17).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Assault on Thunder Rock 2806557, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Donnerfels: Kommt in den Trupp, Treffpunkt bei Grau-Grittas Posten [&BKkAAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Legt Sprengsätze im Barrikadenlager und zerstört Vorräte im Erholungslager.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Sabotage",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Stürmt das Überwacht-Lager, zerstört die Trébuchets und tötet den Modniir-Oberherrn.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Oberherr",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              17
+            ],
+            "name": "Harathi-Hinterland: Donnerfels",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Kessex-Hügel: Nordosten (Kessex-Hügel, Karte 23).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The Battle for Northeast Kessex Hills 2713409, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Nordöstliche Kessex-Hügel: Kommt in den Trupp, Treffpunkt bei den Schanzen [&BLkDAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Haltet die Schanzen, stoppt die Holzfäller und erobert alle drei Abschnitte.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Schanzen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Erobert und haltet das Höhlengrifflager.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Höhlengriff",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              23
+            ],
+            "name": "Kessex-Hügel: Nordosten",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Kessex-Hügel: Schlacht um Fort Salma (Kessex-Hügel, Karte 23).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The Battle of Fort Salma 2713606, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Schlacht um Fort Salma: Kommt in den Trupp, Treffpunkt bei Fort Salma [&BAMAAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Durchbrecht die Zentauren-Belagerung von Fort Salma.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Belagerung",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Nehmt das Grauhuflager und das Wallwächterlager ein.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Lager",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              23
+            ],
+            "name": "Kessex-Hügel: Schlacht um Fort Salma",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Königintal: Schlacht um Beetletun (Königintal, Karte 15).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The Battle for Beetletun 2807147, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Schlacht um Beetletun: Kommt in den Trupp, Treffpunkt bei Beetletun [&BPoAAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Hindert die Zentauren daran, Bauern zu verschleppen, rettet Gefangene und zerstört die Waffenlager im Holdland-Lager.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Bauern",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Erobert die Tunwacht-Schanze und den Hof zurück und bringt Clarence Sprinklerteile.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Rückeroberung",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              15
+            ],
+            "name": "Königintal: Schlacht um Beetletun",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Brisban-Wildnis: Skrittsburg-Zentrum (Brisban-Wildnis, Karte 54).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Skrittsburgh Center (meta event) 3209441, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Skrittsburg-Zentrum: Kommt in den Trupp, Treffpunkt bei den Skritt-Tunneln [&BF8AAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Beschützt den Skritt-König vor Banditen, Inquestur-Spionen, dem Zerstörer-Krebs und dem Albtraumhof.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "König",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Stirbt der König: Sichert Ostend, Hügelstatt und die Tunnel.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Tore",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              54
+            ],
+            "name": "Brisban-Wildnis: Skrittsburg-Zentrum",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Caledon-Wald: Champion der Sonne (Caledon-Wald, Karte 34).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Champion of the Sun 2712594, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Champion der Sonne: Kommt in den Trupp, Treffpunkt bei den vier Bestien [&BD8BAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Besiegt Meztli (Krebse), Xiuhcoatl (Drachen), Pisti (Moas) und Michin (Quallen) in beliebiger Reihenfolge.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Bestien",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Bezwingt Xolotl!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Xolotl",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              34
+            ],
+            "name": "Caledon-Wald: Champion der Sonne",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Provinz Metrica: Überwältigende Energie (Provinz Metrica, Karte 35).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Power Overwhelming (meta event) 2209801, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Überwältigende Energie: Kommt in den Trupp, Treffpunkt beim Kraftwerk [&BEcAAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Vertreibt die Inquestur, holt die gestohlenen Golems zurück und tötet den Luft-Elementar.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Golems",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Fangt die Saboteure ab, bevor sie das Kraftwerk erreichen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Saboteure",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              35
+            ],
+            "name": "Provinz Metrica: Überwältigende Energie",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Mahlstromgipfel: Von der Winde verweht (Mahlstromgipfel, Karte 39).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Toil for the Coil 2712863, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Von der Winde verweht: Kommt in den Trupp, Treffpunkt bei Gallant's Folly und der Ewigkeitswinde [&BNMCAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet die Höhlentrolle, die Gallant's Folly angreifen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Trolle",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Brecht in die Ewigkeitswinde ein und erobert die Zhaitan- und Zerstörer-Labore.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Winde",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              39
+            ],
+            "name": "Mahlstromgipfel: Von der Winde verweht",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Funkenschwärmersumpf: Fort Gleichschritt (Funkenschwärmersumpf, Karte 53).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Assault on Fort Cadence 2795001, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Fort Gleichschritt: Kommt in den Trupp, Treffpunkt bei Fort Gleichschritt [&BMUBAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Versenkt die Ash Horizon und erobert das Strandlager zurück.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Strand",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Verteidigt den Südeingang, die nördlichen Ruinen und die Mitte.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Fort",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              53
+            ],
+            "name": "Funkenschwärmersumpf: Fort Gleichschritt",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Funkenschwärmersumpf: Sagenumwobener Djannor (Funkenschwärmersumpf, Karte 53).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Danger at Fabled Djannor 3176233, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Sagenumwobener Djannor: Kommt in den Trupp, Treffpunkt beim Sagenumwobenen Djannor [&BNABAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Bewacht die Vorräte der United Arcanist und den Drosselrankenschlund und eskortiert die Quaggan.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Verteidigen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              53
+            ],
+            "name": "Funkenschwärmersumpf: Sagenumwobener Djannor",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Funkenschwärmersumpf: Zintl-Heiligtum (Funkenschwärmersumpf, Karte 53).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Protecting the Zintl Holy Grounds 2713477, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Zintl-Heiligtum: Kommt in den Trupp, Treffpunkt beim Zintl-Heiligtum [&BMgBAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Verteidigt Swampwatch, Shorewatch und den Südstrand oder erobert sie zurück.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Außenposten",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Haltet die Tore und sichert das Heiligtum.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Heiligtum",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              53
+            ],
+            "name": "Funkenschwärmersumpf: Zintl-Heiligtum",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Fluchküste: Tore von Arah (Fluchküste, Karte 62).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Gates of Arah 3161277, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Tore von Arah: Kommt in den Trupp, Treffpunkt beim Wichtigtuergipfel [&BB4DAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Eskortiert Kriegsmeister Chan zum Schaft-Ankerplatz und sichert das Aufmarschgebiet.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Marsch",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Sammelt Schrott für Dexa, ruft per Signal Verstärkung und eskortiert Gelehrte Didi.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Vorbereiten",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Erobert die Tore von Arah und haltet sie gegen die Auferstandenen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Verteidigen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              62
+            ],
+            "name": "Fluchküste: Tore von Arah",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Fluchküste: Südlicher Vormarsch (Fluchküste, Karte 62).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Pact Operation Southern Advancement 3191101, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Südlicher Vormarsch: Kommt in den Trupp, Treffpunkt beim Bußfertigen Lager [&BBkDAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Eskortiert Almonia, baut das Bußfertige Lager wieder auf, haltet es und räumt den Tunnel.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Lager",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Sichert und verteidigt das Zufluchtstor, dann stoßt zu Jofasts Lager und zum Wichtigtuergipfel vor.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Zuflucht",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              62
+            ],
+            "name": "Fluchküste: Südlicher Vormarsch",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Fluchküste: Tempel des Grenth (Fluchküste, Karte 62).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Temple of Grenth 3011207, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Tempel des Grenth: Kommt in den Trupp, Treffpunkt beim Marsch zum Tempel des Grenth [&BBsDAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Eskortiert den Einsatztrupp zur Todesblick-Fackel und beschützt die Kanone von Taktikerin Footi.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Marsch",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Eskortiert Hüter Jonez Totenlauf zum Tempel und erobert ihn.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Tempel",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              62
+            ],
+            "name": "Fluchküste: Tempel des Grenth",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Fluchküste: Tempel der Melandru (Fluchküste, Karte 62).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Temple of Melandru 2940412, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Tempel der Melandru: Kommt in den Trupp, Treffpunkt bei Gavbeorns Anlegestelle [&BBoDAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Erobert Gavbeorns Anlegestelle zurück und haltet sie.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Anlegestelle",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Eskortiert Magister Izzmek und entzündet die Schiffssignalfeuer.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Leuchtfeuer",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet den Priester der Melandru und bewacht dann den Unterbrecher, während er den Tempel reinigt.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Tempel",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              62
+            ],
+            "name": "Fluchküste: Tempel der Melandru",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Malchors Sprung: Bauxit-Alchemikalien (Malchors Sprung, Karte 65).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Bashing Bauxite Alchemicals 3228873, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Bauxit-Alchemikalien: Kommt in den Trupp, Treffpunkt bei der Absturzstelle der Gerüchte [&BKgCAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Sprecht mit dem Leitenden Agenten Bodd, eskortiert den Einsatztrupp und beschützt Technikagent Frazz an der Tür.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Eingang",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Zerstört den Golem Typ V und flieht durch das Inquestur-Tor, bevor die Selbstzerstörung greift.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Golem",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              65
+            ],
+            "name": "Malchors Sprung: Bauxit-Alchemikalien",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Malchors Sprung: Kathedrale des Ewigen Leuchtens (Malchors Sprung, Karte 65).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Cathedral of Eternal Radiance (meta event) 3010814, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Kathedrale des Ewigen Leuchtens: Kommt in den Trupp, Treffpunkt bei der Kathedrale der Lyssa [&BK0CAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Erobert und deaktiviert die drei Siegel der Lyssa: teilt euch auf.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Siegel",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet die Verdorbene Hohepriesterin der Lyssa und haltet dann die Kathedrale.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Priesterin",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              65
+            ],
+            "name": "Malchors Sprung: Kathedrale des Ewigen Leuchtens",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Malchors Sprung: Kathedrale der Zephyre (Malchors Sprung, Karte 65).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Cathedral of Zephyrs (meta event) 3228989, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Kathedrale der Zephyre: Kommt in den Trupp, Treffpunkt beim Altar der Gezeiten [&BLACAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Eskortiert Historiker Vermoth zum Altar und brecht das Siegel auf der Dwayna-Statue.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Vermoth",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Eskortiert Malchor, damit er den Schutz der Statue bricht, dann haltet die Kathedrale.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Malchor",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              65
+            ],
+            "name": "Malchors Sprung: Kathedrale der Zephyre",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Malchors Sprung: Truppen des Pakts, vorwärts! (Malchors Sprung, Karte 65).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Pact troops, move out! 3164966, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Truppen des Pakts, vorwärts! Kommt in den Trupp, Treffpunkt beim Östlichen Säulengang [&BKkCAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Eskortiert die Truppen zum Östlichen Säulengang und zu den Hoffnungsfällen und verteidigt beide Lager.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Lager",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              65
+            ],
+            "name": "Malchors Sprung: Truppen des Pakts, vorwärts!",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Malchors Sprung: Der Pfad nach Arah (Malchors Sprung, Karte 65).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The Path to Arah 2713324, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Der Pfad nach Arah: Kommt in den Trupp, Treffpunkt bei den Karstebenen [&BKcCAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Baut die Trébuchets wieder auf, eskortiert die Truppen zur Gefolgebrücke und brecht die Belagerung bei Bayt Ibadah.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Pfad",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              65
+            ],
+            "name": "Malchors Sprung: Der Pfad nach Arah",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Malchors Sprung: Der Weg in den Untergang (Malchors Sprung, Karte 65).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The Road to Ruin 3174652, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Der Weg in den Untergang: Kommt in den Trupp, Treffpunkt bei Wren [&BKwCAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Eskortiert die Truppen zum Wren-Lager und zur Gefolgebrücke; räumt das Aufmarschgebiet des Pakts.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Straße",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              65
+            ],
+            "name": "Malchors Sprung: Der Weg in den Untergang",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Meerenge der Verwüstung: Tempel des Balthasar (Meerenge der Verwüstung, Karte 51).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Central Invasion of Orr 2795013, Northern Invasion of Orr 2795024, Southern Invasion of Orr 3007267, Temple of Balthazar 2713510, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Tempel des Balthasar: Kommt in den Trupp, Treffpunkt beim Fort der Dreifaltigkeit [&BO4CAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Drei Angriffswege: Nord (Stentor-Kanonade), Mitte (Megalaser), Süd (Thunderhead Battery). Teilt euch auf!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Invasionen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Eskortiert den Trupp jedes Wegs zum Sammelpunkt am Paradeplatz. Mehr Wege dort machen es leichter.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Sammelpunkt",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Nehmt den Ring am Altar des Verrats ein, dann tötet den Priester des Balthasar. AoE auf die Adds, raus aus roten Kreisen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Altar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              51
+            ],
+            "name": "Meerenge der Verwüstung: Tempel des Balthasar",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Schauflerschreck-Klippen: Auf der Jagd nach Wissen (Schauflerschreck-Klippen, Karte 26).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: In Pursuit of Knowledge 2712737, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Auf der Jagd nach Wissen: Kommt in den Trupp, Treffpunkt bei den Lagern in der Mitte [&BF4CAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Haltet die Fridgardr-Hütte und die Feuerbasis Maulek gegen die Schaufler.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Lager",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Setzt der Belagerung der Mantelet-Zuflucht durch die Schaufler ein Ende.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Belagerung",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              26
+            ],
+            "name": "Schauflerschreck-Klippen: Auf der Jagd nach Wissen",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Eisklamm-Sund: Das Eis brechen (Eisklamm-Sund, Karte 30).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Breaking the Ice 3193284, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Das Eis brechen: Kommt in den Trupp, Treffpunkt bei der Windewacht [&BH0CAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Vertreibt die Söhne Svanirs aus der Windewacht und haltet sie.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Windewacht",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Eskortiert den Sprengstoff zum Grabhügelheim und hebt die Macht des Totems auf.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Grabhügelheim",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              30
+            ],
+            "name": "Eisklamm-Sund: Das Eis brechen",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Eisklamm-Sund: Unterstützung für die Revolution (Eisklamm-Sund, Karte 30).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Abetting a Revolution 2712822, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Unterstützung für die Revolution: Kommt in den Trupp, Treffpunkt bei der Bohrterrasse [&BHoCAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Vier Schaufler-Generäle zugleich (Artillerie, Resonator, Disaggregator, Ausgrabung): teilt euch auf!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Generäle",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet den Kommissar, der an die Oberfläche kommt, und verteidigt die Träger der Rebellen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Kommissar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              30
+            ],
+            "name": "Eisklamm-Sund: Unterstützung für die Revolution",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Lornars Pass: Ein untypischer Pirat (Lornars Pass, Karte 27).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: An Unlikely Pirate 3222643, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Ein untypischer Pirat: Kommt in den Trupp, Treffpunkt bei Jetsam Isle [&BOgAAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet die vier Besatzungsmeister zugleich: Chanterlay, Dreggs, Drothan und Plageschuss.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Besatzungsmeister",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet Käpt'n Treibgut!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Treibgut",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              27
+            ],
+            "name": "Lornars Pass: Ein untypischer Pirat",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Lornars Pass: Dampf-Aufstand (Lornars Pass, Karte 27).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Steam Insurgence 2712823, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Dampf-Aufstand: Kommt in den Trupp, Treffpunkt bei Afgar's Steading [&BFMGAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Zerstört die Dampfportale und hindert die Fabrikatoren daran, den Außenposten zu bauen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Portale",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Rettet die Forscher der Abtei, stoppt den Kommandotrupp und haltet Afgar's Steading.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Verteidigen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              27
+            ],
+            "name": "Lornars Pass: Dampf-Aufstand",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Schneekuhlenhöhen: Die Kodan-Klaue (Schneekuhlenhöhen, Karte 31).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The Kodan Claw 3171226, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Die Kodan-Klaue: Kommt in den Trupp, Treffpunkt beim Lied des Letzten Exils [&BLwAAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Eskortiert den Quaggan-Gesandten zum Lager der Kodan.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gesandter",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Beschützt Eisharke vor dem Largos-Assassinen; fällt die Klaue, helft beim Turnier.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Klaue",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              31
+            ],
+            "name": "Schneekuhlenhöhen: Die Kodan-Klaue",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Baumgrenzen-Fälle: Nonmoa-See (Baumgrenzen-Fälle, Karte 29).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Nonmoa Lake (meta event) 2648846, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Nonmoa-See: Kommt in den Trupp, Treffpunkt beim Nonmoa-See [&BEkCAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Verteidigt Häuptling Eztlitl und die Quaggan, tötet die Krait-Hexe und den Riesenhai.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "See",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              29
+            ],
+            "name": "Baumgrenzen-Fälle: Nonmoa-See",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Core Tyria (DE): Wanderer-Hügel: Angriff auf den Svanir-Dom (Wanderer-Hügel, Karte 28).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Assault on Svanir's Dome 2713197, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Angriff auf den Svanir-Dom: Kommt in den Trupp, Treffpunkt beim Svanir-Dom [&BHoBAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Erobert den Ost- und den Westturm.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Türme",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Nehmt die Mitte des Doms ein, dann tötet den Anführer der Söhne Svanirs.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Dom",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle fürs Mitmachen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              28
+            ],
+            "name": "Wanderer-Hügel: Angriff auf den Svanir-Dom",
+            "type": "chain"
+          }
+        ],
+        "name": "Core Tyria (DE)",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

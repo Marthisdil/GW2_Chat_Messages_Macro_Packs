@@ -1,0 +1,540 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "The Icebrood Saga pack: Grothmar Valley: Ceremony of the Sacred Flame (Grothmar Valley, map 1330).\nStarts (UTC): 00:10 02:10 04:10 06:10 08:10 10:10 12:10 14:10 16:10 18:10 20:10 22:10\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Ceremony of the Sacred Flame 3221792, event timer data 3217039.\nBuilt 2026-12-23 03:59 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Ceremony of the Sacred Flame soon in Grothmar Valley! Join the squad at the effigy in Flame Legion Camp, waypoint Dalada Forest [&BA4MAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Damage the champion fire elemental so the Flame Legion can siphon its power. A big CC hit at the start (springer dismount) helps.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Elemental",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Carry the flame: light your torch at the brazier and throw it ahead before it runs out; the next player lights up in the fire.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Torches",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Light the effigy before sunrise!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Effigy",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The effigy burns. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1330
+            ],
+            "name": "Grothmar Valley: Ceremony of the Sacred Flame",
+            "type": "chain"
+          },
+          {
+            "chain_note": "The Icebrood Saga pack: Grothmar Valley: Haunting of Doomlore Shrine (Grothmar Valley, map 1330).\nStarts (UTC): 00:38 02:38 04:38 06:38 08:38 10:38 12:38 14:38 16:38 18:38 20:38 22:38\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The Haunting of Doomlore Shrine 3221801, event timer data 3217039.\nBuilt 2026-12-23 03:59 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Doomlore Shrine soon in Grothmar Valley! Join the squad, waypoint Dalada Forest [&BA4MAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escort the shaman to Doomlore Shrine.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Escort",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Defend the Flame Legion shaman while he summons Murakai, Doomlore's Bane.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Summoning",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill Murakai!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Murakai",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Doomlore Shrine is safe for now. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1330
+            ],
+            "name": "Grothmar Valley: Haunting of Doomlore Shrine",
+            "type": "chain"
+          },
+          {
+            "chain_note": "The Icebrood Saga pack: Grothmar Valley: Ooze Pit Trials (Grothmar Valley, map 1330).\nStarts (UTC): 01:05 03:05 05:05 07:05 09:05 11:05 13:05 15:05 17:05 19:05 21:05 23:05\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The Ooze Pit Trials 3221802, event timer data 3217039.\nBuilt 2026-12-23 03:59 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Ooze Pit Trials soon! Join the squad, waypoint Wardowns [&BPgLAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Pledge to a lane (Ash, Blood or Iron) with its captain or soldier at the lane entrance.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Pledge",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Finish both trials in your lane: control points and poison wells, filling the vent with oil, or clearing oozes and obstructions.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Trials",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill the grand champion ooze (a different foe appears if a legion failed).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Champion",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Trials complete. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1330
+            ],
+            "name": "Grothmar Valley: Ooze Pit Trials",
+            "type": "chain"
+          },
+          {
+            "chain_note": "The Icebrood Saga pack: Grothmar Valley: A Concert for the Ages (Grothmar Valley, map 1330).\nStarts (UTC): 01:40 03:40 05:40 07:40 09:40 11:40 13:40 15:40 17:40 19:40 21:40 23:40\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: A Concert for the Ages 3221789, event timer data 3217039.\nBuilt 2026-12-23 03:59 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Concert for the Ages soon in the Crag, east of Wardowns [&BPgLAAA=] Join the squad and enjoy the show!"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Keep the crowd on the show: do the mini events as they pop, and kill the Crazed Fans before they down the band.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Mini events",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Stop the haywire concert finale and deal with Pyrotorrick!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Finale",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "What a show! Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1330
+            ],
+            "name": "Grothmar Valley: A Concert for the Ages",
+            "type": "chain"
+          },
+          {
+            "chain_note": "The Icebrood Saga pack: Bjora Marches: Champion of the Ice Dragon (Bjora Marches, map 1343).\nStarts (UTC): 01:05 03:05 05:05 07:05 09:05 11:05 13:05 15:05 17:05 19:05 21:05 23:05\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Champion of the Ice Dragon 3181481, event timer data 3217039.\nBuilt 2026-12-23 03:59 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Drakkar soon in Bjora Marches! Join the squad, waypoint Still Waters Speaking [&BDkMAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Follow Jhavi into Drakkar's lair.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Lair",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Fight Drakkar, and kill the champions of Eagle, Ox and Wolverine. Time limit 35 minutes.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Drakkar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The whispers are quiet. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1343
+            ],
+            "name": "Bjora Marches: Champion of the Ice Dragon",
+            "type": "chain"
+          },
+          {
+            "chain_note": "The Icebrood Saga pack: Bjora Marches: Storms of Winter (Bjora Marches, map 1343).\nJora's Keep (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45\nShards (UTC): 00:00 02:00 04:00 06:00 08:00 10:00 12:00 14:00 16:00 18:00 20:00 22:00\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Storms of Winter 3221799, event timer data 3217039.\nBuilt 2026-12-23 03:59 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Storms of Winter soon at Jora's Keep! Join the squad, waypoint Jora's Keep [&BCcMAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Build the keep's defenses: bonfires clear frozen stacks and arrow carts hit enemies.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Prepare",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Keep the enemies off the Raven shrines so Weibe can charge. Kill what captures, close the portals, ignore the bombers.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Shrines",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Split north, south and west: destroy the three corrupted shards and all nine Svanir ballistae.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Shards",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Slow the icebrood construct marching down the road, pull the chains, and kill the champions.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Construct",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The blizzard is gone and Raven protects the keep. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1343
+            ],
+            "name": "Bjora Marches: Storms of Winter",
+            "type": "chain"
+          },
+          {
+            "chain_note": "The Icebrood Saga pack: Drizzlewood Coast: South (Battle Cry) (Drizzlewood Coast, map 1371).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Battle Cry 3212481, Vloxen Mine (meta event) 2097166, Fort Defiance (meta event) 2447114, Leadfoot Village (meta event) 2097167, Petraj Overlook (meta event) 3054196, Port Cascadia (meta event) 2447115, Lighthouse Point (meta event) 3054228, event timer data 3217039.\nBuilt 2026-12-23 03:59 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Drizzlewood south (Battle Cry)! Join the squad and pick a side, West (Vloxen Mine) or East (Petraj Overlook). Base Camp [&BGQMAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "West: Vloxen Mine, then Fort Defiance, then Leadfoot Village. Raise troop morale by doing events, then assault.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "West",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "East: Petraj Overlook, then Port Cascadia, then Lighthouse Point. Raise troop morale, then assault.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "East",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Held bases get sieged: defend them until the Dominion falls back to Wolf's Crossing.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Defend",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Both sides meet at the Wolf's Crossing bridge: push across! Thanks, everyone.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1371
+            ],
+            "name": "Drizzlewood Coast: South (Battle Cry)",
+            "type": "chain"
+          },
+          {
+            "chain_note": "The Icebrood Saga pack: Drizzlewood Coast: North (Drizzlewood Coast, map 1371).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Alluring Sabotage 3212482, Assault on the Frost Citadel 3135295, event timer data 3217039.\nBuilt 2026-12-23 03:59 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Drizzlewood north! Join the squad, waypoint Forward Camp [&BHIMAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Push over Wolf's Crossing, then lure out and kill the four Dominion tribunes to take their regions.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Tribunes",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Frost Citadel: capture landing sites, build the siege engines, shoot the gate open.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Citadel",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Destroy the Ruinbringer in the hangar, then the machines in the conversion chamber.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Hangar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Help your allies escape before the citadel crumbles!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Escape",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Claw of Jormag: 20 minutes to drive it from the spire, then finish it in the canyon.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Claw of Jormag",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The Claw is down. Collect your rewards before the storm. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1371
+            ],
+            "name": "Drizzlewood Coast: North",
+            "type": "chain"
+          }
+        ],
+        "name": "The Icebrood Saga",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

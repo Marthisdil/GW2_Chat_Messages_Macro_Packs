@@ -1,0 +1,156 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Living World Season 2 pack: Dry Top: Crash Site and Sandstorm (Dry Top, map 988).\nCrash Site (UTC): 00:00 01:00 02:00 03:00 04:00 05:00 06:00 07:00 08:00 09:00 10:00 11:00 12:00 13:00 14:00 15:00 16:00 17:00 18:00 19:00 20:00 21:00 22:00 23:00\nSandstorm (UTC): 00:40 01:40 02:40 03:40 04:40 05:40 06:40 07:40 08:40 09:40 10:40 11:40 12:40 13:40 14:40 15:40 16:40 17:40 18:40 19:40 20:40 21:40 22:40 23:40\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Crash Site (meta event) 3221804, Sandstorm! 3221806, event timer data 3217039.\nBuilt 2026-12-23 04:00 UTC with tools/meta_pack (facts read 2026-12-23 03:57 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Dry Top Crash Site: join the squad! Help the Zephyrites to raise their Favor before the sandstorm. Meet at Prosperity [&BHoHAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Do the events around Dry Top: every success raises Favor of the Zephyrites (up to tier 6) before the storm hits.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Favor",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Sandstorm! Escort Haze, blow the cave-in debris, stop the skritt and kill the rare champions.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Sandstorm",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The storm uncovers buried locked chests: use Zephyrite lockpicks.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Chests",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The sandstorm is over. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              988
+            ],
+            "name": "Dry Top: Crash Site and Sandstorm",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Living World Season 2 pack: The Silverwastes: Breach and Vinewrath (The Silverwastes, map 1015).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Foothold 2972114, The Breach 3011000, Mordrem Vinewrath 3123444, Time Out (meta event) 3127720, event timer data 3217039.\nBuilt 2026-12-23 04:00 UTC with tools/meta_pack (facts read 2026-12-23 03:57 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Silverwastes train! Join the squad, waypoint Camp Resolve [&BH8HAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Take all four forts (Red Rock, Indigo, Blue Oasis, Amber) and escort supplies. Defend them and repair walls to fill the Pact gauge.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Forts",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The Breach: five champions, 5 minutes! Jump down the holes in the forts: Copper, Iron, Silver and Gold, Platinum.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Breach",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Vinewrath: split evenly into three lanes and guard the siege carriers and ammo caches. The open (red door) lane breaks first.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Vinewrath",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Time Out: 18 minutes' break. Kill the champions and open nightmare pods in the Tangled Labyrinth.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Time Out",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for riding the train, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1015
+            ],
+            "name": "The Silverwastes: Breach and Vinewrath",
+            "type": "chain"
+          }
+        ],
+        "name": "Living World Season 2",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

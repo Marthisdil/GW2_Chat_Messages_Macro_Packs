@@ -1,0 +1,343 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Pack Heart of Thorns (FR) : Orée d'émeraude : boss de nuit (Orée d'émeraude, carte 1052).\nDébut de la nuit (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45\nBoss de la canopée (UTC): 00:10 02:10 04:10 06:10 08:10 10:10 12:10 14:10 16:10 18:10 20:10 22:10\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : Night and the Enemy 3066917, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:49 UTC avec tools/meta_pack (faits lus le 2026-12-19 20:00 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Méta de nuit (Orée d'émeraude) bientôt ! Rejoignez l'escouade, rendez-vous au Campement du Pacte [&BAgIAAA=]."
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La nuit tombe : dispersez-vous en petits groupes. Tenez et renforcez les points, escortez les soldats, apportez les provisions du Pacte et reprenez ceux perdus aux Mordrem.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Nuit : points de ralliement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Les hélicos sont prêts ! Séparez-vous, un groupe par boss de la canopée. Prenez le Pact Chopper à un point de ralliement tenu.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Boss : séparation",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Gwyllion : Envol de Faren [&BO8HAAA=] | Cotoni et Huetzi : Jaka Itzel [&BOAHAAA=] | Tétrade : Bravoure de Mellaggan [&BNUHAAA=]",
+                    "squad_broadcast": false
+                  },
+                  {
+                    "channel": "squad",
+                    "message": "Matriarche vouivre : Campement du Pacte [&BAgIAAA=] | Patriarche vouivre : Pic de l'épave [&BN4HAAA=]",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Boss : points",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tous les boss de la canopée sont morts ! Restez sur la carte jusqu'au lever du jour pour les récompenses. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1052
+            ],
+            "name": "Orée d'émeraude : boss de nuit",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack Heart of Thorns (FR) : Bassin aurique : Tarir (Bassin aurique, carte 1043).\nDébut des pylônes (UTC): 01:30 03:30 05:30 07:30 09:30 11:30 13:30 15:30 17:30 19:30 21:30 23:30\nOctoliane (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : Defending Tarir 3221794, Battle in Tarir 3221790, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:49 UTC avec tools/meta_pack (faits lus le 2026-12-19 20:00 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Méta du Bassin aurique (Tarir) bientôt ! Rejoignez l'escouade, rendez-vous à la Cité des Oubliés [&BMYHAAA=]."
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Pylônes : dispersez-vous et aidez les quatre avant-postes à alimenter leurs pylônes. N [&BN0HAAA=] E [&BGwIAAA=] S [&BAIIAAA=] O [&BAYIAAA=]",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Pylônes : avant-postes",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Pylônes terminés ! Faites les épreuves de l'armure enchantée aux avant-postes, puis allez à votre porte.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Épreuves",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Octoliane : choisissez une porte et restez-y. N [&BN0HAAA=] E [&BGwIAAA=] S [&BAIIAAA=] O [&BAYIAAA=]",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Octoliane : portes",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Nord : pulvérisateurs d'herbicide et tourelles. Est : planez et lâchez les Exalted Bombs. Sud : déplacez les Exalted Explosives (recul, projection, traction). Ouest : devenez un Sporeling.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Octoliane : conseils",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Première Octoliane abattue ! Les trois autres doivent mourir en 2 minutes, sinon elles se soignent.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Limite de temps",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tarir est sauvé ! Merci à tous d'être venus.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1043
+            ],
+            "name": "Bassin aurique : Tarir",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack Heart of Thorns (FR) : Profondeurs verdoyantes : Régent chak (Profondeurs verdoyantes, carte 1045).\nRégent chak (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : King of the Jungle 3208196, Rata Novus Lane 3200389, Nuhoch Lane 2973300, Ogre Lane 2556488, SCAR Lane 2584298, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:49 UTC avec tools/meta_pack (faits lus le 2026-12-19 20:00 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Régent chak des Profondeurs verdoyantes bientôt ! Rejoignez l'escouade : quatre voies (Rata Novus, Nuhochs, Ogres, B.R.U.T.A.L.), environ 15 par voie."
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Répartissez-vous dans les quatre voies, environ 15 chacune. Point central : Confluence des lignes de force [&BPUHAAA=]",
+                    "squad_broadcast": false
+                  },
+                  {
+                    "channel": "squad",
+                    "message": "Voies : Rata Novus [&BAMIAAA=] Nuhochs [&BAwIAAA=] Ogres [&BMwHAAA=] B.R.U.T.A.L. [&BAAIAAA=]",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Voies : séparation",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Attirez le régent : Ogres, cassez les œufs ; Nuhochs, écrasez les nodules ; Rata Novus, alimentez les golems ; B.R.U.T.A.L., défendez la mégatourelle. Quelques-uns par voie bloquent les Chak.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Attirer le régent",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Le régent est là pendant 3 minutes : envoyez tous les dégâts ! Attention aux reculs et restez hors des nuages violets.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Burst",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Régent chak abattu ! Le portail vers le Repli du dragon près de la Confluence des lignes de force reste ouvert un moment. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1045
+            ],
+            "name": "Profondeurs verdoyantes : Régent chak",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack Heart of Thorns (FR) : Repli du dragon (Repli du dragon, carte 1041).\nDébut (UTC): 01:30 03:30 05:30 07:30 09:30 11:30 13:30 15:30 17:30 19:30 21:30 23:30\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : Advancing on the Blighting Towers 3066822, Dragon's Stand (meta event) 3206342, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:49 UTC avec tools/meta_pack (faits lus le 2026-12-19 20:00 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Méta du Repli du dragon bientôt ! Rejoignez l'escouade au Campement de base du Pacte [&BBAIAAA=]. Trois voies, au moins 5 joueurs par voie pour démarrer."
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "3 voies, au moins 5 par tacticien : Nord Jazmei, Centre Dutch, Sud Ranara. Faites les événements d'aide, puis escortez les troupes.",
+                    "squad_broadcast": false
+                  },
+                  {
+                    "channel": "squad",
+                    "message": "Nord : Campement de base du Pacte [&BBAIAAA=] Centre et Sud : Campement de base du Pacte (sud) [&BHoIAAA=]",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Voies : séparation",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escortez les troupes au camp suivant et tuez le crachefeu mordrem. Quand le commandant de la voie arrive, tuez-le avant qu'il atteigne les troupes.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Voies : escorte",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Aux Tours viciées : un petit groupe sur le boss, les autres tournent autour et gardent les 3 Ley Energy Collectors détruits. Le boss est immunisé si l'un d'eux est debout.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Tours",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La Gueule de Mordremoth ! Répartissez-vous sur les îlots : cassez les cosses de perturbation et la végétation, frappez la tête et le corps.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gueule : îlots",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Elle mord une plateforme ! Un groupe l'étourdit, les autres prennent les mortiers de l'hélico écrasé et la bombardent d'en haut.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gueule : mortiers",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Deux îlots sont enroulés ! Tuez vite les champions à l'intérieur, ils se renforcent si on les laisse.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gueule : anneaux",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La Gueule de Mordremoth est vaincue ! Prenez les coffres, la carte ferme dans 25 minutes. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1041
+            ],
+            "name": "Repli du dragon",
+            "type": "chain"
+          }
+        ],
+        "name": "Heart of Thorns (FR)",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

@@ -1,0 +1,343 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Heart of Thorns pack: Verdant Brink: Night bosses (Verdant Brink, map 1052).\nNight starts (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45\nCanopy bosses (UTC): 00:10 02:10 04:10 06:10 08:10 10:10 12:10 14:10 16:10 18:10 20:10 22:10\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Night and the Enemy 3066917, event timer data 3217039.\nBuilt 2026-12-23 03:25 UTC with tools/meta_pack (facts read 2026-12-19 20:00 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Verdant Brink night meta soon! Join the squad, we meet at Pact Encampment [&BAgIAAA=]."
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Night is here: spread out in small groups. Hold and upgrade the rally points, escort soldiers, bring Pact Supplies and retake any rally point the Mordrem take.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Night: rally points",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The choppers are up! Split up, one group per canopy boss. Take the Pact Chopper at a rally point we hold.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Bosses: split up",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Gwyllion: Faren's Flyer [&BO8HAAA=] | Cotoni and Huetzi: Jaka Itzel [&BOAHAAA=] | Tetrad: Mellaggan's Valor [&BNUHAAA=]",
+                    "squad_broadcast": false
+                  },
+                  {
+                    "channel": "squad",
+                    "message": "Wyvern Matriarch: Pact Encampment [&BAgIAAA=] | Wyvern Patriarch: Shipwreck Peak [&BN4HAAA=]",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Bosses: waypoints",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "All canopy bosses down! Stay on the map until daybreak to get the rewards. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1052
+            ],
+            "name": "Verdant Brink: Night bosses",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Heart of Thorns pack: Auric Basin: Tarir (Auric Basin, map 1043).\nPylons start (UTC): 01:30 03:30 05:30 07:30 09:30 11:30 13:30 15:30 17:30 19:30 21:30 23:30\nOctovine (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Defending Tarir 3221794, Battle in Tarir 3221790, event timer data 3217039.\nBuilt 2026-12-23 03:25 UTC with tools/meta_pack (facts read 2026-12-19 20:00 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Auric Basin meta (Tarir) soon! Join the squad, we meet at Forgotten City [&BMYHAAA=]."
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Pylons: spread out and help all four outposts power their pylons. North [&BN0HAAA=] East [&BGwIAAA=] South [&BAIIAAA=] West [&BAYIAAA=]",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Pylons: outposts",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Pylons done! Do the Enchanted Armor challenges at the outposts, then head for your gate.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Challenges",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Octovine: pick one gate and stay on it. North [&BN0HAAA=] East [&BGwIAAA=] South [&BAIIAAA=] West [&BAYIAAA=]",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Octovine: gates",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "North: herbicide sprays and turrets. East: glide and drop Exalted Bombs. South: move the Exalted Explosives with knockbacks, launches or pulls. West: become a Sporeling.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Octovine: gate tips",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "First octovine down! The other three must die within 2 minutes, or they heal back up.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Kill timer",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tarir is safe! Thanks for coming, everyone.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1043
+            ],
+            "name": "Auric Basin: Tarir",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Heart of Thorns pack: Tangled Depths: Chak Gerent (Tangled Depths, map 1045).\nChak Gerent (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: King of the Jungle 3208196, Rata Novus Lane 3200389, Nuhoch Lane 2973300, Ogre Lane 2556488, SCAR Lane 2584298, event timer data 3217039.\nBuilt 2026-12-23 03:25 UTC with tools/meta_pack (facts read 2026-12-19 20:00 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Tangled Depths Chak Gerent soon! Join the squad: four lanes (Rata Novus, Nuhoch, Ogre, SCAR), about 15 people each."
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Split into the four lanes, about 15 each. Central waypoint: Ley-Line Confluence [&BPUHAAA=]",
+                    "squad_broadcast": false
+                  },
+                  {
+                    "channel": "squad",
+                    "message": "Lanes: Rata Novus [&BAMIAAA=] Nuhoch [&BAwIAAA=] Ogre [&BMwHAAA=] SCAR [&BAAIAAA=]",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Lanes: split up",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Lure the Gerent out: Ogre break eggs, Nuhoch stomp nodules, Rata Novus power the golems, SCAR defend the Megathumper. A few per lane stop the chak rushing the cannon.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Lure the Gerent",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The Gerent is up for 3 minutes: all damage on it! Mind the knockbacks and stay out of the purple clouds.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Burn",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Chak Gerent down! The portal to Dragon's Stand near Ley-Line Confluence opens for a while. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1045
+            ],
+            "name": "Tangled Depths: Chak Gerent",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Heart of Thorns pack: Dragon's Stand (Dragon's Stand, map 1041).\nStarts (UTC): 01:30 03:30 05:30 07:30 09:30 11:30 13:30 15:30 17:30 19:30 21:30 23:30\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Advancing on the Blighting Towers 3066822, Dragon's Stand (meta event) 3206342, event timer data 3217039.\nBuilt 2026-12-23 03:25 UTC with tools/meta_pack (facts read 2026-12-19 20:00 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Dragon's Stand meta soon! Join the squad at Pact Base Camp [&BBAIAAA=]. Three lanes need 5+ people each to start."
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Split into 3 lanes, 5+ at each tactician: North Jazmei, Central Dutch, South Ranara. Do the helper events, then escort the troops.",
+                    "squad_broadcast": false
+                  },
+                  {
+                    "channel": "squad",
+                    "message": "North: Pact Base Camp [&BBAIAAA=] Central and South: Pact Base Camp Southern [&BHoIAAA=]",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Lanes: split up",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escort the troops to the next camp and kill the Mordrem Spitfire there. When the lane commander comes, kill him before he reaches the troops.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Lanes: escort",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "At the Blighting Towers: a small group on the boss, everyone else circle the tower and keep all 3 Ley Energy Collectors down. The boss is immune while one is up.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Towers",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Mouth of Mordremoth! Spread over the islands: break the Disruption Pods and vine growth, hit its head and body.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Mouth: islands",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "It's biting a platform! One group stun it, everyone else grab mortars from the crashed chopper and bomb it from above.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Mouth: mortars",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Two islands are coiled! Kill the champions inside fast, they grow stronger if left alone.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Mouth: coils",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The Mouth of Mordremoth is down! Grab the chests, the map closes in 25 minutes. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1041
+            ],
+            "name": "Dragon's Stand",
+            "type": "chain"
+          }
+        ],
+        "name": "Heart of Thorns",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

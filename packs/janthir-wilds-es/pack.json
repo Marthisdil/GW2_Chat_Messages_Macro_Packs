@@ -1,0 +1,413 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Paquete Janthir Wilds (ES): Costas Bajas: Campos de Lucha de Sabuesos (Costas Bajas, mapa 1550).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Sleuth Brawlfields 2906827, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:51 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Campos de Lucha de Sabuesos en Costas Bajas: a mirar y pelear en la arena kodan! Al escuadrón."
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Hay que entrar en la arena para pelear. Alternan combates de práctica y entrenamiento de oseznos, cada 3 a 5 minutos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Combates",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Sentarse en un asiento o hablar con Brushing Branches para las habilidades de ánimo.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Ánimos",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Valle Espinado entra en la arena: ¡a demostrar el temple!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Final",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Buenos combates! ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1550
+            ],
+            "name": "Costas Bajas: Campos de Lucha de Sabuesos",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Janthir Wilds (ES): Janthir Syntri: De Niebla y monstruos (Janthir Syntri, mapa 1554).\nInicio (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Of Mists and Monsters 3210976, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:51 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡De Niebla y monstruos pronto en Janthir Syntri! Al escuadrón, punto de ruta Llanuras Azotadas [&BCoPAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Dividirse a partes iguales: norte a Decima (Kindle Barrens), sur a Greer (Infested Quag). Los dos titanes deben morir con menos de 30 segundos de diferencia.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Dividirse",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Decima: mínimo 3 jugadores en la línea verde a los conductos. Greer: 3 en cada círculo verde. Evitar rojo y morado; llevar purgas al sur.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Mecánicas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Al 75% y 25%: romper la barra de desafío y rodear al jefe en garrabélica, en sentido antihorario, por las puertas.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Fase de garrabélica",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Los titanes se quedan sin banquete. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1554
+            ],
+            "name": "Janthir Syntri: De Niebla y monstruos",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Janthir Wilds (ES): Yermos de Pavesas de Niebla: Valle de la Agonía (Yermos de Pavesas de Niebla, mapa 1575).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Survey: Into the Valley of Agony 2947880, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:51 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Prospección: Hacia el corazón del Valle de la Agonía (carril norte, Yermos de Pavesas de Niebla)!"
+                  },
+                  {
+                    "channel": "map",
+                    "message": "Al escuadrón, punto de ruta Zona de preparación de la Alianza [&BFAPAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Recoger energía de las Nieblas de los enemigos caídos, lanzarla al ensamblaje de jade y escoltarlo por el valle.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Escolta",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Según la cadena: sobrecargar el ensamblaje, mantenerlo vivo ante los titanes o derrotar a Yagon y al ensamblaje capturado.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gran final",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La agonía espectral se ha ido por ahora. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1575
+            ],
+            "name": "Yermos de Pavesas de Niebla: Valle de la Agonía",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Janthir Wilds (ES): Yermos de Pavesas de Niebla: Paso del Espectro (Yermos de Pavesas de Niebla, mapa 1575).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Survey: Wraith's Pass 3037218, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:51 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Prospección: Paso del Espectro (carril central, Yermos de Pavesas de Niebla)!"
+                  },
+                  {
+                    "channel": "map",
+                    "message": "Al escuadrón, punto de ruta Zona de preparación de la Alianza [&BFAPAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Primero ayudar al equipo de prospección: fabricar arcos y tranquilizantes, o programar los gólems y llevarlos a la entrada de las ruinas.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Preparar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Encontrar y destruir el origen del olor del vertido de las Nieblas.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Travesía",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Último paso: sedar a las criaturas para investigarlas, o limpiar la zona mientras los gólems toman muestras.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Prospección",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Prospección hecha! ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1575
+            ],
+            "name": "Yermos de Pavesas de Niebla: Paso del Espectro",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Janthir Wilds (ES): Yermos de Pavesas de Niebla: Corredor del Fenómeno Sangre (Yermos de Pavesas de Niebla, mapa 1575).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Survey: The Blood Phenom's Corridor 2950408, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:51 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Prospección: El Corredor del Fenómeno Sangre (carril sur, Yermos de Pavesas de Niebla)!"
+                  },
+                  {
+                    "channel": "map",
+                    "message": "Al escuadrón, punto de ruta Zona de preparación de la Alianza [&BFAPAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escoltar a la erudita del Priorato Ciana a las ruinas del sur.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Escolta",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Después, rastrear muestras de hematites con la garrabélica y proteger a Ciana, o cuidar los escáneres de las abejas y dar descanso a los fantasmas.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Zona media",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Impedir que Manikaz complete su ritual!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Manikaz",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "El equipo del sur se ha instalado en el laboratorio. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1575
+            ],
+            "name": "Yermos de Pavesas de Niebla: Corredor del Fenómeno Sangre",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Janthir Wilds (ES): Bava Nisos: Un viaje titánico (Bava Nisos, mapa 1574).\nInicio (UTC): 01:20 03:20 05:20 07:20 09:20 11:20 13:20 15:20 17:20 19:20 21:20 23:20\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: A Titanic Voyage 3158862, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:51 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Un viaje titánico pronto en Bava Nisos! Al escuadrón, punto de ruta Arribo del Manto [&BGEPAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Alimentar el hechizo de Livia con energía de la prole del titán, perseguirla dentro del titán y vencer a Lextalion el Despiadado.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Livia",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Dividirse norte, centro y sur y avisar al contacto de estar listos: la alianza asalta los órganos cuando los tres estén listos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Órganos",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Romper las membranas: daño de asedio con tortuga o escamaceleste, o derribar escombros con la cadena de la garrabélica.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Barreras",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Atacar el pulmón del norte, el corazón titánico y el pulmón del sur antes de que la Agonía espectral inunde el cuerpo.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Asalto",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Saevus Saxum está en estado crítico! Reunión en el Nexo Pericardial. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1574
+            ],
+            "name": "Bava Nisos: Un viaje titánico",
+            "type": "chain"
+          }
+        ],
+        "name": "Janthir Wilds (ES)",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

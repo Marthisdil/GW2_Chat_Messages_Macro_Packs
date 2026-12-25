@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-25T21:01:40Z",
+  "author": "Chat Messages",
+  "description": "Callouts for the bigger events of Living World Season 3, from Bloodstone Fen to Draconis Mons.",
+  "id": "living-world-season-3-es",
+  "language": "es",
+  "machine_translated": true,
+  "name": "Living World Season 3 (ES)",
+  "official": true,
+  "submitter": {
+    "id": 98221,
+    "name": "Marthisdil"
+  },
+  "tags": [
+    "lws3",
+    "ls3",
+    "bloodstone maw",
+    "fragmented wastes",
+    "spirits of the canyons",
+    "beacons of koda",
+    "white mantle control",
+    "shrine power grid",
+    "cull the destroyers"
+  ],
+  "type": "metas",
+  "updated": "2026-12-25T21:01:40Z",
+  "version": 1
+}

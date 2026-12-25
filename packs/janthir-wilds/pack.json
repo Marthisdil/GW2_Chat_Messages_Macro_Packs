@@ -1,0 +1,401 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Janthir Wilds pack: Lowland Shore: Sleuth Brawlfields (Lowland Shore, map 1550).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Sleuth Brawlfields 2906827, event timer data 3217039.\nBuilt 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:51 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Sleuth Brawlfields in Lowland Shore: come watch and fight in the kodan arena! Join the squad."
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Step into the arena to fight. Events alternate between sparring matches and cub training, 3 to 5 minutes apart.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Matches",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Sit in a seat or talk to Brushing Branches for cheer skills.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cheering",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Barbed Vale enters the ring: prove your mettle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Final",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Good fights! Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1550
+            ],
+            "name": "Lowland Shore: Sleuth Brawlfields",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Janthir Wilds pack: Janthir Syntri: Of Mists and Monsters (Janthir Syntri, map 1554).\nStarts (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Of Mists and Monsters 3210976, event timer data 3217039.\nBuilt 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:51 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Of Mists and Monsters soon in Janthir Syntri! Join the squad, waypoint Stricken Plains [&BCoPAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Split evenly: north to Decima (Kindle Barrens), south to Greer (Infested Quag). Both titans must die within 30 seconds of each other.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Split",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Decima: at least 3 players stand in the green line to the conduits. Greer: 3 stack on each green circle. Avoid red and purple; bring cleanses south.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Mechanics",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "At 75% and 25%: break the defiance bar, then ride your warclaw counterclockwise around the boss through the gates.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Warclaw phase",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The titans are denied their feast. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1554
+            ],
+            "name": "Janthir Syntri: Of Mists and Monsters",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Janthir Wilds pack: Mistburned Barrens: Valley of Agony (Mistburned Barrens, map 1575).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Survey: Into the Valley of Agony 2947880, event timer data 3217039.\nBuilt 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:51 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Survey: Into the Valley of Agony (north lane, Mistburned Barrens)! Join the squad, waypoint Alliance Staging Ground [&BFAPAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Collect Mists energy from fallen foes and throw it into the jade construct, then escort it through the valley.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Escort",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Depending on the chain: overload the construct, keep it alive against the titans, or defeat Yagon and the captured construct.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Finale",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The spectral agony is gone for now. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1575
+            ],
+            "name": "Mistburned Barrens: Valley of Agony",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Janthir Wilds pack: Mistburned Barrens: Wraith's Pass (Mistburned Barrens, map 1575).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Survey: Wraith's Pass 3037218, event timer data 3217039.\nBuilt 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:51 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Survey: Wraith's Pass (central lane, Mistburned Barrens)! Join the squad, waypoint Alliance Staging Ground [&BFAPAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Help the survey team first: craft bows and tranquilizers, or program the golems and take them to the ruins entrance.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Prepare",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Find and destroy the source of the Mists runoff scent.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Trek",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Last step: tranquilize the creatures for research, or clear the area while the golems take samples.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Survey",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Survey done! Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1575
+            ],
+            "name": "Mistburned Barrens: Wraith's Pass",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Janthir Wilds pack: Mistburned Barrens: Blood Phenom's Corridor (Mistburned Barrens, map 1575).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Survey: The Blood Phenom's Corridor 2950408, event timer data 3217039.\nBuilt 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:51 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Survey: The Blood Phenom's Corridor (south lane, Mistburned Barrens)! Join the squad, waypoint Alliance Staging Ground [&BFAPAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escort Priory Scholar Ciana to the southern ruins.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Escort",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Then either sniff out bloodstone samples with your warclaw and guard Ciana, or protect the scanners from bees and put the ghosts to rest.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Middle",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Stop Manikaz from completing his ritual!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Manikaz",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The southern team has set up at the laboratory. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1575
+            ],
+            "name": "Mistburned Barrens: Blood Phenom's Corridor",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Janthir Wilds pack: Bava Nisos: A Titanic Voyage (Bava Nisos, map 1574).\nStarts (UTC): 01:20 03:20 05:20 07:20 09:20 11:20 13:20 15:20 17:20 19:20 21:20 23:20\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: A Titanic Voyage 3158862, event timer data 3217039.\nBuilt 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:51 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "A Titanic Voyage soon in Bava Nisos! Join the squad, waypoint Mantle's Arrival [&BGEPAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Feed titanspawn energy into Livia's spell, then chase her into the titan and beat Lextalion the Merciless.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Livia",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Split north, central and south and ready up with your contact: the alliance assaults the organ chambers once all three are ready.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Organs",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Break the membranes: turtle or skyscale siege damage, or pull down debris with your warclaw chain.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Barriers",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Attack the North Lung, the titanic heart and the South Lung before Spectral Agony floods the body.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Assault",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Saevus Saxum is critically wounded! Meet in the Pericardial Nexus. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1574
+            ],
+            "name": "Bava Nisos: A Titanic Voyage",
+            "type": "chain"
+          }
+        ],
+        "name": "Janthir Wilds",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

@@ -1,0 +1,432 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Paquete Path of Fire (ES): Oasis de Cristal: Carrera del casino (Oasis de Cristal, mapa 1210).\nInicio (UTC): 00:05 02:05 04:05 06:05 08:05 10:05 12:05 14:05 16:05 18:05 20:05 22:05\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Casino Blitz 3066785, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:08 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Carrera del casino pronto alrededor de Amnoon! Al escuadrón, punto de ruta Amnoon [&BLsKAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tres rondas, 20 minutos: reunir todas las Monedas de casino posibles y vencer a los alborotadores para recuperar las robadas.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Monedas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Hay que detener la Choya Pinata antes de que escape! Cae junto a Amnoon.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Pinata",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Canjear las monedas con un cajero de premios del Grand Sahil Casino.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cajero",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Buena partida. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1210
+            ],
+            "name": "Oasis de Cristal: Carrera del casino",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Path of Fire (ES): Tierras Altas del Desierto: tesoro enterrado (Tierras Altas del Desierto, mapa 1211).\nInicio (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Search for Buried Treasure 3066800, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:08 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Tesoro enterrado pronto en Tierras Altas del Desierto! Al escuadrón, punto de ruta Puesto Avanzado de Makali [&BGsKAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Hacer los eventos para los Treasure Hunting Kits y usarlos para encontrar cofres. 20 minutos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cavar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tesoro encontrado. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1211
+            ],
+            "name": "Tierras Altas del Desierto: tesoro enterrado",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Path of Fire (ES): La Ribera del Elon: El camino a la Ascensión (La Ribera del Elon, mapa 1228).\nRoca del Augurio (UTC): 01:30 03:30 05:30 07:30 09:30 11:30 13:30 15:30 17:30 19:30 21:30 23:30\nÁlter ego (UTC): 01:55 03:55 05:55 07:55 09:55 11:55 13:55 15:55 17:55 19:55 21:55 23:55\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Path to Ascension 3066838, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:08 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡El camino a la Ascensión pronto en La Ribera del Elon! Al escuadrón, punto de ruta Sombra del Augurio [&BFMKAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Ayudar a Kaidenna a conseguir magia de los Olvidados, mantener Second Camp contra los Marcados y llevar la magia al teletransportador del Augurio.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Kaidenna",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Matar al Josso Essher marcado en la cámara de la Ascensión para abrir la Roca del Augurio.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Josso",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Dispersar la magia salvaje que escapa de la Roca del Augurio.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Magia salvaje",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Ir más allá de la realidad para luchar contra el álter ego perturbado.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Álter ego",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La Roca del Augurio vuelve a estar en calma. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1228
+            ],
+            "name": "La Ribera del Elon: El camino a la Ascensión",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Path of Fire (ES): La Desolación: Fauces de Tormento (La Desolación, mapa 1226).\nInicio (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Maws of Torment 3227783, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:08 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Fauces de Tormento pronto! Al escuadrón, punto de ruta Tierras Oscuras [&BKMKAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Debilitar las defensas de las Fauces oeste, norte y este.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Debilitar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escoltar a los tres a la vez: Sola al portal oeste, Afia al norte, Folke al este. Hay que dividirse en tres grupos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Demoledores",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Matar al demoledor forjado legendario fuera de Torment's Watch!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Demoledor",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Los portales están cerrados. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1226
+            ],
+            "name": "La Desolación: Fauces de Tormento",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Path of Fire (ES): La Desolación: Alzamiento de junundu (La Desolación, mapa 1226).\nInicio (UTC): 00:30 01:30 02:30 03:30 04:30 05:30 06:30 07:30 08:30 09:30 10:30 11:30 12:30 13:30 14:30 15:30 16:30 17:30 18:30 19:30 20:30 21:30 22:30 23:30\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Junundu Rising 3221805, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:08 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Alzamiento de junundu pronto! Al escuadrón: Guarida de los Olvidados [&BMEKAAA=] y a oír el plan de los fantasmas en Wayward Watch."
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Recoger cristales de azufre para los cebos de junundu de Chessa, Kane y Larano.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cristales",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Montar en los junundu y destruir los trabuquetes de los Despertados y los cañones de los Forjados. Proteger a la última sierpe.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Sierpes",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Wayward Watch está a salvo. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1226
+            ],
+            "name": "La Desolación: Alzamiento de junundu",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Path of Fire (ES): Dominio de Vabbi: Forjado con fuego (Dominio de Vabbi, mapa 1248).\nInicio (UTC): 00:00 01:00 02:00 03:00 04:00 05:00 06:00 07:00 08:00 09:00 10:00 11:00 12:00 13:00 14:00 15:00 16:00 17:00 18:00 19:00 20:00 21:00 22:00 23:00\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Forged with Fire 3119657, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:08 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Forjado con fuego pronto en La Fundición! Al escuadrón, punto de ruta Palacio de Vehjin [&BO0KAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Matar a los sacerdotes de Balthazar que alimentan las baterías de cañones y destruirlas.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cañonazos",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Matar al comandante forjado campeón.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Comandante",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Matar a los sabuesos legendarios Temar y Tegon!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Sabuesos",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La Fundición es nuestra por ahora. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1248
+            ],
+            "name": "Dominio de Vabbi: Forjado con fuego",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Path of Fire (ES): Dominio de Vabbi: La ira de la serpiente (Dominio de Vabbi, mapa 1248).\nInicio (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Serpents' Ire 3187821, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:08 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡La ira de la serpiente pronto en la Marca! Al escuadrón, punto de ruta Ruinas del Mercado [&BHQKAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Matar Marcados veteranos o superiores para hacer salir a los cinco zelotes (30 minutos). Luego vencerlos en la Gran Corte de Sebelkeh. El CC importa.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Zelotes",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Primero Ysshi Hessani (revive a Pek Rakt Grag). Cambiar cuerpo a cuerpo y distancia cuando resista; matar las chispas cuando sea invulnerable.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Jefes",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La Marca está en calma. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1248
+            ],
+            "name": "Dominio de Vabbi: La ira de la serpiente",
+            "type": "chain"
+          }
+        ],
+        "name": "Path of Fire (ES)",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

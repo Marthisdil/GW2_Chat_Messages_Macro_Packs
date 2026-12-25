@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-25T21:01:40Z",
+  "author": "Chat Messages",
+  "description": "Callouts for the metas of the Maguuma Jungle: the night bosses, Tarir, the Chak Gerent and Dragon's Stand.",
+  "id": "heart-of-thorns",
+  "language": "en",
+  "machine_translated": false,
+  "name": "Heart of Thorns",
+  "official": true,
+  "submitter": {
+    "id": 98221,
+    "name": "Marthisdil"
+  },
+  "tags": [
+    "hot",
+    "maguuma",
+    "night bosses",
+    "tarir",
+    "octovine",
+    "chak gerent",
+    "mouth of mordremoth"
+  ],
+  "type": "metas",
+  "updated": "2026-12-25T21:01:40Z",
+  "version": 1
+}

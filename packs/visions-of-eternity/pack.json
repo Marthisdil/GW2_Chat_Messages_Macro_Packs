@@ -1,0 +1,284 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Visions of Eternity pack: Shipwreck Strand: Hammerhart Rumble (Shipwreck Strand, map 1595).\nStarts (UTC): 00:40 02:40 04:40 06:40 08:40 10:40 12:40 14:40 16:40 18:40 20:40 22:40\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Hammerhart Rumble! 3221796, event timer data 3217039.\nBuilt 2026-12-23 03:53 UTC with tools/meta_pack (facts read 2026-12-23 03:50 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Hammerhart Rumble soon at Twisting Hollows! Join the squad at Pub Canach [&BJEPAAA=] The \"Found\" teleporter in the pub storage area gets you there fast."
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Jessica and Jimmy share one health bar. Check your magnetic charge (plus or minus) and take the matching teleporter: the wrong charge does no damage.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Polarity",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Your charge changes every 25%: swap arenas, and break the defiance bars on the two conduit domes in the middle.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Swaps",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "At 25% both bosses come back to the middle arena. Watch the timer: when it runs out, jump into the water before the machine explodes.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Last stand",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The Hammerharts are down! Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1595
+            ],
+            "name": "Shipwreck Strand: Hammerhart Rumble",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Visions of Eternity pack: Starlit Weald: Secrets of the Weald (Starlit Weald, map 1593).\nStarts (UTC): 01:40 03:40 05:40 07:40 09:40 11:40 13:40 15:40 17:40 19:40 21:40 23:40\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Secrets of the Weald 3221797, event timer data 3217039.\nBuilt 2026-12-23 03:53 UTC with tools/meta_pack (facts read 2026-12-23 03:50 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Secrets of the Weald soon at the Cloister of Stars! Join the squad at Priory Expedition [&BJ4PAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Split to the north, east and south excavators. Stand in the rotating blue field to hurt them. Break the defiance bar at 50%, kill the golems at 75% and 25%.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Excavators",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "All three excavators must die within 30 seconds of the first one, or they repair. Hold at low health and finish together.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Excavator timing",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Gwyllian: if you become a bunny, jump to collect the floating orbs, then break her defiance bar.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Seneschal",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Secrets of the Weald done! Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1593
+            ],
+            "name": "Starlit Weald: Secrets of the Weald",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Visions of Eternity pack: Eternity's Garden: Shackles of the Ancients (Eternity's Garden, map 1622).\nStarts (UTC): 01:15 03:15 05:15 07:15 09:15 11:15 13:15 15:15 17:15 19:15 21:15 23:15\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Shackles of the Ancients 3221798, event timer data 3217039.\nBuilt 2026-12-23 03:53 UTC with tools/meta_pack (facts read 2026-12-23 03:50 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Shackles of the Ancients soon in Eternity's Garden! Join the squad, we gather at Pilgrim's Rest [&BPwPAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Split to the western, northern and eastern chambers: capture and hold all three, then kill the Inquest champions.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "The Forge",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Repair the western, southern and eastern conduits, then gather in the middle of the forge and destroy the All Seer's chains.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Repairs",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Release souls from the feretories and kill the enhanced creatures to sever the six chains.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "The All Seer",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The All Seer is subdued. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1622
+            ],
+            "name": "Eternity's Garden: Shackles of the Ancients",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Visions of Eternity pack: Leyspring Hollows: Depths of Cruelty (Leyspring Hollows, map 1633).\nStarts (UTC): 02:00 05:00 08:00 11:00 14:00 17:00 20:00 23:00\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Depths of Cruelty 3221795, event timer data 3217039.\nBuilt 2026-12-23 03:53 UTC with tools/meta_pack (facts read 2026-12-23 03:50 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Depths of Cruelty soon in Leyspring Hollows! Join the squad at the Hall of Assemblage [&BDYQAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Split in 3: Doyen's Adytum [&BB8QAAA=], Auguratorium and Ley Distributary. Capture the three zones at your site.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Rifts",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Hold your rift while the others fight the golem in the Navarium Core. It kicks the arena out at 75% and 50%: rotate in. Everyone joins at 25%.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Golem",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Split in 2 for the middle platforms: Project 5388 and Subject Gamma. Then rescue the captives.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Experiments",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Head to the upper platform for Kuda and her creation!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Kuda",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kuda is beaten! The map closes soon: loot and leave. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1633
+            ],
+            "name": "Leyspring Hollows: Depths of Cruelty",
+            "type": "chain"
+          }
+        ],
+        "name": "Visions of Eternity",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

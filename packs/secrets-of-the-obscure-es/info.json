@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-25T21:01:40Z",
+  "author": "Chat Messages",
+  "description": "Callouts for the metas of Skywatch Archipelago, Amnytas and Inner Nayos.",
+  "id": "secrets-of-the-obscure-es",
+  "language": "es",
+  "machine_translated": true,
+  "name": "Secrets of the Obscure (ES)",
+  "official": true,
+  "submitter": {
+    "id": 98221,
+    "name": "Marthisdil"
+  },
+  "tags": [
+    "soto",
+    "wizard's tower",
+    "the defense of amnytas",
+    "the road to heitor",
+    "the fangs that gnash",
+    "into the spider's lair",
+    "rifts",
+    "kryptis"
+  ],
+  "type": "metas",
+  "updated": "2026-12-25T21:01:40Z",
+  "version": 1
+}

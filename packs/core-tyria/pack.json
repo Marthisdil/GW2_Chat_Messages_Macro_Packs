@@ -1,0 +1,2316 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Core Tyria pack: Blazeridge: The Ogre Assault (Blazeridge Steppes, map 20).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The Ogre Assault 2713323, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "The Ogre Assault meta: join the squad and meet near Splintercrest Fort [&BFEDAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Defend or retake Splintercrest Fort, then defend Foewatch Encampment.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Forts",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Help Fynn and Kor assault Sootpan Kraal and lure out the ogre beastmaster.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Sootpan Kraal",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              20
+            ],
+            "name": "Blazeridge: The Ogre Assault",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Blazeridge: The Steeleye Span (Blazeridge Steppes, map 20).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The Steeleye Span 2878044, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "The Steeleye Span meta: join the squad and meet near Steeleye Span [&BPoBAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Defend the north and south walls of Steeleye Span.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Walls",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Protect Tribune Steelgrip; if the Span falls, retake it.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Tribune",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              20
+            ],
+            "name": "Blazeridge: The Steeleye Span",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Diessa: A Celebration of Meat (Diessa Plateau, map 32).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: A Celebration of Meat 2646332, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "A Celebration of Meat meta: join the squad and meet near Butcher's Block [&BF8BAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Help at Meatoberfest: cattle, wurm eggs, the plains wurm and the fireworks launchers.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Festival",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              32
+            ],
+            "name": "Diessa: A Celebration of Meat",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Diessa: Flame Legion Battles (Diessa Plateau, map 32).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Flame Legion Battles 2648312, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Flame Legion Battles meta: join the squad and meet near Incendio Templum [&BGIBAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Take back Bloodsaw Mill and the other points, then Incendio Templum.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Capture",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Take down the effigies and hold the temple: it opens the way into Font of Rhand.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Effigies",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              32
+            ],
+            "name": "Diessa: Flame Legion Battles",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Diessa: The Dredge Assault (Diessa Plateau, map 32).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The Dredge Assault 2649518, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "The Dredge Assault meta: join the squad and meet near Bloodcliff Quarry [&BMQDAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Drive the dredge from Bloodcliff Quarry and stop them stealing equipment.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Quarry",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Stop or destroy the barricade at the Burrows of Moledavia and get the equipment back.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Barricade",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              32
+            ],
+            "name": "Diessa: The Dredge Assault",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Fields of Ruin: Ogre Wars (Fields of Ruin, map 21).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Ogre Wars 3180574, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Ogre Wars meta: join the squad and meet near the Bloodgorge Watch front [&BEwBAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Capture Bloodgorge Watch and Sapper's Delve from the ogres.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Watches",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Speak to Maybri Shadowstalker in Bloodgorge Watch to assault Foulbear Kraal.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Kraal",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              21
+            ],
+            "name": "Fields of Ruin: Ogre Wars",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Fireheart Rise: Assault on Atrox (Fireheart Rise, map 22).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Assault on Atrox: Uniting the Grawl 2791987, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Assault on Atrox meta: join the squad and meet near the Atrox Castrum front [&BB0CAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Recruit the three grawl tribes (harpies, God's Skull, Scaldmaw).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Grawl",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill the centurion and take Atrox Castrum, keeping Swordshatter and Bloodsword alive.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Atrox",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              22
+            ],
+            "name": "Fireheart Rise: Assault on Atrox",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Fireheart Rise: Buloh Crossing (Fireheart Rise, map 22).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The Battle for Buloh Crossing 2791989, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Buloh Crossing meta: join the squad and meet near Vidius Castrum [&BBwCAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Protect the engineers laying siege, and get the Flame Legion off the cannons.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Siege",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill the Flame Legion tribune at Vidius Castrum.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Tribune",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              22
+            ],
+            "name": "Fireheart Rise: Buloh Crossing",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Fireheart Rise: Citadel of Flame (Fireheart Rise, map 22).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The Battle for the Citadel of Flame and Senecus Castrum 2791971, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Citadel of Flame meta: join the squad and meet near Senecus Castrum [&BCQCAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Stop the supply cart, then help Sancia Blastfire's sabotage and take Senecus Castrum.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Castrum",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Hold the braziers out and escort Razen the Raider to the Gates of Flame.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gates",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              22
+            ],
+            "name": "Fireheart Rise: Citadel of Flame",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Fireheart Rise: Pact Campaign (Fireheart Rise, map 22).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The Pact Campaign Against the Flame Legion 2791988, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Pact Campaign meta: join the squad and meet near Snow Ridge Camp [&BCECAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Collect ice cores, then guard the Pact's elementals as they hit the towers.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cores",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Destroy the Vorgas Garrison gate and push in.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Vorgas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              22
+            ],
+            "name": "Fireheart Rise: Pact Campaign",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Iron Marches: Devouring the Brand (Iron Marches, map 25).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Devouring the Brand 2726008, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Devouring the Brand meta: join the squad and meet near Brandwatch Encampment [&BOkBAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Protect Sentinel Whiptail while they tame a siege devourer.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Ally",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Clear a path across Lake Desolann, free Sentinels from crystals and destroy devourer nests.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "March",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill the Branded devourer queen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Queen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              25
+            ],
+            "name": "Iron Marches: Devouring the Brand",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Ashford: Battle in the Vault (Plains of Ashford, map 19).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Battle in the Vault 3042678, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Battle in the Vault meta: join the squad and meet near the Old Duke's Estate (Barradin's Vaults) [&BPgGAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Defeat Ivor Trueshot, Pitney and Farrah Cappo, then Horace.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Vaults",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              19
+            ],
+            "name": "Ashford: Battle in the Vault",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Ashford: Battle for Ascalon City (Plains of Ashford, map 19).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The Battle for Ascalon City 2627031, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Battle for Ascalon City meta: join the squad and meet near Ascalon City [&BIcBAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Destroy the two ghostly trebuchets and the soldier and scholar statues.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Statues",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill Siegemaster Lormar!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Lormar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              19
+            ],
+            "name": "Ashford: Battle for Ascalon City",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Gendarran: Ascalon Settlement (Gendarran Fields, map 24).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Assault on Ascalon Settlement 2713198, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Ascalon Settlement meta: join the squad and meet near Ascalon Settlement [&BI8BAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Defend Nebo Terrace against the centaurs, escort the weapons shipment and free prisoners.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Hold",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Events against rock dogs and Tamini moguls weaken the attacks.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Allies",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              24
+            ],
+            "name": "Gendarran: Ascalon Settlement",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Harathi: Thunder Rock (Harathi Hinterlands, map 17).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Assault on Thunder Rock 2806557, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Thunder Rock meta: join the squad and meet near Grey Gritta's Post [&BKkAAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Plant explosives in Barricade Camp and destroy supplies at Recovery Camp.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Sabotage",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Assault Overwatch Camp, destroy the trebuchets and kill the Modniir overlord.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Overlord",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              17
+            ],
+            "name": "Harathi: Thunder Rock",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Kessex: Northeast Kessex Hills (Kessex Hills, map 23).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The Battle for Northeast Kessex Hills 2713409, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Northeast Kessex Hills meta: join the squad and meet near the earthworks [&BLkDAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Hold the earthworks, stop the loggers and capture all three sections.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Earthworks",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Seize and hold Cavernhold Camp.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cavernhold",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              23
+            ],
+            "name": "Kessex: Northeast Kessex Hills",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Kessex: Battle of Fort Salma (Kessex Hills, map 23).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The Battle of Fort Salma 2713606, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Battle of Fort Salma meta: join the squad and meet near Fort Salma [&BAMAAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Break the centaur siege on Fort Salma.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Siege",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Take Greyhoof and Wallwatcher camps.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Camps",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              23
+            ],
+            "name": "Kessex: Battle of Fort Salma",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Queensdale: Battle for Beetletun (Queensdale, map 15).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The Battle for Beetletun 2807147, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Battle for Beetletun meta: join the squad and meet near Beetletun [&BPoAAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Stop centaurs capturing farmers, rescue captives and destroy Holdland Camp's weapon caches.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Farmers",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Retake Tunwatch Redoubt and the farm, and bring sprinkler parts to Clarence.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Retake",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              15
+            ],
+            "name": "Queensdale: Battle for Beetletun",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Brisban: Skrittsburgh Center (Brisban Wildlands, map 54).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Skrittsburgh Center (meta event) 3209441, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Skrittsburgh Center meta: join the squad and meet near the Skritt tunnels [&BF8AAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Protect the skritt king: bandits, Inquest spies, the destroyer crab and the Nightmare Court.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "King",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "If the king dies: secure East End, Hillstead and the tunnels.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gates",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              54
+            ],
+            "name": "Brisban: Skrittsburgh Center",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Caledon: Champion of the Sun (Caledon Forest, map 34).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Champion of the Sun 2712594, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Champion of the Sun meta: join the squad and meet near the four beasts [&BD8BAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Beat Meztli (crabs), Xiuhcoatl (drakes), Pisti (moas) and Michin (jellyfish) in any order.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Beasts",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Defeat Xolotl!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Xolotl",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              34
+            ],
+            "name": "Caledon: Champion of the Sun",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Metrica: Power Overwhelming (Metrica Province, map 35).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Power Overwhelming (meta event) 2209801, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Power Overwhelming meta: join the squad and meet near the power station [&BEcAAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Drive off the Inquest, recover the stolen golems and kill the air elemental.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Golems",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Intercept the saboteurs before they reach the power station.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Bomber",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              35
+            ],
+            "name": "Metrica: Power Overwhelming",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Maelstrom: Toil for the Coil (Mount Maelstrom, map 39).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Toil for the Coil 2712863, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Toil for the Coil meta: join the squad and meet near Gallant's Folly and the Infinite Coil [&BNMCAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill the cave trolls attacking Gallant's Folly.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Trolls",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Break into Infinity Coil and capture the Zhaitan and destroyer labs.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Coil",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              39
+            ],
+            "name": "Maelstrom: Toil for the Coil",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Sparkfly Fen: Fort Cadence (Sparkfly Fen, map 53).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Assault on Fort Cadence 2795001, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Fort Cadence meta: join the squad and meet near Fort Cadence [&BMUBAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Sink the Ash Horizon and retake the beach camp.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Beach",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Defend the southern entrance, the northern ruins and the center.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Fort",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              53
+            ],
+            "name": "Sparkfly Fen: Fort Cadence",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Sparkfly Fen: Fabled Djannor (Sparkfly Fen, map 53).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Danger at Fabled Djannor 3176233, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Fabled Djannor meta: join the squad and meet near Fabled Djannor [&BNABAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Guard the United Arcanist supply and Chokevine Gorge, and escort the quaggans.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Defend",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              53
+            ],
+            "name": "Sparkfly Fen: Fabled Djannor",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Sparkfly Fen: Zintl Holy Grounds (Sparkfly Fen, map 53).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Protecting the Zintl Holy Grounds 2713477, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Zintl Holy Grounds meta: join the squad and meet near the Zintl Holy Grounds [&BMgBAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Defend or retake Swampwatch, Shorewatch and the southern beach.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Outposts",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Hold the gates and keep the holy grounds safe.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Holy Grounds",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              53
+            ],
+            "name": "Sparkfly Fen: Zintl Holy Grounds",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Cursed Shore: Gates of Arah (Cursed Shore, map 62).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Gates of Arah 3161277, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Gates of Arah meta: join the squad and meet near Meddler's Summit [&BB4DAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escort Warmaster Chan to Shank Anchorage and secure the staging area.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "March",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Collect scrap for Dexa, signal for reinforcements and escort Scholar Didi.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Prepare",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Take the Gates of Arah and keep holding them against the Risen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Defend",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              62
+            ],
+            "name": "Cursed Shore: Gates of Arah",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Cursed Shore: Southern Advancement (Cursed Shore, map 62).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Pact Operation Southern Advancement 3191101, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Southern Advancement meta: join the squad and meet near Penitent Camp [&BBkDAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escort Almonia, rebuild and hold Penitent Camp and clear the tunnel.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Camps",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Secure and defend Shelter's Gate, then push to Jofast's Camp and Meddler's Summit.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Shelter",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              62
+            ],
+            "name": "Cursed Shore: Southern Advancement",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Cursed Shore: Temple of Grenth (Cursed Shore, map 62).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Temple of Grenth 3011207, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Temple of Grenth meta: join the squad and meet near the march on the Temple of Grenth [&BBsDAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escort the strike team to Death's Gaze Torch and protect Tactician Footi's cannon.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "March",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escort Keeper Jonez Deadrun to the temple and take it.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Temple",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              62
+            ],
+            "name": "Cursed Shore: Temple of Grenth",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Cursed Shore: Temple of Melandru (Cursed Shore, map 62).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Temple of Melandru 2940412, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Temple of Melandru meta: join the squad and meet near Gavbeorn's Landing [&BBoDAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Reclaim and hold Gavbeorn's Landing.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Landing",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escort Magister Izzmek and light the ship beacons.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Beacons",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill the Priest of Melandru, then guard the interrupter while it cleanses the temple.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Temple",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              62
+            ],
+            "name": "Cursed Shore: Temple of Melandru",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Malchor: Bauxite Alchemicals (Malchor's Leap, map 65).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Bashing Bauxite Alchemicals 3228873, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Bauxite Alchemicals meta: join the squad and meet near the Whispers crash site [&BKgCAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Speak to Senior Agent Bodd, escort the strike team and protect Technical Agent Frazz at the door.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Entry",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Destroy the Mark V golem, then escape through the Inquest gate before the self destruct.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Golem",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              65
+            ],
+            "name": "Malchor: Bauxite Alchemicals",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Malchor: Cathedral of Eternal Radiance (Malchor's Leap, map 65).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Cathedral of Eternal Radiance (meta event) 3010814, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Cathedral of Eternal Radiance meta: join the squad and meet near the Cathedral of Lyssa [&BK0CAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Capture and deactivate the three seals of Lyssa: split up.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Seals",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill the corrupted High Priestess of Lyssa, then hold the cathedral.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Priestess",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              65
+            ],
+            "name": "Malchor: Cathedral of Eternal Radiance",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Malchor: Cathedral of Zephyrs (Malchor's Leap, map 65).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Cathedral of Zephyrs (meta event) 3228989, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Cathedral of Zephyrs meta: join the squad and meet near the Altar of Tempests [&BLACAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escort Historian Vermoth to the altar and break the seal on the statue of Dwayna.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Vermoth",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escort Malchor to break the statue's protection, then hold the cathedral.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Malchor",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              65
+            ],
+            "name": "Malchor: Cathedral of Zephyrs",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Malchor: Pact Troops, Move Out (Malchor's Leap, map 65).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Pact troops, move out! 3164966, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Pact Troops, Move Out meta: join the squad and meet near Eastern Colonnade [&BKkCAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escort troops to the Eastern Colonnade and Hope Falls, and defend both camps.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Camps",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              65
+            ],
+            "name": "Malchor: Pact Troops, Move Out",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Malchor: The Path to Arah (Malchor's Leap, map 65).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The Path to Arah 2713324, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "The Path to Arah meta: join the squad and meet near the Karst Plains [&BKcCAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Rebuild the trebuchets, escort troops to Follower's Bridge and break the siege at Bayt Ibadah.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Path",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              65
+            ],
+            "name": "Malchor: The Path to Arah",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Malchor: The Road to Ruin (Malchor's Leap, map 65).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The Road to Ruin 3174652, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "The Road to Ruin meta: join the squad and meet near the Village of Wren [&BKwCAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escort troops to the Wren encampment and Follower's Bridge; clear the Pact staging area.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Road",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              65
+            ],
+            "name": "Malchor: The Road to Ruin",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Straits: Temple of Balthazar (Straits of Devastation, map 51).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Central Invasion of Orr 2795013, Northern Invasion of Orr 2795024, Southern Invasion of Orr 3007267, Temple of Balthazar 2713510, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Temple of Balthazar meta: join the squad and meet near Fort Trinity [&BO4CAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Three invasion paths: North (Stentor Cannonade), Central (megalasers), South (Thunderhead Battery). Split up!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Invasions",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escort each path's squad to the rally point at Triumph Plaza. More paths there make it easier.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Rally",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Take the Altar of Betrayal ring, then kill the Priest of Balthazar. Use AoE on the adds and stay out of red circles.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Altar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              51
+            ],
+            "name": "Straits: Temple of Balthazar",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Dredgehaunt: In Pursuit of Knowledge (Dredgehaunt Cliffs, map 26).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: In Pursuit of Knowledge 2712737, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "In Pursuit of Knowledge meta: join the squad and meet near the center camps [&BF4CAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Hold Fridgardr Lodge and Firebase Molek against the dredge.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Camps",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Break the dredge siege of Mantelet Refuge.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Siege",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              26
+            ],
+            "name": "Dredgehaunt: In Pursuit of Knowledge",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Frostgorge: Breaking the Ice (Frostgorge Sound, map 30).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Breaking the Ice 3193284, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Breaking the Ice meta: join the squad and meet near Coiled Watch [&BH0CAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Drive the Sons of Svanir from Coiled Watch and hold it.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Watch",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escort the explosives to Barrowstead and nullify the totem's power.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Barrowstead",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              30
+            ],
+            "name": "Frostgorge: Breaking the Ice",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Frostgorge: Abetting a Revolution (Frostgorge Sound, map 30).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Abetting a Revolution 2712822, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Abetting a Revolution meta: join the squad and meet near Bore Lynch [&BHoCAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Four dredge generals at once (artillery, resonator, disaggregation, excavation): split up!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Generals",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill the commissar who comes to the surface, and defend the rebels' carriers.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Commissar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              30
+            ],
+            "name": "Frostgorge: Abetting a Revolution",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Lornar's Pass: An Unlikely Pirate (Lornar's Pass, map 27).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: An Unlikely Pirate 3222643, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "An Unlikely Pirate meta: join the squad and meet near Jetsam Isle [&BOgAAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill the four crewmasters at once: Chanterlay, Dreggs, Drothan and Plagueshot.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Crewmasters",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill Captain Jetsam!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Jetsam",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              27
+            ],
+            "name": "Lornar's Pass: An Unlikely Pirate",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Lornar's Pass: Steam Insurgence (Lornar's Pass, map 27).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Steam Insurgence 2712823, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Steam Insurgence meta: join the squad and meet near Afgar's Steading [&BFMGAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Destroy the steam portals and stop the fabricators building the outpost.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Portals",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Rescue the Priory researchers, stop the command squad and hold Afgar's Steading.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Defend",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              27
+            ],
+            "name": "Lornar's Pass: Steam Insurgence",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Snowden: The Kodan Claw (Snowden Drifts, map 31).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The Kodan Claw 3171226, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "The Kodan Claw meta: join the squad and meet near the Song of Final Exile [&BLwAAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escort the quaggan emissary to the kodan camp.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Envoy",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Protect Ice Raking from the largos assassin; if the Claw falls, help the tournament.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Claw",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              31
+            ],
+            "name": "Snowden: The Kodan Claw",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Timberline: Nonmoa Lake (Timberline Falls, map 29).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Nonmoa Lake (meta event) 2648846, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Nonmoa Lake meta: join the squad and meet near Nonmoa Lake [&BEkCAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Defend Chief Eztlitl and the quaggans, kill the krait witch and the giant shark.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Lake",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              29
+            ],
+            "name": "Timberline: Nonmoa Lake",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Core Tyria pack: Wayfarer: Assault on Svanir's Dome (Wayfarer Foothills, map 28).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Assault on Svanir's Dome 2713197, event timer data 3217039.\nBuilt 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Assault on Svanir's Dome meta: join the squad and meet near Svanir's Dome [&BHoBAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Capture the east and west towers.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Towers",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Take the center of the dome, then kill the leader of the Sons of Svanir.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Dome",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks for coming, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              28
+            ],
+            "name": "Wayfarer: Assault on Svanir's Dome",
+            "type": "chain"
+          }
+        ],
+        "name": "Core Tyria",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}
