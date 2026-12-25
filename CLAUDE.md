@@ -46,6 +46,9 @@ owner's PC) has the design, `docs/design.md`, "Macro pack library", and the plan
 - **Who may approve** is decided in `scripts/approval.py` only: the owner, or a helper for a pack that
   isn't theirs, and always for the newest commit. If nobody knows who sent it (the bot opened it without
   a submission), only the owner.
+- **Merging a pack publishes it** (`scripts/publish.py`), after everything is checked again: the approval,
+  the files against what was approved, PackCheck, and a version newer than the newest release. It needn't
+  be the next one: of several waiting runs GitHub keeps only the last.
 - Owner: GitHub account `Marthisdil`, id `98221`. Compare ids, never names.
 
 ## Fixed names and limits

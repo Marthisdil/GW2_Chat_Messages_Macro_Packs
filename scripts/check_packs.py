@@ -27,7 +27,7 @@ def check_packs(command: list[str], packs: Path, max_format: int) -> list[str]:
     problems, official = [], False
     for folder in sorted(path for path in packs.iterdir() if path.is_dir()):
         try:
-            info = _read_info(folder)
+            info = read_info(folder)
             official = official or info["official"]
             found = _check_pack(command, folder / "pack.json", info["name"], max_format)
         except PackError as error:
@@ -41,7 +41,7 @@ def check_packs(command: list[str], packs: Path, max_format: int) -> list[str]:
     return problems
 
 
-def _read_info(folder: Path) -> dict:
+def read_info(folder: Path) -> dict:
     for name in ("info.json", "pack.json"):
         if not (folder / name).is_file():
             raise PackError(f"{name} is missing")

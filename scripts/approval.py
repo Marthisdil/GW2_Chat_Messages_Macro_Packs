@@ -34,6 +34,12 @@ def post_status(api, number: int) -> None:
         set_status(api, head, REVIEW, state, why)
 
 
+def submission_of(pull: dict) -> int | None:
+    """The issue that a pull request was made from, by the name of its branch."""
+    branch = _SUBMISSION.fullmatch(pull["head"]["ref"])
+    return int(branch[1]) if branch else None
+
+
 def _approved(api, pull: dict) -> tuple[bool, str]:
     if pull["base"]["ref"] != "main" or (pull["head"]["repo"] or {}).get("full_name") != api.repo:
         return False, "Not a pull request from this repository into main"
@@ -89,10 +95,10 @@ def _may_write(api, user: dict) -> bool:
 def _senders(api, pull: dict) -> set[int]:
     """Whose pack it is: the author of the form's issue, and whoever opened the pull request, if not a bot."""
     people = [pull["user"]]
-    branch = _SUBMISSION.fullmatch(pull["head"]["ref"])
-    if branch:
+    number = submission_of(pull)
+    if number:
         try:
-            issue = api.get(f"issues/{branch[1]}")
+            issue = api.get(f"issues/{number}")
         except ApiError as error:
             if error.status not in (404, 410):
                 raise
