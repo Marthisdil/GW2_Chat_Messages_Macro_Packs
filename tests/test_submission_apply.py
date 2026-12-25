@@ -263,10 +263,12 @@ class NewVersion(Case):
         self.assertEqual(self.api.files("submission-7")["packs/library-test/pack.json"], dump(OTHER))
         self.assertIn("ersion 5", self.api.pulls[100]["body"])
 
-    def test_from_the_owner(self):
+    def test_the_owners_own_pack(self):
+        owner = {"id": OWNER_ID, "name": "Marthisdil"}
+        self.api.commit_to_main(published(**self.old, submitter=owner))
         self.api.add_issue(7, "the form", user=(OWNER_ID, "Marthisdil"))
         self.apply(update_of="library-test")
-        self.assertEqual(self.info()["version"], 5)
+        self.assertEqual((self.info()["version"], self.info()["submitter"]), (5, owner))
 
     def refused(self, update_of, why):
         self.apply(update_of=update_of)
@@ -275,6 +277,10 @@ class NewVersion(Case):
 
     def test_from_another_account(self):
         self.api.add_issue(7, "the form", user=(2, "some-player"))  # the same name proves nothing
+        self.refused("library-test", "same GitHub account")
+
+    def test_not_even_from_the_owner(self):
+        self.api.add_issue(7, "the form", user=(OWNER_ID, "Marthisdil"))
         self.refused("library-test", "same GitHub account")
 
     def test_of_nothing(self):

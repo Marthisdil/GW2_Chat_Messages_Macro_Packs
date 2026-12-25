@@ -39,6 +39,10 @@ owner's PC) has the design, `docs/design.md`, "Macro pack library", and the plan
 - Actions are pinned to a commit, with the version as a comment.
 - The scripts use Python's standard library only (3.13). The logic is in the scripts, where it's tested;
   the workflows only call them.
+- **Only the submitter updates a pack** with the form (owner, 2026-12-25; the addon's design and plan
+  still say "or the owner"). For a mistake, the owner asks on the pack's issue; taking down is final. A
+  pull request the owner opens and merges by hand may still change a pack, for emergencies: it keeps
+  `submitter` as it is.
 - Owner: GitHub account `Marthisdil`, id `98221`. Compare ids, never names.
 
 ## Fixed names and limits

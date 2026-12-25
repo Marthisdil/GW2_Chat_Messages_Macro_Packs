@@ -19,7 +19,7 @@ from check_packs import load_pin, run_check
 from contents import contents_md, cut_md, md_code, md_list, points, points_md
 from forms import SHARE, share_fields
 from github_api import Api, ApiError, download
-from packlib import OWNER_ID, PackError, check_info, dump, make_id, name_tree, sections, valid_id
+from packlib import PackError, check_info, dump, make_id, name_tree, sections, valid_id
 
 MAX_FILE = 1024 * 1024
 MAX_NAMES = 32 * 1024  # of a pack in packs.json
@@ -216,7 +216,7 @@ def _earlier(main: _Main, pack_id: str, account: int) -> dict | None:
         raise PackError(f"There's no pack with the id {pack_id}. The website shows the id with the pack. Leave "
                         f"\"{SHARE['update_of']}\" empty for a new pack.")
     info = main.info(pack_id)
-    if account not in (info["submitter"]["id"], OWNER_ID):
+    if account != info["submitter"]["id"]:  # not even the owner, so a pack never changes hands
         raise PackError(f"A new version of {pack_id} has to come from the same GitHub account as the pack. Leave "
                         f"\"{SHARE['update_of']}\" empty to send yours as a new pack.")
     return info
