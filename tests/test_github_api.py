@@ -23,8 +23,8 @@ class TheApi(unittest.TestCase):
         self.server = LocalServer(self)
         self.api = Api("some-player/packs", "a-token")
 
-    def answer(self, path, value, status=200):
-        self.server.answers["/repos/some-player/packs/" + path] = (status, {}, json.dumps(value).encode())
+    def answer(self, path, value, status=200, **headers):
+        self.server.answers["/repos/some-player/packs/" + path] = (status, headers, json.dumps(value).encode())
 
     def test_get(self):
         self.answer("issues/7", {"number": 7})
@@ -37,10 +37,18 @@ class TheApi(unittest.TestCase):
         self.assertEqual(self.api.get("issues", state="open", labels="a&b"), [])
 
     def test_get_all_reads_every_page(self):
-        self.answer("issues?state=all&per_page=100&page=1", list(range(100)))
-        self.answer("issues?state=all&per_page=100&page=2", list(range(100, 200)))
-        self.answer("issues?state=all&per_page=100&page=3", [])
-        self.assertEqual(self.api.get_all("issues", state="all"), list(range(200)))
+        def link(*names):
+            return ", ".join(f'<https://api.github.com/x?page=9>; rel="{name}"' for name in names)
+        pages = "issues?state=all&per_page=100&page="
+        self.answer(pages + "1", list(range(97)), Link=link("next", "last"))  # GitHub may send fewer than asked
+        self.answer(pages + "2", [], Link=link("prev", "next", "last"))
+        self.answer(pages + "3", list(range(97, 197)), Link=link("prev", "first"))
+        self.assertEqual(self.api.get_all("issues", state="all"), list(range(197)))
+        self.assertEqual(len(self.server.seen), 3)
+
+    def test_get_all_of_one_page(self):
+        self.answer("issues?per_page=100&page=1", [1])
+        self.assertEqual(self.api.get_all("issues"), [1])
 
     def test_send(self):
         self.answer("issues/7/comments", {"id": 1}, 201)
@@ -54,12 +62,13 @@ class TheApi(unittest.TestCase):
         self.assertEqual(self.server.seen[0][4], b"")
 
     def test_an_error_says_what_and_why(self):
-        self.answer("issues/7", {"message": "No\n::error::x"}, 403)
+        self.answer("issues/7", {"message": "No\n::error::x ##[error]"}, 403)
         with self.assertRaises(ApiError) as caught:
             self.api.get("issues/7")
         self.assertEqual(caught.exception.status, 403)
         self.assertIn("issues/7", str(caught.exception))
         self.assertNotIn("\n", str(caught.exception))
+        self.assertNotIn("##[", str(caught.exception))
 
     def test_the_token_never_follows_a_redirect(self):
         self.server.answers["/repos/some-player/packs/issues/7"] = to(STORE + "/x")

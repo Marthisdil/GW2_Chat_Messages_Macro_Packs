@@ -10,6 +10,7 @@ import os
 import time
 from urllib.parse import urlencode, urlsplit
 
+from check_packs import for_log
 from packlib import PackError
 
 SECONDS = 30  # for one call, and for a whole download
@@ -37,19 +38,22 @@ class Api:
                          "Authorization": f"Bearer {token or os.environ['GITHUB_TOKEN']}"}
 
     def get(self, path: str, **query):
-        return self.send("GET", path + ("?" + urlencode(query) if query else ""), None)
+        return self._ask("GET", path + _query(query), None)[0]
 
     def get_all(self, path: str, **query) -> list:
-        """Every page of a list."""
-        found, page = [], 1
-        while True:
-            part = self.get(path, **query, per_page=PAGE, page=page)
+        """Every page of a list. Only the Link header says which is the last: any page can be short."""
+        found, page, more = [], 1, True
+        while more:
+            part, link = self._ask("GET", path + _query({**query, "per_page": PAGE, "page": page}), None)
             found += part
-            if len(part) < PAGE:
-                return found
-            page += 1
+            page, more = page + 1, 'rel="next"' in link
+        return found
 
     def send(self, method: str, path: str, body: dict | None):
+        return self._ask(method, path, body)[0]
+
+    def _ask(self, method: str, path: str, body: dict | None) -> tuple:
+        """The answer, and its Link header."""
         data = None if body is None else json.dumps(body).encode()
         headers = self._headers if data is None else {**self._headers, "Content-Type": "application/json"}
         connection = _connect("api.github.com", SECONDS)
@@ -60,9 +64,13 @@ class Api:
         finally:
             connection.close()
         if not 200 <= answer.status < 300:
-            why = ascii(text[:500].decode("utf-8", "replace"))  # on one line: it ends up in a log
-            raise ApiError(answer.status, f"{method} {path}: {why}")
-        return json.loads(text) if text else None
+            why = for_log(text[:500].decode("utf-8", "replace"))  # it can repeat what a player wrote
+            raise ApiError(answer.status, f"{method} {path} {why}")
+        return json.loads(text) if text else None, answer.getheader("Link", "")
+
+
+def _query(values: dict) -> str:
+    return "?" + urlencode(values) if values else ""
 
 
 def download(url: str, limit: int) -> bytes:
