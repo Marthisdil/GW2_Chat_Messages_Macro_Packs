@@ -59,7 +59,7 @@ class SafeMarkdown(unittest.TestCase):
 class Points(unittest.TestCase):
     def test_web_addresses(self):
         for text in ("see https://x.y", "discord.gg/abc", "www.x", "HTTP://X", "Twitch.TV", "t.co/abc",
-                     "my.site.example/x", "ｗｗｗ．ｘ.ｃｏｍ"):
+                     "my.site.example/x", "café.com", "团队.com", "goldshop.pl", "x.it", "ｗｗｗ．ｘ.ｃｏｍ"):
             self.assertEqual(kinds(text), ["web"], text)
 
     def test_account_names(self):
@@ -110,6 +110,13 @@ class Points(unittest.TestCase):
     def test_pack_checks_points_come_first(self):
         first = {"kind": "advanced", "where": "A", "text": "Cooldown"}
         self.assertEqual([p["kind"] for p in points(pack_with("/x"), [first])], ["advanced", "command"])
+
+    def test_many_points_of_one_kind_dont_bury_another(self):
+        made = pack([macro("A", *[line("/x")] * 5000, line("Some Name.1234"))])
+        found = points(made, [{"kind": "command", "where": "PackCheck's", "text": "x"}])
+        self.assertEqual(len(found), 1 + 100 + 1 + 1)
+        self.assertEqual(found[-2], {"kind": "account", "where": "A, line 5001", "text": "Some Name.1234"})
+        self.assertEqual(found[-1], {"kind": "command", "where": "The whole pack", "text": "...and 4900 more."})
 
     def test_crafted_messages_take_no_time(self):
         for part in ("a.", "a", "a-", "1", "a1.", "/", "w", ".aa", "a.com-"):

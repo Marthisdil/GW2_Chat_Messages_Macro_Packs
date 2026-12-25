@@ -65,6 +65,10 @@ class ShareFields(unittest.TestCase):
             self.assertEqual(share_fields(changed(FILE, f"[x (2)]({url})"))["file_url"], url)
             self.assertEqual(share_fields(changed(FILE, url))["file_url"], url)
 
+    def test_long_file_name_in_another_script(self):
+        url = "https://github.com/user-attachments/files/9/" + "%E5%9B%A2" * 60 + ".json"
+        self.assertEqual(share_fields(changed(FILE, f"[x]({url})"))["file_url"], url)
+
     def test_file_refused(self):
         other = "[b.json](https://github.com/user-attachments/files/124/b.json)"
         for why, bad in (

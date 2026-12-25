@@ -8,16 +8,19 @@ shows one puts it through md_code.
 import json
 import re
 import unicodedata
+from collections import Counter
 
 from packlib import LANGUAGES, TYPES, is_hidden, sections
 
 # No pattern repeats something that repeats, and every repeat has a limit, so no text is slow to search.
 _WEB = re.compile(
-    r"://|\bwww\.|[a-z0-9-]\.[a-z]{2,24}/\w|"
-    r"[a-z0-9-]\.(?:com|net|org|info|biz|gg|io|co|me|tv|ly|eu|de|fr|es|uk|ru|cn|xyz|app|dev|shop|store|"
-    r"site|online|link|live|club|top)(?![a-z0-9-])", re.IGNORECASE)
+    r"://|\bwww\.|[\w-]\.[a-z]{2,24}/\w|"
+    r"[\w-]\.(?:com|net|org|info|biz|gg|io|co|me|tv|ly|eu|de|fr|es|uk|ru|cn|xyz|app|dev|shop|store|"
+    r"site|online|link|live|club|top|pro|vip|"
+    r"pl|it|nl|ca|us|ch|se|jp|kr|br|cc|ws)(?![a-z0-9-])", re.IGNORECASE)
 _ACCOUNT_NAME = re.compile(r"[^\W\d_]\w{0,27}\.[0-9]{4}(?![0-9])")  # Name.1234
 _SECTION_TITLES = {"library": "Library", "chains": "Chains", "scheduled": "Scheduled"}
+MAX_POINTS = 100  # of each kind, so that many of one can't bury another
 
 
 # --- Markdown ----------------------------------------------------------------------------------
@@ -51,10 +54,12 @@ def md_block(text: str) -> str:
 
 def points(pack: dict, checked: list[dict]) -> list[dict]:
     """What a reviewer should look at: PackCheck's points, then these, in the pack's order."""
-    found = list(checked)
+    found, count = list(checked), Counter()
 
     def add(kind, where, text):
-        found.append({"kind": kind, "where": where, "text": text})
+        count[kind] += 1
+        if count[kind] <= MAX_POINTS:
+            found.append({"kind": kind, "where": where, "text": text})
 
     def search(where, text, keep=""):
         plain = unicodedata.normalize("NFKC", text)  # full-width letters as ordinary ones
@@ -79,7 +84,8 @@ def points(pack: dict, checked: list[dict]) -> list[dict]:
                 add("command", where, message)
             if line.get("squad_broadcast"):
                 add("broadcast", where, message)
-    return found
+    return found + [{"kind": kind, "where": "The whole pack", "text": f"...and {number - MAX_POINTS} more."}
+                    for kind, number in count.items() if number > MAX_POINTS]
 
 
 def _with_paths(pack: dict):

@@ -33,6 +33,8 @@ _WINDOWS = re.compile(r"con|prn|aux|nul|(com|lpt)[1-9]")  # no folder can have s
 _DATE = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z")
 _ACCOUNT = re.compile(r"[A-Za-z0-9_-]{1,39}")
 _HIDDEN = ("Cc", "Cf", "Cs", "Co", "Zl", "Zp")
+# Blank all the same, though Unicode calls them letters, marks or symbols. Not U+FE0F: emoji use it.
+_BLANK = re.compile("[\u034f\u115f\u1160\u17b4\u17b5\u180b-\u180f\u2800\u3164\uffa0\U000e0000-\U000e0fff]")
 
 
 class PackError(Exception):
@@ -43,7 +45,7 @@ class PackError(Exception):
 
 def is_hidden(char: str) -> bool:
     """Control, direction-changing, invisible and private characters, and Unicode's line breaks."""
-    return unicodedata.category(char) in _HIDDEN
+    return unicodedata.category(char) in _HIDDEN or _BLANK.match(char) is not None
 
 
 def clean_line(text: str, what: str, low: int, high: int) -> str:
@@ -170,7 +172,8 @@ def sections(pack: dict) -> dict[str, list]:
     Raises PackError when it isn't an export the addon could have written, so whoever walks the
     result needs no checks of their own.
     """
-    if not isinstance(pack, dict) or not _is_int(pack.get("format")) or pack["format"] < 1:
+    if not isinstance(pack, dict) or not _is_int(pack.get("format")) or pack["format"] < 1 \
+            or pack.get("kind") != "export":
         raise PackError("The file isn't a Chat Messages export.")
     found = {}
     for section, field in SECTIONS.items():

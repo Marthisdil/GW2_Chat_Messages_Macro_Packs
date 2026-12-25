@@ -73,6 +73,12 @@ class CleanText(unittest.TestCase):
             with self.assertRaisesRegex(PackError, "name.*U\\+%04X" % ord(hidden)):
                 clean_line("ab%scd" % hidden, "name", 3, 60)
 
+    def test_line_refuses_blank_letters_but_not_emoji(self):
+        for blank in ("\u3164", "\u115f", "\u1160", "\uffa0", "\u2800", "\u034f", "\U000e0100", "\U000e01ef"):
+            with self.subTest(ascii(blank)), self.assertRaisesRegex(PackError, "hidden"):
+                clean_line(blank * 3, "name", 3, 60)
+        self.assertEqual(clean_line("Raids \u2694\ufe0f", "name", 3, 60), "Raids \u2694\ufe0f")
+
     def test_tags(self):
         self.assertEqual(clean_tags("Meta, meta ,Jade Sea,"), ["meta", "jade sea"])
         self.assertEqual(clean_tags(""), [])
@@ -162,6 +168,15 @@ class NameTree(unittest.TestCase):
                 name_tree(bad)
             with self.subTest(bad), self.assertRaises(PackError):
                 facts(bad)
+
+    def test_a_whole_library_isnt_an_export(self):
+        for kind in ("library", None, ["export"]):
+            with self.subTest(kind), self.assertRaises(PackError):
+                name_tree({**pack([macro("x")]), "kind": kind})
+        without = pack([macro("x")])
+        del without["kind"]
+        with self.assertRaises(PackError):
+            name_tree(without)
 
     def test_what_a_macro_isnt_supposed_to_have_is_never_walked(self):
         odd = pack([macro("x", children=[{"cooldown_sec": "not checked"}])])
