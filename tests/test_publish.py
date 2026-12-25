@@ -8,7 +8,7 @@ from unittest import main, mock
 
 from support import ROOT, SAMPLE, line, macro, pack
 from fake_api import BOT
-from test_submission_apply import NASTY, OTHER, Case, without_code
+from test_submission_apply import NASTY, OTHER, Case, published, without_code
 import publish
 from contents import contents_md
 from github_api import ApiError
@@ -44,7 +44,7 @@ class PublishCase(Case):
         self.made.append({"tag": tag, "file": Path(file).name, "data": Path(file).read_bytes(),
                           "target": options["--target"], "title": options["--title"],
                           "notes": Path(options["--notes-file"]).read_text(encoding="utf-8")})
-        self.api.add_release(tag, [Path(file).name])
+        self.api.add_release(tag, [Path(file).name], data=Path(file).read_bytes())
 
     def submit(self, issue=7, by=PLAYER, approve=OWNER, **result):
         """A pack sent with the form, approved and merged."""
@@ -273,6 +273,17 @@ class Verify(PublishCase):
         self.assertEqual(result["good"], [{"id": "good-one", "version": 1}])
         self.assertEqual([one["folder"] for one in result["refused"]], ["bad-one"])
 
+    def test_many_packs_of_one_pull_request(self):
+        # GitHub allows a workflow 1,000 questions an hour, and our own packs come all at once.
+        files = {}
+        for number in range(30):
+            files.update(published(f"pack-{number}", name=f"Pack {number}"))
+        self.by_hand(files)
+        self.assertEqual(len(self.plan()), 30)
+        with mock.patch.object(self.api, "get", wraps=self.api.get) as asked:
+            self.assertEqual(len(self.verify()["good"]), 30)
+        self.assertLess(asked.call_count, 30 * 4)
+
     def test_a_reason_is_never_endless(self):
         self.submit()
         with mock.patch("publish.run_check", lambda *_: ({"errors": ["x" * 4000] * 51}, None)):
@@ -421,7 +432,8 @@ class Release(PublishCase):
         self.api.add_release("library-test-v1")  # its file is gone
         self.run_all()
         self.assertEqual(self.tags(), ["library-test-v1"])
-        self.assertEqual(self.api.releases[0]["assets"], [{"name": "library-test.json", "state": "uploaded"}])
+        [asset] = self.api.releases[0]["assets"]
+        self.assertEqual((asset["name"], asset["state"]), ("library-test.json", "uploaded"))
 
     def test_one_that_fails_does_not_stop_the_others(self):
         self.submit(name="Bad one")

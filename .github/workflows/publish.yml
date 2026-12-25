@@ -1,8 +1,9 @@
 # SPDX-License-Identifier: LGPL-3.0-only
 name: Publish
 
-# Makes a release of every approved version on main that has none yet. A run that stopped half way is
-# finished by the next one: at the latest by the daily one.
+# Makes a release of every approved version on main that has none yet, then the lists and the website.
+# A run that stopped half way is finished by the next one: at the latest by the daily one, which is
+# also there for the download counts.
 on:
   push:
     branches: [main]
@@ -109,3 +110,59 @@ jobs:
           else
             python scripts/publish.py release "$GITHUB_SHA"
           fi
+
+  # Also when verify or release failed: it lists only what is published, and checks that itself.
+  site:
+    needs: [plan, release]
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      issues: read
+      pull-requests: read
+    outputs:
+      left_out: ${{ steps.build.outputs.left_out }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Make the lists and the website
+        id: build
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          code=0
+          python scripts/build_site.py "$GITHUB_SHA" || code=$?
+          case "$code" in
+            0) echo "left_out=false" >> "$GITHUB_OUTPUT" ;;
+            3) echo "left_out=true" >> "$GITHUB_OUTPUT" ;; # the job deploy fails, after the rest is online
+            *) exit "$code" ;;
+          esac
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: _site
+
+  deploy:
+    needs: site
+    if: ${{ !cancelled() && needs.site.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+      - name: Tell the owner about a pack that was left out
+        if: needs.site.outputs.left_out == 'true'
+        run: |
+          echo "::error::A published pack was left out of the list. The job site says which and why."
+          exit 1

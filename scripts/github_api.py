@@ -1,8 +1,8 @@
 # SPDX-License-Identifier: LGPL-3.0-only
-"""A small client for GitHub's API, and the download of a file from an issue.
+"""A small client for GitHub's API, the download of a file from an issue, and that of a website's file.
 
-Neither follows a redirect by itself: the API's token must never reach another host, and a file comes
-from GitHub's own two hosts only.
+None follows a redirect by itself: the API's token must never reach another host, and an issue's file
+comes from GitHub's own two hosts only.
 """
 import http.client
 import json
@@ -70,6 +70,28 @@ class Api:
         return json.loads(text) if text else None, answer.getheader("Link", "")
 
 
+class Once:
+    """An Api that only reads, and asks GitHub for each thing once. What it gives mustn't be changed.
+
+    GitHub allows a workflow 1,000 questions an hour, and many packs can come from one pull request.
+    """
+
+    def __init__(self, api):
+        self.repo, self._api, self._seen = api.repo, api, {}
+
+    def get(self, path: str, /, **query):
+        return self._once("get", path, query)
+
+    def get_all(self, path: str, /, **query) -> list:
+        return self._once("get_all", path, query)
+
+    def _once(self, how: str, path: str, query: dict):
+        key = (how, path, _query(query))
+        if key not in self._seen:
+            self._seen[key] = getattr(self._api, how)(path, **query)
+        return self._seen[key]
+
+
 def _query(values: dict) -> str:
     return "?" + urlencode(values) if values else ""
 
@@ -97,6 +119,20 @@ def download(url: str, limit: int) -> bytes:
             raise ApiError(answer.status, "the pack's file")
         url, hosts = answer.getheader("Location", ""), (STORE_HOST,)
     raise ApiError(answer.status, "the pack's file is redirected too often")
+
+
+def fetch(host: str, path: str, limit: int) -> bytes:
+    """A file of a website, at most limit bytes long."""
+    end = _now() + SECONDS
+    connection = _connect(host, SECONDS)
+    try:
+        connection.request("GET", path, headers=_AGENT)
+        answer = connection.getresponse()
+        if answer.status not in (200, 206):  # 206: the maps' answer when some ids don't exist
+            raise ApiError(answer.status, host)
+        return _read(answer, limit, end)
+    finally:
+        connection.close()
 
 
 def _place(url: str, hosts: tuple[str, ...]) -> tuple[str, str]:
