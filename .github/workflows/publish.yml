@@ -1,0 +1,111 @@
+# SPDX-License-Identifier: LGPL-3.0-only
+name: Publish
+
+# Makes a release of every approved version on main that has none yet. A run that stopped half way is
+# finished by the next one: at the latest by the daily one.
+on:
+  push:
+    branches: [main]
+    paths: ["packs/**", "site/**", "scripts/**"]
+  schedule:
+    - cron: "17 4 * * *" # UTC
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  # Building PackCheck takes minutes, so only when there's something to verify.
+  plan:
+    if: github.ref == 'refs/heads/main' # by hand it could be started for another branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      verify: ${{ steps.plan.outputs.verify }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Look for versions without a release
+        id: plan
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/publish.py plan
+
+  # Reads the packs, and may write nothing.
+  verify:
+    needs: plan
+    if: needs.plan.outputs.verify == 'true'
+    runs-on: windows-2022
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      issues: read
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Build PackCheck
+        id: pack-check
+        uses: ./.github/actions/pack-check
+      - name: Check every new version again
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PACK_CHECK: ${{ steps.pack-check.outputs.exe }}
+        run: python scripts/publish.py verify "$env:GITHUB_SHA" "$env:PACK_CHECK" verified.json
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: verified
+          path: verified.json
+          if-no-files-found: error
+          overwrite: true # when the run is started again
+          retention-days: 1
+
+  # Also without a new version: it finishes what an earlier run left, and deletes what was taken down.
+  release:
+    needs: [plan, verify]
+    if: >-
+      !cancelled() && needs.plan.result == 'success' &&
+      (needs.verify.result == 'success' || needs.verify.result == 'skipped')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        if: needs.verify.result == 'success'
+        with:
+          name: verified
+      - name: Publish them
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          VERIFIED: ${{ needs.verify.result }}
+        run: |
+          if [ "$VERIFIED" = success ]; then
+            python scripts/publish.py release "$GITHUB_SHA" verified.json
+          else
+            python scripts/publish.py release "$GITHUB_SHA"
+          fi

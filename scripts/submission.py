@@ -93,10 +93,10 @@ def apply(api, issue: int, folder: Path) -> None:
     found = api.get(f"issues/{issue}")
     if not _is_open(found):  # closed in the meantime: withdraw's turn
         return
-    pulls = _pulls(api, issue)
+    pulls = pulls_of(api, issue)
     if any(pull["merged_at"] for pull in pulls):
-        _comment(api, issue, "This pack is approved already, so a change to this issue isn't read any more. To change "
-                 f"the pack, send a new version: use the form again, with its id under \"{SHARE['update_of']}\".")
+        post_comment(api, issue, "This pack is approved already, so a change to this issue isn't read any more. "
+                 f"To change the pack, send a new version: use the form again, with its id under \"{SHARE['update_of']}\".")
         return
     pull = next((pull for pull in pulls if pull["state"] == "open"), None)
     errors, info = result["errors"], None
@@ -111,7 +111,7 @@ def apply(api, issue: int, folder: Path) -> None:
     if errors:
         if pull:
             set_status(api, pull["head"]["sha"], CHECK, "failure", "The issue has a comment that says why")
-        _comment(api, issue, _refused(errors, result["cleaned"]))
+        post_comment(api, issue, _refused(errors, result["cleaned"]))
         return
     contents = contents_md(info, json.loads(data))
     head = _commit(api, main, issue, info, {"pack.json": data.decode(), "info.json": dump(info).decode(),
@@ -126,7 +126,7 @@ def apply(api, issue: int, folder: Path) -> None:
         set_status(api, head, CHECK, "success", "The pack works in the addon")
     if REVIEW not in states:  # never again for the same commit: it may be approved by now
         set_status(api, head, REVIEW, "pending", "Waiting for an approval")
-    _comment(api, issue, _passed(pull, result["cleaned"]))
+    post_comment(api, issue, _passed(pull, result["cleaned"]))
 
 
 def set_status(api, sha: str, context: str, state: str, text: str) -> None:
@@ -196,13 +196,22 @@ class _Main:
         return self._read(self._entries(self._packs[pack_id])["info.json"])
 
     def _entries(self, sha: str) -> dict[str, str]:
-        found = self._api.get(f"git/trees/{sha}")
-        if found["truncated"]:
-            raise RuntimeError("GitHub didn't list the whole folder")
-        return {entry["path"]: entry["sha"] for entry in found["tree"]}
+        return folder_entries(self._api, sha)
 
     def _read(self, sha: str):
-        return json.loads(base64.b64decode(self._api.get(f"git/blobs/{sha}")["content"]))
+        return read_json(self._api, sha)
+
+
+def folder_entries(api, tree: str) -> dict[str, str]:
+    """What's in a folder: {name: git's name for it}."""
+    found = api.get(f"git/trees/{tree}")
+    if found["truncated"]:
+        raise RuntimeError("GitHub didn't list the whole folder")
+    return {entry["path"]: entry["sha"] for entry in found["tree"]}
+
+
+def read_json(api, blob: str):
+    return json.loads(base64.b64decode(api.get(f"git/blobs/{blob}")["content"]))
 
 
 def _earlier(main: _Main, pack_id: str, account: int) -> dict | None:
@@ -241,7 +250,7 @@ def _branch(issue: int) -> str:
     return f"submission-{issue}"
 
 
-def _pulls(api, issue: int) -> list[dict]:
+def pulls_of(api, issue: int) -> list[dict]:
     """The pull requests of this submission. A fork can have a branch of the same name."""
     head = f"{api.repo.split('/')[0]}:{_branch(issue)}"
     return [pull for pull in api.get_all("pulls", head=head, state="all")
@@ -319,11 +328,11 @@ def _refused(errors: list[str], cleaned: list[str]) -> str:
         *_cleaned(cleaned)])
 
 
-def _comment(api, issue: int, text: str) -> None:
-    """The one comment on the issue: written once, then kept up to date."""
-    text = f"{MARK}\n{text}"
+def post_comment(api, issue: int, text: str, mark: str = MARK) -> None:
+    """The issue's one comment with this mark: written once, then kept up to date."""
+    text = f"{mark}\n{text}"
     for comment in api.get_all(f"issues/{issue}/comments"):
-        if comment["user"]["id"] == BOT_ID and comment["body"].startswith(MARK):
+        if comment["user"]["id"] == BOT_ID and comment["body"].startswith(mark):
             if comment["body"] != text:
                 api.send("PATCH", f"issues/comments/{comment['id']}", {"body": text})
             return
@@ -336,7 +345,7 @@ def withdraw(api, issue: int) -> None:
     """The issue was closed: its pull request goes too, unless it's merged."""
     if api.get(f"issues/{issue}")["state"] != "closed":  # open again in the meantime
         return
-    pulls = _pulls(api, issue)
+    pulls = pulls_of(api, issue)
     if any(pull["merged_at"] for pull in pulls):
         return
     for pull in pulls:

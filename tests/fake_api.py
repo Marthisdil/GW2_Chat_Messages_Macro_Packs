@@ -18,6 +18,11 @@ def _sha(*parts):
     return hashlib.sha1(repr(parts).encode()).hexdigest()
 
 
+def _blob_sha(data):
+    """What git calls a file."""
+    return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
+
+
 def _user(user):
     return {"id": user[0], "login": user[1], "type": "Bot" if user[0] == BOT["id"] else "User"}
 
@@ -27,7 +32,7 @@ class FakeApi:
 
     def __init__(self, files=None):
         self.issues, self.comments, self.pulls, self.statuses, self.writes = {}, [], {}, [], []
-        self.reviews, self.permissions = {}, {}
+        self.reviews, self.permissions, self.releases, self.tags, self._from = {}, {}, [], set(), {}
         self._trees, self._blobs, self.commits, self.branches = {}, {}, {}, {}
         self.commit_to_main({"packs/retired.json": b"{}\n", "README.md": b"Hi\n", **(files or {})})
         self.writes.clear()
@@ -79,7 +84,16 @@ class FakeApi:
                    if base.get(path) != data}
         assert all(before.get(path) == base.get(path) for path in changed), "a conflict"
         self.commit_to_main(changed)
+        self._from[self.branches["main"]] = [number]
         pull.update(state="closed", merged_at="2026-12-25T14:00:00Z")
+
+    def add_release(self, tag, assets=(), draft=False):
+        release = {"id": 1 + max([one["id"] for one in self.releases], default=0), "tag_name": tag, "draft": draft,
+                   "assets": [{"name": name, "state": "uploaded"} for name in assets]}
+        self.releases.append(release)
+        if not draft:
+            self.tags.add(tag)
+        return release
 
     def status(self, sha):
         """{context: state}, the newest of each."""
@@ -87,13 +101,13 @@ class FakeApi:
 
     # --- The API ---
 
-    def get(self, path, **query):
+    def get(self, path, /, **query):
         answer = self._get(path.split("/"), query)
         if answer is None:
             raise ApiError(404, f"GET {path}")
         return copy.deepcopy(answer)
 
-    def get_all(self, path, **query):
+    def get_all(self, path, /, **query):
         answer = self.get(path, **query)
         assert isinstance(answer, list), path
         return answer
@@ -105,6 +119,17 @@ class FakeApi:
 
     def _get(self, path, query):
         match path:
+            case ["issues"]:
+                return [issue for issue in self.issues.values() if query["state"] in ("all", issue["state"])
+                        and query["labels"] in [label["name"] for label in issue["labels"]]]
+            case ["releases"]:
+                return self.releases
+            case ["commits"]:
+                return [{"sha": sha} for sha in self._touching(query["path"], query["sha"])][:query["per_page"]]
+            case ["commits", sha, "pulls"]:
+                return [self._shown(self.pulls[number]) for number in self._from.get(sha, [])]
+            case ["pulls", number, "files"]:
+                return [{"filename": path} for path in self._changed(self._head(self.pulls[int(number)]))]
             case ["issues", number]:
                 return self.issues.get(int(number))
             case ["issues", number, "comments"]:
@@ -137,7 +162,8 @@ class FakeApi:
             case ["compare", what]:
                 base, _, sha = what.partition("...")
                 known = self._history(self.branches[base])
-                return {"status": "identical" if sha == self.branches[base] else "behind" if sha in known else "diverged"}
+                return {"status": "identical" if sha == self.branches[base] else
+                        "behind" if sha in known else "diverged"}
         raise AssertionError(f"GET {'/'.join(path)}")
 
     def _send(self, method, path, body):
@@ -164,6 +190,25 @@ class FakeApi:
                 self._refuse(branch not in self.branches)
                 del self.branches[branch]
                 return None
+            case ["DELETE", "git", "refs", "tags", tag]:
+                self._refuse(tag not in self.tags)
+                self.tags.remove(tag)
+                for release in self.releases:  # GitHub makes a draft of a release without its tag
+                    release["draft"] = release["draft"] or release["tag_name"] == tag
+                return None
+            case ["DELETE", "releases", number]:
+                assert int(number) in [release["id"] for release in self.releases]
+                self.releases = [release for release in self.releases if release["id"] != int(number)]
+                return None
+            case ["POST", "issues"]:
+                self._refuse(len(body["title"]) > 256 or len(body["body"]) > 65536)
+                number = 1000 + len(self.issues)
+                self.add_issue(number, body["body"], body["labels"], user=(BOT["id"], BOT["login"]),
+                               title=body["title"])
+                return self.issues[number]
+            case ["PATCH", "issues", number]:
+                self.issues[int(number)].update(body)
+                return self.issues[int(number)]
             case ["POST", "pulls"]:
                 self._refuse(any(pull["branch"] == body["head"] and pull["state"] == "open"
                                  for pull in self.pulls.values()) or body["head"] not in self.branches)
@@ -219,6 +264,21 @@ class FakeApi:
         self.commits[sha] = {"tree": tree, "parents": parents, "message": message}
         return sha
 
+    def _changed(self, sha):
+        """The files that a commit changed."""
+        commit = self.commits[sha]
+        new, old = self._trees[commit["tree"]], {}
+        if commit["parents"]:
+            old = self._trees[self.commits[commit["parents"][0]]["tree"]]
+        return [path for path in {**old, **new} if old.get(path) != new.get(path)]
+
+    def _touching(self, folder, sha):
+        """The commits that changed something in a folder, newest first."""
+        while sha:
+            if any(path.startswith(folder + "/") for path in self._changed(sha)):
+                yield sha
+            sha = next(iter(self.commits[sha]["parents"]), None)
+
     def _history(self, sha):
         found, waiting = set(), [sha]
         while waiting:
@@ -237,7 +297,7 @@ class FakeApi:
         entries = []
         for name, files in below.items():
             if "" in files:
-                blob = _sha(files[""])
+                blob = _blob_sha(files[""])
                 self._blobs[blob] = files[""]
                 entries.append({"path": name, "type": "blob", "sha": blob})
             else:

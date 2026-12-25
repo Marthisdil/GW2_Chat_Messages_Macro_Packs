@@ -38,10 +38,10 @@ class Api:
         self._headers = {**_AGENT, "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28",
                          "Authorization": f"Bearer {token or os.environ['GITHUB_TOKEN']}"}
 
-    def get(self, path: str, **query):
+    def get(self, path: str, /, **query):
         return self._ask("GET", path + _query(query), None)[0]
 
-    def get_all(self, path: str, **query) -> list:
+    def get_all(self, path: str, /, **query) -> list:
         """Every page of a list. Only the Link header says which is the last: any page can be short."""
         found, page, more = [], 1, True
         while more:

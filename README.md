@@ -5,7 +5,7 @@ for Guild Wars 2. Players share their packs here, and everyone can use them: cal
 and WvW, and also guild messages, roleplay, jokes and greetings.
 
 **The library isn't open yet.** I'm still building it, so there are no packs and no website. A pack you
-send now gets checked, but I can't publish it before the library opens. This part goes away then.
+send now gets checked, but I publish none before the library opens. This part goes away then.
 
 ## Get a pack
 

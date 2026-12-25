@@ -36,6 +36,10 @@ class TheApi(unittest.TestCase):
         self.answer("issues?state=open&labels=a%26b", [])
         self.assertEqual(self.api.get("issues", state="open", labels="a&b"), [])
 
+    def test_a_query_called_path(self):
+        self.answer("commits?path=packs%2Fx", [])
+        self.assertEqual(self.api.get("commits", path="packs/x"), [])
+
     def test_get_all_reads_every_page(self):
         def link(*names):
             return ", ".join(f'<https://api.github.com/x?page=9>; rel="{name}"' for name in names)
