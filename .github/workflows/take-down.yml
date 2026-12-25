@@ -1,0 +1,39 @@
+# SPDX-License-Identifier: LGPL-3.0-only
+name: Take a pack down
+
+# Started by hand: Actions > Take a pack down > Run workflow. It only opens a pull request. That needs
+# the owner's approval, because it changes packs/retired.json (CODEOWNERS).
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: The pack's id. The website shows it with the pack.
+        required: true
+        type: string
+
+permissions: {}
+
+concurrency:
+  group: take-down-${{ inputs.id }}
+  cancel-in-progress: false
+
+jobs:
+  take-down:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+      statuses: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Open the pull request
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PACK: ${{ inputs.id }}
+        run: python scripts/take_down.py "$PACK"
