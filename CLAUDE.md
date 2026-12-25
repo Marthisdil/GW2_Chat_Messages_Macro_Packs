@@ -54,6 +54,9 @@ owner's PC) has the design, `docs/design.md`, "Macro pack library", and the plan
   be the next one: of several waiting runs GitHub keeps only the last.
 - **Taking a pack down** is a pull request too (`scripts/take_down.py`, started by hand). Only the owner
   can approve it. Publishing deletes the releases of every id in `packs/retired.json`.
+- **Our own packs** (`official`) come from the addon's repository, never by hand:
+  `py scripts/import_official.py <its packs folder> --exe <PackCheck.exe>`. It raises the version of the
+  changed ones. Descriptions and tags are in that script. The owner opens and merges the pull request.
 - **A release proves nothing**: a helper can change one, or make one by hand. `scripts/build_site.py`
   lists a pack only when its release holds the file on `main` and the approval counts, and makes the run
   fail for one that's left out. What the website lists already was checked before: only `main` can
