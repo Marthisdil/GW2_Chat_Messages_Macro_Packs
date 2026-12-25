@@ -28,8 +28,11 @@ def check(request, out):
 
 
 def official(packs):
-    names = [info.parent.name for info in sorted(Path(packs).glob("*/info.json"))
-             if json.loads(info.read_bytes())["official"]]
+    try:
+        names = [info.parent.name for info in sorted(Path(packs).glob("*/info.json"))
+                 if json.loads(info.read_bytes())["official"]]
+    except ValueError:  # the real one reads every info.json too
+        return 2
     if not names:
         return 2
     print("::error::" + " ".join(names))

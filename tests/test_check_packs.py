@@ -80,6 +80,11 @@ class CheckPacks(unittest.TestCase):
         self.assertEqual(len(self.problems()), 1)
         self.assertIn("bad-pack good-pack", self.problems()[0])
 
+    def test_a_broken_pack_beside_an_official_one_is_named(self):
+        self.add("good-pack", official=True)
+        (self.add("library-test") / "info.json").write_text("{")
+        self.assertEqual(self.problems(), ["library-test: info.json isn't JSON"])
+
 
 class TheLog(unittest.TestCase):
     """GitHub acts on "::" at the start of a line in a log, and on "##[" anywhere in it."""

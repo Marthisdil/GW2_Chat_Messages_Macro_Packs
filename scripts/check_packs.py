@@ -33,7 +33,8 @@ def check_packs(command: list[str], packs: Path, max_format: int) -> list[str]:
         except PackError as error:
             found = [str(error)]
         problems += [f"{folder.name}: {one}" for one in found]
-    if official:  # without one, PackCheck takes the folder for a wrong one
+    # Without an official pack, or with a broken info.json, PackCheck can't run this.
+    if official and not problems:
         run = _run(command, "official", str(packs))
         if run.returncode:
             problems.append("The rules for official packs: " + run.stdout.strip())
