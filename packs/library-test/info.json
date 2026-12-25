@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-25T18:15:47Z",
+  "author": "Marthisdil",
+  "description": "Two macros to try the pack library.",
+  "id": "library-test",
+  "language": "en",
+  "machine_translated": false,
+  "name": "Library Test",
+  "official": false,
+  "submitter": {
+    "id": 98221,
+    "name": "Marthisdil"
+  },
+  "tags": [
+    "test"
+  ],
+  "type": "other",
+  "updated": "2026-12-25T18:15:47Z",
+  "version": 1
+}
