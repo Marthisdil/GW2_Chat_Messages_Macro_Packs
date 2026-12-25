@@ -43,6 +43,9 @@ owner's PC) has the design, `docs/design.md`, "Macro pack library", and the plan
   still say "or the owner"). For a mistake, the owner asks on the pack's issue; taking down is final. A
   pull request the owner opens and merges by hand may still change a pack, for emergencies: it keeps
   `submitter` as it is.
+- **Who may approve** is decided in `scripts/approval.py` only: the owner, or a helper for a pack that
+  isn't theirs, and always for the newest commit. If nobody knows who sent it (the bot opened it without
+  a submission), only the owner.
 - Owner: GitHub account `Marthisdil`, id `98221`. Compare ids, never names.
 
 ## Fixed names and limits

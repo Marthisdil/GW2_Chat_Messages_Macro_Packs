@@ -18,11 +18,16 @@ def _sha(*parts):
     return hashlib.sha1(repr(parts).encode()).hexdigest()
 
 
+def _user(user):
+    return {"id": user[0], "login": user[1], "type": "Bot" if user[0] == BOT["id"] else "User"}
+
+
 class FakeApi:
     repo = "Marthisdil/packs"
 
     def __init__(self, files=None):
         self.issues, self.comments, self.pulls, self.statuses, self.writes = {}, [], {}, [], []
+        self.reviews, self.permissions = {}, {}
         self._trees, self._blobs, self.commits, self.branches = {}, {}, {}, {}
         self.commit_to_main({"packs/retired.json": b"{}\n", "README.md": b"Hi\n", **(files or {})})
         self.writes.clear()
@@ -32,7 +37,7 @@ class FakeApi:
     def add_issue(self, number, body, labels=("pack",), state="open", user=(1, "some-player"), **more):
         self.issues[number] = {"number": number, "body": body, "state": state,
                                "labels": [{"name": name} for name in labels],
-                               "user": {"id": user[0], "login": user[1]},
+                               "user": _user(user),
                                "created_at": "2026-12-25T13:32:31Z", **more}
 
     def commit_to_main(self, files, removed=()):
@@ -45,8 +50,29 @@ class FakeApi:
         """{path: bytes} of a branch."""
         return self._trees[self.commits[self.branches[branch]]["tree"]]
 
-    def merge(self, number):
+    def add_pull(self, branch, user, base="main", repo=repo):
+        """A pull request that wasn't made by apply. user is an (id, name)."""
+        self.push(branch)
+        number = 100 + len(self.pulls)
+        self.pulls[number] = {"number": number, "branch": branch, "base": base, "state": "open", "merged_at": None,
+                              "repo": repo, "title": "By hand", "body": "", "user": _user(user)}
+        return number
+
+    def push(self, branch):
+        """A new commit on a branch."""
+        head = self.branches.get(branch, self.branches["main"])
+        self.branches[branch] = self._add_commit(self.commits[head]["tree"], [head], "More")
+
+    def add_review(self, number, user, state="APPROVED", kind="User"):
+        """A review of what the pull request holds now. Changing its state to DISMISSED is what GitHub does."""
+        review = {"id": 1 + sum(map(len, self.reviews.values())), "user": user and {**_user(user), "type": kind},
+                  "state": state, "commit_id": self._head(self.pulls[number])}
+        self.reviews.setdefault(number, []).append(review)
+        return review
+
+    def merge(self, number, by=(98221, "Marthisdil")):
         pull = self.pulls[number]
+        pull["merged_by"] = _user(by)
         before = self.files("main")
         base = self._trees[self.commits[self.commits[self._head(pull)]["parents"][0]]["tree"]]
         changed = {path: data for path, data in self._trees[self.commits[self._head(pull)]["tree"]].items()
@@ -98,6 +124,14 @@ class FakeApi:
                 owner, _, branch = query["head"].partition(":")
                 assert owner == self.repo.split("/")[0]
                 return [self._shown(pull) for pull in self.pulls.values() if pull["branch"] == branch]
+            case ["pulls", number]:
+                pull = self.pulls.get(int(number))
+                return pull and {**self._shown(pull), "merged_by": pull.get("merged_by")}
+            case ["pulls", number, "reviews"]:
+                return self.reviews.get(int(number), [])
+            case ["collaborators", name, "permission"]:
+                number, permission = self.permissions.get(name, (0, "read"))
+                return {"permission": permission, "user": {"id": number, "login": name}}
             case ["commits", sha, "status"]:
                 return {"statuses": [{"context": name, "state": state} for name, state in self.status(sha).items()]}
             case ["compare", what]:
@@ -135,7 +169,7 @@ class FakeApi:
                                  for pull in self.pulls.values()) or body["head"] not in self.branches)
                 number = 100 + len(self.pulls)
                 self.pulls[number] = {"number": number, "branch": body["head"], "base": body["base"], "state": "open",
-                                      "merged_at": None, "repo": self.repo, "title": "", "body": ""}
+                                      "merged_at": None, "repo": self.repo, "title": "", "body": "", "user": BOT}
                 return self._change(number, body)
             case ["PATCH", "pulls", number]:
                 return self._change(int(number), body)
@@ -170,7 +204,7 @@ class FakeApi:
         return self.branches.get(pull["branch"], pull.get("last"))
 
     def _shown(self, pull):
-        return {**{key: pull[key] for key in ("number", "state", "merged_at", "title", "body")},
+        return {**{key: pull[key] for key in ("number", "state", "merged_at", "title", "body", "user")},
                 "html_url": f"https://github.com/{self.repo}/pull/{pull['number']}", "base": {"ref": pull["base"]},
                 "head": {"ref": pull["branch"], "sha": self._head(pull),
                          "repo": {"full_name": pull["repo"]} if pull["repo"] else None}}
