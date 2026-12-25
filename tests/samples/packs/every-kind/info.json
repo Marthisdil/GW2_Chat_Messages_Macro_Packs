@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-25T13:32:31Z",
+  "author": "Some Player",
+  "description": "Shows every channel and every setting, to look at the website with.",
+  "id": "every-kind",
+  "language": "en",
+  "machine_translated": false,
+  "name": "Every kind of message",
+  "official": true,
+  "submitter": {
+    "id": 1,
+    "name": "some-player"
+  },
+  "tags": [
+    "sample",
+    "all channels"
+  ],
+  "type": "other",
+  "updated": "2026-12-25T13:32:31Z",
+  "version": 1
+}

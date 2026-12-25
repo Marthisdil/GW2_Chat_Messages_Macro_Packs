@@ -21,7 +21,10 @@ owner's PC) has the design, `docs/design.md`, "Macro pack library", and the plan
 - Workflows: `py -m check_jsonschema --builtin-schema vendor.github-workflows <file>`
   (`check-jsonschema` 0.40.0); the action with `vendor.github-actions`, the forms with
   `vendor.github-issue-forms`.
-- The website's tests need Node, which the owner's PC doesn't have: they run in CI.
+- The website's tests run with Node in CI. The owner's PC has Deno instead:
+  `deno test --no-check --allow-read tests/site`.
+- To look at the website: `py scripts/build_site.py --local tests/samples/packs` makes `_site/`. Python's
+  own web server sometimes loses the end of a big file on Windows, and the page then waits.
 - CI (`tests.yml`) builds PackCheck and checks every pack only when a pack, the pin,
   `scripts/check_packs.py` or the `pack-check` action changed, or when it's started by hand.
 

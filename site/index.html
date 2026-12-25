@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- SPDX-License-Identifier: LGPL-3.0-only -->
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Chain and macro packs for Chat Messages, an addon for Guild Wars 2: search them, read every message and download them.">
+<title>Macro packs for Chat Messages</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <h1><a href="#">Macro packs for Chat Messages</a></h1>
+  <p>Ready-made callouts and messages for the Guild Wars 2 addon
+    <a href="https://github.com/Marthisdil/GW2_Chat_Messages">Chat Messages</a>, shared by players.
+    <a href="https://github.com/Marthisdil/GW2_Chat_Messages_Macro_Packs#share-a-pack">Share your own pack</a></p>
+</header>
+<noscript><p class="notice">This page needs JavaScript to show the packs.</p></noscript>
+<main id="main">
+  <section id="browse" aria-label="Packs">
+    <search>
+      <label for="query">Search</label>
+      <input id="query" type="search" placeholder="Boss, map, event or macro" autocomplete="off" spellcheck="false" maxlength="200">
+      <div class="filters">
+        <label>Type <select id="type"><option value="">All types</option></select></label>
+        <label>Language <select id="language"><option value="">All languages</option></select></label>
+        <label>Sort by <select id="sort">
+          <option value="downloads">Most downloaded</option>
+          <option value="newest">Newest</option>
+          <option value="name">Name</option>
+        </select></label>
+      </div>
+    </search>
+    <p id="status" role="status">Loading the packs...</p>
+    <ul id="list"></ul>
+    <button id="more" type="button" hidden>Show more packs</button>
+  </section>
+  <article id="pack" aria-label="The chosen pack"></article>
+</main>
+<footer>
+  <p id="updated"></p>
+  <p>The packs are under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: use, change and pass
+    them on, and name the author.
+    <a href="https://github.com/Marthisdil/GW2_Chat_Messages_Macro_Packs">How the library works</a></p>
+  <p>This is an unofficial, fan-made website. It isn't made, approved or endorsed by ArenaNet or NCSOFT.</p>
+</footer>
+</body>
+</html>

@@ -4,7 +4,7 @@ Chain and macro packs for [Chat Messages](https://github.com/Marthisdil/GW2_Chat
 for Guild Wars 2. Players share their packs here, and everyone can use them: callouts for metas, raids
 and WvW, and also guild messages, roleplay, jokes and greetings.
 
-**The library isn't open yet.** I'm still building it, so there are no packs and no website. A pack you
+**The library isn't open yet.** I'm still building it, so there are no packs on the website yet. A pack you
 send now gets checked, but I publish none before the library opens. This part goes away then.
 
 ## Get a pack

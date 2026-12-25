@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "kind": "export",
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "lines": [
+              {
+                "channel": "say",
+                "message": "<img src=x onerror=alert(1)> https://example.org/ @everyone"
+              }
+            ],
+            "name": "<img src=x onerror=alert(1)>",
+            "note": "<img src=x onerror=alert(1)>",
+            "type": "macro"
+          },
+          {
+            "lines": [
+              {
+                "channel": "map",
+                "message": "‮this text turns around"
+              }
+            ],
+            "name": "‮esrever",
+            "type": "macro"
+          }
+        ],
+        "name": "<img src=x onerror=alert(1)>",
+        "type": "folder"
+      }
+    ]
+  }
+}

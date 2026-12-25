@@ -161,9 +161,8 @@ def _write(listed: dict, downloads: dict[str, int], old_names: dict[int, str], s
             raise RuntimeError(f"{name} is too big: {len(data)} bytes, at most {MAX_LIST}")
     if out.exists():
         shutil.rmtree(out)
-    if site.is_dir():  # there's no website yet
-        shutil.copytree(site, out)
-    (out / "packs").mkdir(parents=True)
+    shutil.copytree(site, out)
+    (out / "packs").mkdir()
     for pack_id, (_, data) in listed.items():
         files[f"packs/{pack_id}.json"] = data
     for name, data in files.items():

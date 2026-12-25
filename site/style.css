@@ -1,0 +1,120 @@
+/* SPDX-License-Identifier: LGPL-3.0-only */
+:root {
+  color-scheme: light dark;
+  --ground: #e3eae9; --surface: #f7f9f8; --ink: #17262b; --muted: #4a5d63; --line: #b4c3c2; --field: #6b7f83;
+  --accent: #0a5a61; --on-accent: #ffffff; --chosen: #cfe0df; --gold: #6f4700;
+  /* The messages look like the game's chat, in both themes. */
+  --chat: #10191c; --chat-ink: #e6eeec;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #17262b; --surface: #1f3238; --ink: #e6eeec; --muted: #a9babb; --line: #3a5158; --field: #6f8a90;
+    --accent: #86d3cd; --on-accent: #10262a; --chosen: #2c464d; --gold: #ecc46c;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--ground); color: var(--ink);
+  /* Humanist faces, like the game's own. */
+  font: 1.125rem/1.5 Seravek, "Gill Sans Nova", Calibri, Carlito, Ubuntu, "DejaVu Sans", source-sans-pro, sans-serif;
+  overflow-wrap: anywhere;
+}
+[hidden] { display: none !important; }
+a { color: var(--accent); }
+h1, h2, h3, h4, p, ul, ol, dl, dd { margin: 0; }
+ul { padding: 0; list-style: none; }
+h2 { font-size: 1.75rem; line-height: 1.2; font-weight: 600; }
+h3 { font-size: 1.25rem; margin-top: 1.5rem; }
+h4 { font-size: 1.0625rem; font-weight: 600; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+h2:focus { outline: none; }
+
+header { padding: 1.5rem 1.5rem 1rem; max-width: 90rem; margin: 0 auto; }
+h1 { font-size: 2rem; line-height: 1.15; font-weight: 600; }
+h1 a { color: inherit; text-decoration: none; }
+header p { margin-top: .35rem; max-width: 70ch; }
+footer { max-width: 90rem; margin: 0 auto; padding: 1.5rem; color: var(--muted); font-size: 1rem; }
+
+main { max-width: 90rem; margin: 0 auto; padding: 0 1.5rem; display: grid; gap: 1.5rem;
+  grid-template-columns: minmax(20rem, 2fr) minmax(0, 3fr); align-items: start; }
+
+search label { color: var(--muted); font-size: 1rem; }
+input, select, button { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--field);
+  border-radius: 4px; min-height: 2.75rem; }
+#query { width: 100%; font-size: 1.375rem; padding: .5rem .75rem; min-height: 3.25rem; }
+#query::placeholder { color: var(--muted); opacity: 1; }
+.filters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; margin-top: .75rem; }
+.filters select { display: block; width: 100%; padding: 0 .4rem; }
+button { padding: 0 1rem; cursor: pointer; color: var(--accent); }
+button:hover { background: var(--chosen); }
+#status { margin: 1rem 0 .5rem; color: var(--muted); }
+#more { width: 100%; margin-top: .75rem; }
+
+#list li { border-top: 1px solid var(--line); }
+#list li:last-child { border-bottom: 1px solid var(--line); }
+#list a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 1rem; padding: .6rem .75rem; color: inherit;
+  text-decoration: none; }
+#list a:hover, #list a[aria-current] { background: var(--chosen); }
+#list a:focus-visible { outline-offset: -3px; }
+#list .name { font-weight: 600; grid-column: 1 / -1; }
+#list .marks, #list .why { grid-column: 1 / -1; }
+.by, .downloads, .why { color: var(--muted); font-size: 1rem; }
+.downloads { font-variant-numeric: tabular-nums; }
+.marks { display: inline-flex; flex-wrap: wrap; gap: 0 .75rem; }
+.mark { font-size: 1rem; color: var(--muted); }
+.official { color: var(--gold); font-weight: 600; }
+
+#pack { background: var(--surface); border-radius: 6px; padding: 1.5rem; min-height: 12rem;
+  position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow-y: auto; }
+#pack:empty { visibility: hidden; }
+.back { display: none; }
+.hint { color: var(--muted); }
+#pack .marks { margin-left: .5rem; }
+.description { margin-top: .75rem; max-width: 70ch; }
+.actions { margin-top: 1rem; display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; }
+.button { background: var(--accent); color: var(--on-accent); font-weight: 600; text-decoration: none;
+  border-radius: 4px; padding: .6rem 1.5rem; }
+.button:hover { text-decoration: underline; }
+summary { cursor: pointer; padding: .35rem 0; }
+.how { margin-top: .75rem; }
+.how summary { color: var(--accent); }
+.how ol { padding-left: 1.5rem; max-width: 70ch; }
+code { font-family: Consolas, "DejaVu Sans Mono", monospace; font-size: .9em; }
+dl { margin-top: 1rem; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: .15rem 1rem; }
+dt { color: var(--muted); }
+.notice { max-width: 70ch; }
+
+.messages-head { margin-top: 2rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+  gap: .5rem 1rem; }
+.messages-head h2 { font-size: 1.375rem; }
+.messages details details, .macro { margin-left: 1rem; }
+.messages summary .name { font-weight: 600; }
+.amount, .setting, .note { color: var(--muted); font-size: 1rem; }
+.note { white-space: pre-line; }
+.macro { margin: .75rem 0 1rem 1rem; }
+.chat { background: var(--chat); color: var(--chat-ink); border-radius: 4px; padding: .5rem .75rem; margin-top: .25rem; }
+.channel { color: #ffffff; }
+/* The game's own colours, as the addon shows them. */
+.channel.emote { color: #aaaaaa; }
+.channel.say { color: #93ffaf; }
+.channel.map { color: #e07a6d; }
+.channel.party { color: #5cb4ff; }
+.channel.squad { color: #d8ff71; }
+.channel.team { color: #ff6465; }
+.channel.reply, .channel.whisper { color: #e277d8; }
+.channel.guild { color: #ffbb34; }
+.channel.guild-slot { color: #b9aa74; }
+
+@media (max-width: 55rem) {
+  header, footer { padding-inline: 1rem; }
+  h1 { font-size: 1.625rem; }
+  main { display: block; padding: 0; }
+  #browse { padding: 0 1rem; }
+  #pack { position: static; max-height: none; border-radius: 0; padding: 1rem; }
+  #pack:has(> .hint) { display: none; }
+  .reading #browse, .reading header p { display: none; }
+  .back { display: inline-block; padding: .5rem 0; margin-bottom: .5rem; }
+  .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .filters label:last-child { grid-column: 1 / -1; }
+  .messages details details, .macro { margin-left: .5rem; }
+}

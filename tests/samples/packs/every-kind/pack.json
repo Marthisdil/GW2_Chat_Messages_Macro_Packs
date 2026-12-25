@@ -1,0 +1,197 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Start this when the map is full.",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Form up at the camp"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Stack on tag"
+                  }
+                ],
+                "name": "Boss",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1422
+            ],
+            "name": "First chain",
+            "type": "chain"
+          },
+          {
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks everyone!"
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "game_modes": [
+              "wvw"
+            ],
+            "name": "Second chain",
+            "type": "chain"
+          }
+        ],
+        "name": "Every kind",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 3,
+  "kind": "export",
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "lines": [
+              {
+                "channel": "say",
+                "message": "Hello there"
+              },
+              {
+                "channel": "say",
+                "message": "Selling nothing, just saying hi"
+              },
+              {
+                "channel": "emote",
+                "message": "waves at {target}"
+              },
+              {
+                "channel": "map",
+                "message": "Meta starts in 5 minutes, waypoint {map}"
+              },
+              {
+                "channel": "party",
+                "message": "Ready?"
+              },
+              {
+                "channel": "squad",
+                "message": "Stack on tag"
+              },
+              {
+                "channel": "squad",
+                "message": "Break bar now!",
+                "squad_broadcast": true
+              },
+              {
+                "channel": "team",
+                "message": "Defend the keep"
+              },
+              {
+                "channel": "guild",
+                "message": "Guild missions tonight at 20:00"
+              },
+              {
+                "channel": "guild2",
+                "message": "Second guild"
+              },
+              {
+                "channel": "whisper",
+                "message": "Your group is ready",
+                "whisper_to": "{target}"
+              },
+              {
+                "channel": "reply",
+                "message": "On my way"
+              },
+              {
+                "channel": "brand-new",
+                "message": "From a newer addon"
+              }
+            ],
+            "name": "One of each",
+            "note": "Shows every channel.\nFor looking at the website.",
+            "type": "macro"
+          },
+          {
+            "cooldown_sec": 5,
+            "lines": [
+              {
+                "channel": "squad",
+                "message": "Good fight!"
+              },
+              {
+                "channel": "squad",
+                "message": "Well played!"
+              }
+            ],
+            "name": "One at random",
+            "random_line": true,
+            "type": "macro"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "lines": [
+                      {
+                        "channel": "map",
+                        "message": "An unbroken word: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+                      }
+                    ],
+                    "name": "Long",
+                    "type": "macro"
+                  }
+                ],
+                "name": "And deeper",
+                "type": "folder"
+              }
+            ],
+            "name": "Deeper",
+            "type": "folder"
+          }
+        ],
+        "name": "Every kind",
+        "type": "folder"
+      }
+    ]
+  },
+  "scheduled": {
+    "children": [
+      {
+        "children": [
+          {
+            "lines": [
+              {
+                "channel": "guild",
+                "message": "Drink some water"
+              }
+            ],
+            "name": "Reminder",
+            "schedule": {
+              "days": "daily",
+              "every_min": 60,
+              "kind": "every"
+            },
+            "type": "macro"
+          }
+        ],
+        "name": "Every kind",
+        "type": "folder"
+      }
+    ]
+  }
+}
