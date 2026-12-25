@@ -4,16 +4,15 @@ Chain and macro packs for [Chat Messages](https://github.com/Marthisdil/GW2_Chat
 for Guild Wars 2. Players share their packs here, and everyone can use them: callouts for metas, raids
 and WvW, and also guild messages, roleplay, jokes and greetings.
 
-**The library isn't open yet.** I'm still building it, so there are no packs on the website yet. A pack you
-send now gets checked, but I publish none before the library opens. This part goes away then.
-
 ## Get a pack
 
-The packs will be on the library's website,
-<https://marthisdil.github.io/GW2_Chat_Messages_Macro_Packs/>, where you can search them by name, map,
-event, boss or macro, read every message and download the file. You then import the file in the game,
-in the addon's library window. The addon shows you what's in it before anything is added, and a pack
-never sends anything by itself.
+The packs are on the library's website, <https://marthisdil.github.io/GW2_Chat_Messages_Macro_Packs/>.
+You can search them there by name, map, event, boss or macro, read every message and download the file.
+You then import the file in the game, in the addon's library window. The addon shows you what's in it
+before anything is added, and a pack never sends anything by itself.
+
+Packs marked **Official** are my own: callouts for metas, world bosses and other big events, in English,
+German, French and Spanish. All but the English ones are machine-translated.
 
 ## Share a pack
 

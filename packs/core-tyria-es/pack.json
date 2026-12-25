@@ -1,0 +1,2316 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Paquete Core Tyria (ES): Estepas Crestafulgurante: El ataque de los ogros (Estepas Crestafulgurante, mapa 20).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Ogre Assault 2713323, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta El ataque de los ogros: hay que unirse al escuadrón. Punto de reunión: Fuerte de Crestastilla [&BFEDAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Defender o recuperar el Fuerte de Crestastilla y después defender el Campamento de Vigilahostil.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Fuertes",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Hay que ayudar a Fynn y Kor a asaltar el Corral Ollahollín y sacar al domador de bestias ogro.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Corral Ollahollín",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              20
+            ],
+            "name": "Estepas Crestafulgurante: El ataque de los ogros",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Estepas Crestafulgurante: La Franja de Ojoacero (Estepas Crestafulgurante, mapa 20).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Steeleye Span 2878044, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta La Franja de Ojoacero: hay que unirse al escuadrón. Reunión cerca de la Franja de Ojoacero [&BPoBAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Defender las murallas norte y sur de la Franja de Ojoacero.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Murallas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Proteger a la tribuno Agarracero; si la franja cae, hay que recuperarla.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Tribuna",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              20
+            ],
+            "name": "Estepas Crestafulgurante: La Franja de Ojoacero",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Meseta de Diessa: Una fiesta de carne (Meseta de Diessa, mapa 32).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: A Celebration of Meat 2646332, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Una fiesta de carne: hay que unirse al escuadrón. Reunión cerca del Tajo del Carnicero [&BF8BAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Toca ayudar en Carnoberfest: ganado, huevos de sierpe, la sierpe de las llanuras y los lanzadores de fuegos artificiales.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Festival",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              32
+            ],
+            "name": "Meseta de Diessa: Una fiesta de carne",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Meseta de Diessa: Batallas de la Legión de la Llama (Meseta de Diessa, mapa 32).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Flame Legion Battles 2648312, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Batallas de la Legión de la Llama: al escuadrón. Reunión cerca del Templo del Incendio [&BGIBAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Recuperar el Molino Sierrasangre y los demás puntos, y después el Templo del Incendio.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Captura",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Derribar las efigies y mantener el templo: así se abre el camino a la Fuente de Rhand.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Efigies",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              32
+            ],
+            "name": "Meseta de Diessa: Batallas de la Legión de la Llama",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Meseta de Diessa: Asalto draga (Meseta de Diessa, mapa 32).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Dredge Assault 2649518, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Asalto draga: hay que unirse al escuadrón. Reunión cerca de Cantera Riscosangre [&BMQDAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Expulsar a los draga de Cantera Riscosangre e impedir que roben equipo.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cantera",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Detener o destruir la barricada de las Madrigueras de Topovia y recuperar el equipo.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Barricada",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              32
+            ],
+            "name": "Meseta de Diessa: Asalto draga",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Campos de la Ruina: Guerras de Ogros (Campos de la Ruina, mapa 21).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Ogre Wars 3180574, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Guerras de Ogros: hay que unirse al escuadrón. Reunión en el frente de la Vigilancia del Desfiladero Sangriento [&BEwBAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Capturar la Vigilancia del Desfiladero Sangriento y el Socavón del Zapador, en manos de los ogros.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Vigías",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Hablar con Maybri Shadowstalker en la Vigilancia del Desfiladero Sangriento para asaltar el Corral Osoinmundo.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Corral",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              21
+            ],
+            "name": "Campos de la Ruina: Guerras de Ogros",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Colina del Corazón de Fuego: Ataque sobre Atrox (Colina del Corazón de Fuego, mapa 22).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Assault on Atrox: Uniting the Grawl 2791987, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Ataque sobre Atrox: hay que unirse al escuadrón. Reunión cerca del frente de Atrox Castrum [&BB0CAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Reclutar a las tres tribus grawl (arpías, Cráneo de Dios, Faucescaldada).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Grawl",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Matar al centurión y tomar Atrox Castrum, manteniendo con vida a Destrozaespada y Sangrespada.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Atrox",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              22
+            ],
+            "name": "Colina del Corazón de Fuego: Ataque sobre Atrox",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Colina del Corazón de Fuego: Cruce de Buloh (Colina del Corazón de Fuego, mapa 22).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Battle for Buloh Crossing 2791989, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Cruce de Buloh: hay que unirse al escuadrón. Reunión cerca de Vidius Castrum [&BBwCAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Proteger a los ingenieros del asedio y sacar a la Legión de la Llama de los cañones.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Asedio",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Matar al tribuno de la Legión de la Llama en Vidius Castrum.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Tribuna",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              22
+            ],
+            "name": "Colina del Corazón de Fuego: Cruce de Buloh",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Colina del Corazón de Fuego: Ciudadela de la Llama (Colina del Corazón de Fuego, mapa 22).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Battle for the Citadel of Flame and Senecus Castrum 2791971, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Ciudadela de la Llama: hay que unirse al escuadrón. Reunión cerca de Senecus Castrum [&BCQCAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Detener el carro de suministros, ayudar a Sancia Fuegoestalla a sabotear y tomar Senecus Castrum.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Castrum",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Mantener apagados los braseros y escoltar a Razen el Asaltador hasta las Puertas de Llama.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Puertas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              22
+            ],
+            "name": "Colina del Corazón de Fuego: Ciudadela de la Llama",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Colina del Corazón de Fuego: Campaña del Pacto (Colina del Corazón de Fuego, mapa 22).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Pact Campaign Against the Flame Legion 2791988, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Campaña del Pacto: hay que unirse al escuadrón. Reunión cerca del Campamento del Cerro Nevado [&BCECAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Recoger núcleos de hielo y luego proteger a los elementales del Pacto mientras golpean las torres.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Núcleos",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Destruir la puerta del Fuerte de Vorgas y avanzar.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Vorgas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              22
+            ],
+            "name": "Colina del Corazón de Fuego: Campaña del Pacto",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Fronteras de Hierro: Devorando la Marca (Fronteras de Hierro, mapa 25).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Devouring the Brand 2726008, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Devorando la Marca: hay que unirse al escuadrón. Cerca del Campamento de Vigilamarca [&BOkBAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Proteger al centinela Cola de Látigo mientras doma a un devorador de asedio.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Aliado",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Abrir paso por el Lago Desolann, liberar Centinelas de los cristales y destruir nidos de devoradores.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Marcha",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Matar a la reina devoradora marcada!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Reina",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              25
+            ],
+            "name": "Fronteras de Hierro: Devorando la Marca",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Llanuras de Ashford: Batalla en la cámara (Llanuras de Ashford, mapa 19).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Battle in the Vault 3042678, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Batalla en la cámara: al escuadrón. Reunión cerca de la Hacienda del Viejo Duque (Barradin's Vaults) [&BPgGAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Derrotar a Ivor Buendisparo, Pitney y Farrah Cappo, y después a Horacio.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cámaras",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              19
+            ],
+            "name": "Llanuras de Ashford: Batalla en la cámara",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Llanuras de Ashford: La Batalla por Ciudad Ascalon (Llanuras de Ashford, mapa 19).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Battle for Ascalon City 2627031, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta La Batalla por Ciudad Ascalon: hay que unirse al escuadrón. Cerca de Ciudad Ascalon [&BIcBAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Destruir los dos trabuquetes fantasmales y las estatuas del soldado y del erudito.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Estatuas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Matar al Maestro de asedio Lormar!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Lormar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              19
+            ],
+            "name": "Llanuras de Ashford: La Batalla por Ciudad Ascalon",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Campos de Gendarran: Asentamiento de Ascalon (Campos de Gendarran, mapa 24).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Assault on Ascalon Settlement 2713198, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Asentamiento de Ascalon: hay que unirse al escuadrón. Cerca del Asentamiento de Ascalon [&BI8BAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Defender la Terraza de Nebo de los centauros, escoltar el cargamento de armas y liberar prisioneros.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Mantener",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Los eventos contra perros de roca y magnates tamini debilitan los ataques.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Aliados",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              24
+            ],
+            "name": "Campos de Gendarran: Asentamiento de Ascalon",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Interior Harathi: Roca Trueno (Interior Harathi, mapa 17).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Assault on Thunder Rock 2806557, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Roca Trueno: hay que unirse al escuadrón. Reunión cerca de Gritta Gris [&BKkAAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Colocar explosivos en el Campamento Barricada y destruir los suministros del Campamento de Recuperación.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Sabotaje",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Asaltar el Campamento de Sobrevigilancia, destruir los trabuquetes y matar al jefe supremo modniir.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Jefe supremo",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              17
+            ],
+            "name": "Interior Harathi: Roca Trueno",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Colinas Kessex: noreste (Colinas Kessex, mapa 23).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Battle for Northeast Kessex Hills 2713409, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta noreste de las Colinas Kessex: al escuadrón. Reunión cerca de las trincheras [&BLkDAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Mantener las trincheras, detener a los leñadores y capturar las tres secciones.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Trincheras",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tomar y mantener el Campamento Cuevafuerte.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cuevafuerte",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              23
+            ],
+            "name": "Colinas Kessex: noreste",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Colinas Kessex: batalla de Fuerte Salma (Colinas Kessex, mapa 23).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Battle of Fort Salma 2713606, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta batalla de Fuerte Salma: hay que unirse al escuadrón. Cerca de Fuerte Salma [&BAMAAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Poner fin al asedio de los centauros al Fuerte Salma.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Asedio",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tomar los campamentos de Pezuñagrís y de Vigilamuros.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Campamentos",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              23
+            ],
+            "name": "Colinas Kessex: batalla de Fuerte Salma",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Valle de la Reina: La batalla por Beetletun (Valle de la Reina, mapa 15).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Battle for Beetletun 2807147, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta La batalla por Beetletun: hay que unirse al escuadrón. Cerca de Beetletun [&BPoAAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Impedir que los centauros capturen granjeros, rescatar cautivos y destruir el arsenal del Campamento de Asentamiento.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Granjeros",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Recuperar el Reducto de la Vigilancia de Beetletun y la granja, y llevar piezas de aspersor a Clarence.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Reconquista",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              15
+            ],
+            "name": "Valle de la Reina: La batalla por Beetletun",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Selvas Brisbanas: Skrittsburgo (Selvas Brisbanas, mapa 54).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Skrittsburgh Center (meta event) 3209441, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Skrittsburgo: hay que unirse al escuadrón. Reunión cerca de los túneles skritt [&BF8AAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Proteger al rey skritt: bandidos, espías de la Inquisa, el cangrejo destructor y la Corte de la Pesadilla.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Rey",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Si muere el rey: asegurar Barrio Este, Colina y los túneles.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Puertas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              54
+            ],
+            "name": "Selvas Brisbanas: Skrittsburgo",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Bosque de Caledon: Campeón del Sol (Bosque de Caledon, mapa 34).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Champion of the Sun 2712594, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Campeón del Sol: hay que unirse al escuadrón. Reunión cerca de las cuatro bestias [&BD8BAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Vencer a Meztli (cangrejos), Xiuhcoatl (drakes), Pisti (moas) y Michin (medusas) en cualquier orden.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Bestias",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Derrotar a Xolotl!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Xolotl",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              34
+            ],
+            "name": "Bosque de Caledon: Campeón del Sol",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Provincia de Métrica: Potencia arrolladora (Provincia de Métrica, mapa 35).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Power Overwhelming (meta event) 2209801, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Potencia arrolladora: hay que unirse al escuadrón. Reunión cerca de la central [&BEcAAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Expulsar a la Inquisa, recuperar los gólems robados y matar al elemental de aire.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gólems",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Interceptar a los saboteadores antes de que lleguen a la central.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Saboteadores",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              35
+            ],
+            "name": "Provincia de Métrica: Potencia arrolladora",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Monte Vorágine: Luchar por la Espiral (Monte Vorágine, mapa 39).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Toil for the Coil 2712863, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Luchar por la Espiral: al escuadrón. Reunión cerca de Gallant's Folly y la Espiral del Infinito [&BNMCAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Matar a los trols de las cavernas que atacan Gallant's Folly.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Trols",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Entrar en la Espiral del Infinito y capturar los laboratorios de Zhaitan y de los destructores.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Espiral",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              39
+            ],
+            "name": "Monte Vorágine: Luchar por la Espiral",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Pantano de las Centellas: Fuerte Cadencia (Pantano de las Centellas, mapa 53).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Assault on Fort Cadence 2795001, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Fuerte Cadencia: hay que unirse al escuadrón. Cerca de Fuerte Cadencia [&BMUBAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Hundir el Ash Horizon y recuperar el campamento de la playa.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Playa",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Defender la entrada sur, las ruinas del norte y el centro.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Fuerte",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              53
+            ],
+            "name": "Pantano de las Centellas: Fuerte Cadencia",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Pantano de las Centellas: Djannor Legendario (Pantano de las Centellas, mapa 53).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Danger at Fabled Djannor 3176233, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Djannor Legendario: hay que unirse al escuadrón. Cerca de Djannor Legendario [&BNABAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Proteger los suministros de United Arcanist y la Garganta Ahorcavides, y escoltar a los quaggans.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Defensa",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              53
+            ],
+            "name": "Pantano de las Centellas: Djannor Legendario",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Pantano de las Centellas: Territorios Sagrados Zintl (Pantano de las Centellas, mapa 53).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Protecting the Zintl Holy Grounds 2713477, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Territorios Sagrados Zintl: al escuadrón. Reunión cerca de los Territorios Sagrados Zintl [&BMgBAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Defender o recuperar Swampwatch, Shorewatch y la playa sur.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Avanzadillas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Mantener las puertas y proteger la tierra sagrada.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Tierra sagrada",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              53
+            ],
+            "name": "Pantano de las Centellas: Territorios Sagrados Zintl",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Ribera Maldita: Puertas de Arah (Ribera Maldita, mapa 62).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Gates of Arah 3161277, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Puertas de Arah: hay que unirse al escuadrón. Cerca de la Cumbre del Entrometido [&BB4DAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escoltar al Adalid Chan hasta el Fondeadero Tija y asegurar la zona de preparación.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Marcha",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Recoger chatarra para Dexa, pedir refuerzos y escoltar a la erudita Didi.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Preparar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tomar las Puertas de Arah y mantenerlas contra los Resurgidos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Defensa",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              62
+            ],
+            "name": "Ribera Maldita: Puertas de Arah",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Ribera Maldita: Avance sur (Ribera Maldita, mapa 62).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Pact Operation Southern Advancement 3191101, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Avance sur: hay que unirse al escuadrón. Cerca del Campamento del Penitente [&BBkDAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escoltar a Almonia, reconstruir y mantener el Campamento del Penitente y despejar el túnel.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Campamentos",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Asegurar y defender la Puerta del Refugio, y avanzar al campamento de Jofast y a la Cumbre del Entrometido.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Refugio",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              62
+            ],
+            "name": "Ribera Maldita: Avance sur",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Ribera Maldita: Templo de Grenth (Ribera Maldita, mapa 62).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Temple of Grenth 3011207, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Templo de Grenth: al escuadrón. Reunión cerca de la marcha hacia el Templo de Grenth [&BBsDAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escoltar a la fuerza de asalto hasta la Antorcha de la Mirada de la Muerte y proteger el cañón de la estratega Footi.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Marcha",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escoltar al Celador Jonez Corremuerto hasta el templo y tomarlo.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Templo",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              62
+            ],
+            "name": "Ribera Maldita: Templo de Grenth",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Ribera Maldita: Templo de Melandru (Ribera Maldita, mapa 62).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Temple of Melandru 2940412, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Templo de Melandru: hay que unirse al escuadrón. Cerca del Desembarcadero de Gavbeorn [&BBoDAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Recuperar y mantener el Desembarcadero de Gavbeorn.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Desembarcadero",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escoltar al maestre Izzmek y encender las balizas de los barcos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Balizas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Matar al sacerdote de Melandru y luego proteger el interruptor mientras purifica el templo.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Templo",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              62
+            ],
+            "name": "Ribera Maldita: Templo de Melandru",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Salto de Malchor: Alquímicos de Bauxita (Salto de Malchor, mapa 65).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Bashing Bauxite Alchemicals 3228873, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Alquímicos de Bauxita: al escuadrón. Cerca del lugar del accidente de los Susurros [&BKgCAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Hablar con el agente sénior Bodd, escoltar al equipo de asalto y proteger al agente técnico Frazz en la puerta.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Entrada",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Destruir el gólem serie V y huir por la puerta de la Inquisa antes de la autodestrucción.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gólem",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              65
+            ],
+            "name": "Salto de Malchor: Alquímicos de Bauxita",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Salto de Malchor: Catedral de Resplandor Eterno (Salto de Malchor, mapa 65).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Cathedral of Eternal Radiance (meta event) 3010814, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Catedral de Resplandor Eterno: al escuadrón. Reunión cerca de la catedral de Lyssa [&BK0CAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Capturar y desactivar los tres sellos de Lyssa: hay que separarse.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Sellos",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Matar a la suma sacerdotisa corrupta de Lyssa y mantener la catedral.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Sacerdotisa",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              65
+            ],
+            "name": "Salto de Malchor: Catedral de Resplandor Eterno",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Salto de Malchor: Catedral de los Céfiros (Salto de Malchor, mapa 65).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Cathedral of Zephyrs (meta event) 3228989, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Catedral de los Céfiros: hay que unirse al escuadrón. Cerca del Altar de Tempestades [&BLACAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escoltar al Historiador Vermoth hasta el altar y romper el sello de la estatua de Dwayna.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Vermoth",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escoltar a Malchor para romper la protección de la estatua y mantener la catedral.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Malchor",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              65
+            ],
+            "name": "Salto de Malchor: Catedral de los Céfiros",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Salto de Malchor: ¡Tropas del Pacto, en marcha! (Salto de Malchor, mapa 65).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Pact troops, move out! 3164966, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta ¡Tropas del Pacto, en marcha! Hay que unirse al escuadrón. Cerca de la Columnata Oriental [&BKkCAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escoltar a las tropas a la Columnata Oriental y a las Cataratas de Esperanza, y defender ambos campamentos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Campamentos",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              65
+            ],
+            "name": "Salto de Malchor: ¡Tropas del Pacto, en marcha!",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Salto de Malchor: El camino que conduce a Arah (Salto de Malchor, mapa 65).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Path to Arah 2713324, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta El camino que conduce a Arah: al escuadrón. Cerca de las Llanuras de Karst [&BKcCAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Reconstruir los trabuquetes, llevar las tropas a Puente del Seguidor y romper el asedio de Bayt Ibadah.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Camino",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              65
+            ],
+            "name": "Salto de Malchor: El camino que conduce a Arah",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Salto de Malchor: El camino que conduce a las ruinas (Salto de Malchor, mapa 65).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Road to Ruin 3174652, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta El camino que conduce a las ruinas: al escuadrón. Cerca de Wren [&BKwCAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escoltar tropas al campamento de Wren y a Puente del Seguidor; despejar la zona de preparación del Pacto.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Carretera",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              65
+            ],
+            "name": "Salto de Malchor: El camino que conduce a las ruinas",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Estrechos de la Devastación: Templo de Balthazar (Estrechos de la Devastación, mapa 51).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Central Invasion of Orr 2795013, Northern Invasion of Orr 2795024, Southern Invasion of Orr 3007267, Temple of Balthazar 2713510, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Templo de Balthazar: hay que unirse al escuadrón. Cerca de Fuerte Trinidad [&BO4CAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tres rutas: Norte (Cañones de Stentor), Centro (megaláseres), Sur (Thunderhead Battery). ¡Hay que dividirse!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Invasiones",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escoltar al escuadrón de cada ruta a la Plaza del Triunfo. Cuantas más rutas lleguen, más fácil.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Punto de encuentro",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tomar el anillo del Altar de Traición y matar al sacerdote de Balthazar. AoE a los adds y fuera de los círculos rojos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Altar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              51
+            ],
+            "name": "Estrechos de la Devastación: Templo de Balthazar",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Acantilados de Guaridadraga: En busca de sabiduría (Acantilados de Guaridadraga, mapa 26).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: In Pursuit of Knowledge 2712737, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta En busca de sabiduría: al escuadrón. Reunión cerca de los campamentos centrales [&BF4CAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Mantener el Albergue de Fridgardr y la base de artillería Topek contra los draga.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Campamentos",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Interrumpir el asedio draga al Refugio Mantelet.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Asedio",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              26
+            ],
+            "name": "Acantilados de Guaridadraga: En busca de sabiduría",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Estrecho de Gorjaescarcha: Rompiendo el hielo (Estrecho de Gorjaescarcha, mapa 30).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Breaking the Ice 3193284, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Rompiendo el hielo: al escuadrón. Reunión cerca de Vigilancia Enrollada [&BH0CAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Expulsar a los Hijos de Svanir de Vigilancia Enrollada y mantenerla.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Vigía",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escoltar los explosivos hasta el Campotúmulo y anular el poder del tótem.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Campotúmulo",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              30
+            ],
+            "name": "Estrecho de Gorjaescarcha: Rompiendo el hielo",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Estrecho de Gorjaescarcha: Instigar una revolución (Estrecho de Gorjaescarcha, mapa 30).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Abetting a Revolution 2712822, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Instigar una revolución: al escuadrón. Reunión cerca de la Madriguera de Castigo [&BHoCAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Cuatro generales draga a la vez (artillería, resonador, segregador, excavación): ¡hay que dividirse!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Generales",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Matar al comisario que sale a la superficie y defender a los porteadores rebeldes.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Comisario",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              30
+            ],
+            "name": "Estrecho de Gorjaescarcha: Instigar una revolución",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Paso de Lornar: Un pirata insólito (Paso de Lornar, mapa 27).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: An Unlikely Pirate 3222643, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Un pirata insólito: hay que unirse al escuadrón. Reunión cerca de Jetsam Isle [&BOgAAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Matar a los cuatro tripulantes a la vez: Chanterlay, Dreggs, Drothan y Tiroplaga.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Tripulantes",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Matar al capitán Echazón!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Echazón",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              27
+            ],
+            "name": "Paso de Lornar: Un pirata insólito",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Paso de Lornar: Insurgencia de vapor (Paso de Lornar, mapa 27).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Steam Insurgence 2712823, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Insurgencia de vapor: al escuadrón. Reunión cerca de Afgar's Steading [&BFMGAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Destruir los portales de vapor e impedir que los fabricantes levanten la avanzadilla.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Portales",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Rescatar a los investigadores del Priorato, detener al escuadrón de mando y mantener Afgar's Steading.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Defensa",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              27
+            ],
+            "name": "Paso de Lornar: Insurgencia de vapor",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Cúmulos de Guaridanieve: La Garra de Koda (Cúmulos de Guaridanieve, mapa 31).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Kodan Claw 3171226, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta La Garra de Koda: hay que unirse al escuadrón. Cerca de la Canción del Exilio Final [&BLwAAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escoltar al emisario quaggan hasta el campamento kodan.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Emisario",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Proteger a Barrehielos del asesino largos; si la Garra cae, hay que ayudar en el torneo.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Garra",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              31
+            ],
+            "name": "Cúmulos de Guaridanieve: La Garra de Koda",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Cataratas de Linarbórea: Lago Sinmoa (Cataratas de Linarbórea, mapa 29).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Nonmoa Lake (meta event) 2648846, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Lago Sinmoa: hay que unirse al escuadrón. Cerca del Lago Sinmoa [&BEkCAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Defender a la jefa Eztlitl y a los quaggans, matar a la bruja krait y al tiburón gigante.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Lago",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              29
+            ],
+            "name": "Cataratas de Linarbórea: Lago Sinmoa",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Core Tyria (ES): Colinas del Caminante: Asalta la Cúpula de Svanir (Colinas del Caminante, mapa 28).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Assault on Svanir's Dome 2713197, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meta Asalta la Cúpula de Svanir: al escuadrón. Reunión cerca de la Cúpula Svanir [&BHoBAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Capturar las torres este y oeste.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Torres",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tomar el centro de la cúpula y matar al líder de los Hijos de Svanir.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cúpula",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por venir!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              28
+            ],
+            "name": "Colinas del Caminante: Asalta la Cúpula de Svanir",
+            "type": "chain"
+          }
+        ],
+        "name": "Core Tyria (ES)",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

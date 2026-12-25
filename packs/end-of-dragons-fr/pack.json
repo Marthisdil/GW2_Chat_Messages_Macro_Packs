@@ -1,0 +1,487 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Pack End of Dragons (FR) : Province de Seitung : Assaut étherlame (Province de Seitung, carte 1442).\nDébut (UTC): 01:30 03:30 05:30 07:30 09:30 11:30 13:30 15:30 17:30 19:30 21:30 23:30\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : Aetherblade Assault 3066905, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:10 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Assaut étherlame bientôt à la Province de Seitung ! Rejoignez l'escouade, point de passage Quartier Daigo [&BGUNAAA=] Le canon de jade au nord-ouest vous envoie au combat."
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Séparez-vous : Rivage de Shinota, Plaines de Haiju et Lagon de Haiju. Stoppez le pillage, détruisez les canons sur le site du crash, puis tuez le chef.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Trois fronts",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tous à la planque des étherlames : battez Renyak en moins de 10 minutes !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Renyak",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Les étherlames sont vaincus. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1442
+            ],
+            "name": "Province de Seitung : Assaut étherlame",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack End of Dragons (FR) : Néo-Kaineng : Panne totale à Kaineng (Néo-Kaineng, carte 1438).\nDébut (UTC): 00:00 02:00 04:00 06:00 08:00 10:00 12:00 14:00 16:00 18:00 20:00 22:00\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : Kaineng Blackout 3140144, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:10 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Panne totale à Kaineng bientôt ! Rejoignez l'escouade, point de passage Quartier des ministères [&BBkNAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "10 minutes pour stabiliser les 7 zones électriques : dispersez-vous et faites les événements de chaque quartier.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Zones électriques",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Séparez-vous entre les deux labos : défendez les techniciens au nord, empêchez le vol de batteries au sud.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Labos",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Yao et Mizuki poussent la corruption vers les sous-stations : séparez-vous, escortez-les, prenez et tenez les disjoncteurs (16 minutes).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Disjoncteurs",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Purgez la corruption à la centrale avant qu'elle s'échappe (15 minutes) !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Centrale",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Le courant est revenu en ville. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1438
+            ],
+            "name": "Néo-Kaineng : Panne totale à Kaineng",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack End of Dragons (FR) : Terres sauvages d'Echovald : guerre des gangs (Terres sauvages d'Echovald, carte 1452).\nDébut (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : The Gang War of Echovald 3106374, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:10 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Guerre des gangs d'Echovald bientôt ! Rejoignez l'escouade, point de passage Kropa [&BMwMAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Libérez Kropa Village, puis séparez-vous vers Teleri, Karstadt et Goa. Tous les avant-postes en 20 minutes.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Avant-postes",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tous à la Décharge de Xunlai Jade : empêchez les deux gangs de la prendre et tuez leurs lieutenants.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Décharge",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tuez le Prototype XJ-1 (15 minutes). Avant son claquement de mains, cachez-vous derrière un tas de ferraille : le claquement tue.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Prototype XJ-1",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Echovald est en paix pour l'instant. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1452
+            ],
+            "name": "Terres sauvages d'Echovald : guerre des gangs",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack End of Dragons (FR) : Terres sauvages d'Echovald : Trembleforêt (Terres sauvages d'Echovald, carte 1452).\nDébut (UTC): 01:40 03:40 05:40 07:40 09:40 11:40 13:40 15:40 17:40 19:40 21:40 23:40\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : Use the siege turtles to destroy the shield generators as you fight through the fort 3189797, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:10 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Trembleforêt bientôt (au début de la nuit de Cantha) ! Rejoignez l'escouade, point de passage de la Porte de jade [&BPkMAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Traversez le fort avec les Siege Turtles : trois paires de générateurs de boucliers, 15 minutes avant l'arrêt d'urgence.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Siege Turtles",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Détruisez les deux générateurs extérieurs.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Extérieur",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Puis les deux générateurs de la cour, puis les deux de l'intérieur.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cour et intérieur",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Trembleforêt est terminé. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1452
+            ],
+            "name": "Terres sauvages d'Echovald : Trembleforêt",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack End of Dragons (FR) : Trépas du dragon : La Bataille de la Mer de Jade (Trépas du dragon, carte 1422).\nPréparatifs (UTC): 00:00 00:13 00:53 02:00 02:13 02:53 04:00 04:13 04:53 06:00 06:13 06:53 08:00 08:13 08:53 10:00 10:13 10:53 12:00 12:13 12:53 14:00 14:13 14:53 16:00 16:13 16:53 18:00 18:13 18:53 20:00 20:13 20:53 22:00 22:13 22:53\nMer de Jade (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : Preparations 3066819, The Battle for the Jade Sea 3116320, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:10 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Mer de Jade bientôt au Trépas du dragon ! Rejoignez l'escouade et faites les événements de préparation Nord, Centre et Sud : chacun donne une charge pour les coffres."
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Rendez-vous à la Carrière de Jade [&BKIMAAA=] Équipes : Est, Centre, Ouest (au moins 5 par chef). Apportez alacrity, might et quickness.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Rendez-vous",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escortez votre équipe à son avant-poste, tuez le Void et le dragon saltspray, détruisez les boucliers du Void (les Siege Turtles aident). Brisez la défiance !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Escortes",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Purifiez les éruptions du Void : est et ouest se séparent, puis tous à Branded Rise. Jetez la magie du Void dans les cristaux prismatiques.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Éruptions",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Rechargez les cinq cristaux du Temple des moissons à moins d'une minute d'intervalle. En haut on attrape, en bas on tue et on lance.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cristaux",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Montez le Temple des moissons à la tyrolienne et affrontez le Dragon des abîmes. Bonne chance !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Dragon des abîmes",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La Mer de Jade est en paix. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1422
+            ],
+            "name": "Trépas du dragon : La Bataille de la Mer de Jade",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack End of Dragons (FR) : Fosse de Gyala : La crise du jade (Fosse de Gyala, carte 1490).\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : The Jade Crisis 2784028, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:10 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "La crise du jade dans la Fosse de Gyala ! Rejoignez l'escouade pour entendre la demande de Chul-Moo, point de passage de la Position du pilier de jade [&BKQNAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Prenez la base de la Position du pilier de jade et battez le capitaine enragé.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Pilier de jade",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Séparez-vous : escortez Yao (Mal-Chin) et escortez Rama et Gorrik pour prendre le Ravin du béhémoth.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Grottes",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tuez l'oni blasphémateur, escortez Rama et prenez le Terminus luxon.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Bassins de jade",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Enfoncez-vous dans la mine et tuez le vagabond vorace !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "L'abîme",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Nettoyez les dernières menaces de L'abîme avant la fermeture de la carte. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1490
+            ],
+            "name": "Fosse de Gyala : La crise du jade",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack End of Dragons (FR) : Pierre Arborea : Club Canach (Pierre Arborea, carte 1428).\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : Club Canach (meta event) 3031164, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:10 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Jeux du Club Canach à Pierre Arborea ! Rejoignez l'escouade, point de passage Club Canach [&BHoNAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Devinez quel mini moa gagnera, puis encouragez-le !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Course de moas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Ramassez un maximum de pièces avant la fin du temps !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Pièces",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Bien joué ! Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1428
+            ],
+            "name": "Pierre Arborea : Club Canach",
+            "type": "chain"
+          }
+        ],
+        "name": "End of Dragons (FR)",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

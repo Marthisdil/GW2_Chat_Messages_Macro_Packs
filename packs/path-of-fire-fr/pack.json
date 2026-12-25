@@ -1,0 +1,432 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Pack Path of Fire (FR) : Oasis de cristal : Casino express (Oasis de cristal, carte 1210).\nDébut (UTC): 00:05 02:05 04:05 06:05 08:05 10:05 12:05 14:05 16:05 18:05 20:05 22:05\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : Casino Blitz 3066785, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:08 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Casino express bientôt autour d'Amnoon ! Rejoignez l'escouade, point de passage Amnoon [&BLsKAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Trois manches, 20 minutes : ramassez un maximum de Pièces du casino et battez les fauteurs de trouble pour récupérer les pièces volées.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Pièces",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Arrêtez la choya pinata avant qu'elle s'échappe ! Elle tombe près d'Amnoon.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Pinata",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Échangez vos pièces chez un caissier des récompenses au Grand Sahil Casino.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Caissier",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Bien joué. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1210
+            ],
+            "name": "Oasis de cristal : Casino express",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack Path of Fire (FR) : Hautes-terres du désert : trésor enfoui (Hautes-terres du désert, carte 1211).\nDébut (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : The Search for Buried Treasure 3066800, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:08 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Trésor enfoui bientôt aux Hautes-terres du désert ! Rejoignez l'escouade, point de passage de l'avant-poste de Makali [&BGsKAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Faites les événements pour les Treasure Hunting Kits, puis utilisez-les pour trouver des coffres. 20 minutes.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Fouilles",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Trésor trouvé. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1211
+            ],
+            "name": "Hautes-terres du désert : trésor enfoui",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack Path of Fire (FR) : Rives de l'Elon : Le chemin de l'Ascension (Rives de l'Elon, carte 1228).\nRoche de l'augure (UTC): 01:30 03:30 05:30 07:30 09:30 11:30 13:30 15:30 17:30 19:30 21:30 23:30\nSosie (UTC): 01:55 03:55 05:55 07:55 09:55 11:55 13:55 15:55 17:55 19:55 21:55 23:55\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : The Path to Ascension 3066838, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:08 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Le chemin de l'Ascension bientôt aux Rives de l'Elon ! Rejoignez l'escouade, point de passage de l'Ombre de l'augure [&BFMKAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Aidez Kaidenna à obtenir la magie des Oubliés, tenez Second Camp contre les Stigmatisés et portez la magie au téléporteur de l'augure.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Kaidenna",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tuez Josso Essher stigmatisé dans la chambre de l'Ascension pour ouvrir la Roche de l'augure.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Josso",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Dispersez la magie sauvage qui s'échappe de la Roche de l'augure.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Magie sauvage",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Glissez au-delà de la réalité pour combattre le sosie fou.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Sosie",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La Roche de l'augure est de nouveau calme. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1228
+            ],
+            "name": "Rives de l'Elon : Le chemin de l'Ascension",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack Path of Fire (FR) : La Désolation : Gueules des tourments (La Désolation, carte 1226).\nDébut (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : Maws of Torment 3227783, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:08 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Gueules des tourments bientôt ! Rejoignez l'escouade, point de passage Les terres noires [&BKMKAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Affaiblissez les défenses des Gueules Ouest, Nord et Est.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Affaiblir",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escortez les trois à la fois : Sola au portail ouest, Afia au nord, Folke à l'est. Faites trois groupes.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Démolisseurs",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tuez le démolisseur forgé légendaire devant Torment's Watch !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Démolisseur",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Les portails sont fermés. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1226
+            ],
+            "name": "La Désolation : Gueules des tourments",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack Path of Fire (FR) : La Désolation : Le soulèvement des junundus (La Désolation, carte 1226).\nDébut (UTC): 00:30 01:30 02:30 03:30 04:30 05:30 06:30 07:30 08:30 09:30 10:30 11:30 12:30 13:30 14:30 15:30 16:30 17:30 18:30 19:30 20:30 21:30 22:30 23:30\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : Junundu Rising 3221805, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:08 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Le soulèvement des junundus bientôt ! Rejoignez l'escouade, point Repaire des Oubliés [&BMEKAAA=] puis écoutez le plan des fantômes à Wayward Watch."
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Ramassez des cristaux de soufre pour les appâts à junundu de Chessa, Kane et Larano.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cristaux",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Chevauchez les junundus pour détruire les trébuchets des éveillés et les canons des Forgés. Protégez la dernière guivre.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Guivres",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Wayward Watch est sûr. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1226
+            ],
+            "name": "La Désolation : Le soulèvement des junundus",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack Path of Fire (FR) : Domaine de Vabbi : Forged with Fire (Domaine de Vabbi, carte 1248).\nDébut (UTC): 00:00 01:00 02:00 03:00 04:00 05:00 06:00 07:00 08:00 09:00 10:00 11:00 12:00 13:00 14:00 15:00 16:00 17:00 18:00 19:00 20:00 21:00 22:00 23:00\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : Forged with Fire 3119657, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:08 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Forged with Fire bientôt à La fonderie ! Rejoignez l'escouade, point de passage Palais de Vehjin [&BO0KAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tuez les prêtres de Balthazar qui alimentent les canonnades, puis détruisez les canonnades.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Canonnades",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tuez le commandant forgé champion.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Commandant",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tuez les molosses légendaires Temar et Tegon !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Molosses",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La fonderie est à nous pour l'instant. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1248
+            ],
+            "name": "Domaine de Vabbi : Forged with Fire",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Pack Path of Fire (FR) : Domaine de Vabbi : Le courroux des serpents (Domaine de Vabbi, carte 1248).\nDébut (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30\nFaits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.\nRévisions du wiki : Serpents' Ire 3187821, données du minuteur d'événements 3217039.\nCréé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:08 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Le courroux des serpents bientôt dans le Stigmate ! Rejoignez l'escouade, point de passage des Ruines du marché [&BHQKAAA=]"
+                  }
+                ],
+                "name": "Rassemblement",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tuez des Stigmatisés vétérans et plus pour attirer les cinq dévots (30 minutes). Puis battez-les tous à la Grande cour de Sebelkeh. Le CC compte.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Dévots",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Ysshi Hessani d'abord (relève Pek Rakt Grag). Alternez mêlée et distance quand elle résiste ; tuez les étincelles quand elle est invulnérable.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Boss",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Le Stigmate est calme. Merci à tous !",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Merci",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1248
+            ],
+            "name": "Domaine de Vabbi : Le courroux des serpents",
+            "type": "chain"
+          }
+        ],
+        "name": "Path of Fire (FR)",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

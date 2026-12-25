@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-25T21:01:40Z",
+  "author": "Chat Messages",
+  "description": "Callouts for the core world bosses, from the Shadow Behemoth to Tequatl, Triple Trouble and the Karka Queen.",
+  "id": "world-bosses",
+  "language": "en",
+  "machine_translated": false,
+  "name": "World bosses",
+  "official": true,
+  "submitter": {
+    "id": 98221,
+    "name": "Marthisdil"
+  },
+  "tags": [
+    "world boss",
+    "shadow behemoth",
+    "fire elemental",
+    "great jungle wurm",
+    "svanir shaman chief",
+    "modniir ulgoth",
+    "taidha covington",
+    "the shatterer",
+    "megadestroyer",
+    "golem mark ii",
+    "claw of jormag",
+    "triple trouble",
+    "tequatl",
+    "karka queen"
+  ],
+  "type": "metas",
+  "updated": "2026-12-25T21:01:40Z",
+  "version": 1
+}

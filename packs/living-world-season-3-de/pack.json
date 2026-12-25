@@ -1,0 +1,410 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Paket Living World Season 3 (DE): Blutsteinsumpf: Bloodstone Maw (Blutsteinsumpf, Karte 1165).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Bloodstone Maw (meta event) 2912632, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:58 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Bloodstone Maw im Blutsteinsumpf! Kommt in den Trupp, Wegmarke Schlundtiefen [&BD8JAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet die Jade-Konstrukte, bevor sie den Blutstein leersaugen (vier Orte).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Konstrukte",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Zerstreut den Entfesselten Wächter am Grund des Schlundes. Fallen alle Jade-Bosse, erscheint ein legendärer in der Cavern of Unseen Lights.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Wächter",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Fertig. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1165
+            ],
+            "name": "Blutsteinsumpf: Bloodstone Maw",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Living World Season 3 (DE): Blutsteinsumpf: Fragmentierte Einöde (Blutsteinsumpf, Karte 1165).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Fragmented Wastes (meta event) 2921980, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:58 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Risse in der Fragmentierten Einöde im Blutsteinsumpf! Kommt in den Trupp, Wegmarke Explosionsort [&BEEJAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Schließt alle acht Risse: Tötet die Bestien, die aus den lodernden, eisigen und grollenden Rissen kommen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Risse",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Alle Risse zu: Tötet den riesigen Blutstein-Elementar an Bloodstone's Shell!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Elementar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1165
+            ],
+            "name": "Blutsteinsumpf: Fragmentierte Einöde",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Living World Season 3 (DE): Blutsteinsumpf: Geister der Schluchten (Blutsteinsumpf, Karte 1165).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The spirits mostly come out at night. Mostly... 3066807, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:58 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Geister der Verwunschenen Schluchten im Blutsteinsumpf (Nacht-Meta): Kommt in den Trupp! Wegmarke Aussichtspunkt des Eiferers [&BE4JAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Nachts: Treibt die zornigen Geister in den Schluchten aus.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Austreiben",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Besiegt der Reihe nach die wütenden Geister: Ehrin, Nyle, Josa und Lloyd, dann eskortiert Alari Doppelklinge.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Geister",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Die Schluchten sind still. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1165
+            ],
+            "name": "Blutsteinsumpf: Geister der Schluchten",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Living World Season 3 (DE): Bitterfrost-Grenzland: Beacons of Koda (Bitterfrost-Grenzland, Karte 1178).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Beacons of Koda 2395196, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:58 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Beacons of Koda im Bitterfrost-Grenzland! Kommt in den Trupp, Wegmarke Willkommensgruß des Koda [&BIEJAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Entzündet die neun Feuerschalen von Koda, bevor der Sturm kommt, und haltet sie am Brennen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Entzünden",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Jormags Schneesturm: Teilt euch auf, verteidigt und entzündet die Feuerschalen weiter.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Schneesturm",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet Jormags neun Champions und haltet die Feuerschalen am Brennen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Champions",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Die Flamme des Koda brennt hell: Sucht mit ihr Schätze im Eis. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1178
+            ],
+            "name": "Bitterfrost-Grenzland: Beacons of Koda",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Living World Season 3 (DE): Doric-See: Kontrolle des Weißen Mantels (Doric-See, Karte 1185).\nSaidra (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00\nNeulehmwald (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45\nNoran (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Lake Doric White Mantle Control 3175913, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:58 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Siedlungskämpfe am Doric-See: Kommt in den Trupp! Das Ziel wird 5 Minuten vor Beginn angesagt. Doric-Anlegestelle [&BK0JAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Saidras Hafen [&BK0JAAA=] Neulehmwald [&BLQJAAA=] Noran's Homestead [&BK8JAAA=]",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Siedlungen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Verteidigt die angesagte Siedlung oder erobert sie zurück. Alle dorthin!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Kampf",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Gut gekämpft. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1185
+            ],
+            "name": "Doric-See: Kontrolle des Weißen Mantels",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Living World Season 3 (DE): Zaubersängerlände: Schrein-Stromnetz (Zaubersängerlände, Karte 1203).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Orrian Shrine Power Grid 2648853, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:58 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Orrianisches Schrein-Stromnetz an der Zaubersängerlände! Kommt in den Trupp, Wegmarke Lager der Rückgewinnung [&BO8JAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Teilt euch in vier Gruppen: Aktiviert die Schreine im Nordosten, Nordwesten, Südosten und Südwesten.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Strom",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Verteidigt die vier Schreine und haltet das Netz unter Strom.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Verteidigen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Das Netz steht wieder. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1203
+            ],
+            "name": "Zaubersängerlände: Schrein-Stromnetz",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Living World Season 3 (DE): Draconis Mons: Erledigt die Zerstörer (Draconis Mons, Karte 1195).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Cull the destroyers 3180962, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:58 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Erledigt die Zerstörer im Draconis Mons! Kommt in den Trupp, Wegmarke Seemanns Anlegestelle [&BL0JAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Dünnt die Zerstörer aus, die sich zusammenrotten (sieben Gruppen).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Ansammlungen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Zerstört die Bau-Ansammlungen und die Champions, die sie bewachen (vier).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Bauten",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet beide Zerstörer-Leutnants in der Boiling Sea, im Westen und Osten.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Leutnants",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Die Zerstörer sind dezimiert. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1195
+            ],
+            "name": "Draconis Mons: Erledigt die Zerstörer",
+            "type": "chain"
+          }
+        ],
+        "name": "Living World Season 3 (DE)",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

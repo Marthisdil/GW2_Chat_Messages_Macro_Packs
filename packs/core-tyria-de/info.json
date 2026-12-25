@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-25T21:01:40Z",
+  "author": "Chat Messages",
+  "description": "Callouts for the big group events on the core maps, from Queensdale to the temples of Orr. The world bosses have a pack of their own.",
+  "id": "core-tyria-de",
+  "language": "de",
+  "machine_translated": true,
+  "name": "Core Tyria (DE)",
+  "official": true,
+  "submitter": {
+    "id": 98221,
+    "name": "Marthisdil"
+  },
+  "tags": [
+    "core",
+    "group events",
+    "orr",
+    "temples",
+    "temple of balthazar",
+    "temple of grenth",
+    "temple of melandru",
+    "gates of arah",
+    "citadel of flame",
+    "battle of fort salma",
+    "skrittsburgh center",
+    "ogre wars",
+    "fort cadence",
+    "the kodan claw"
+  ],
+  "type": "metas",
+  "updated": "2026-12-25T21:01:40Z",
+  "version": 1
+}

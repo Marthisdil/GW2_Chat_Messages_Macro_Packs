@@ -1,0 +1,540 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Paquete The Icebrood Saga (ES): Valle de Grothmar: Ceremonia de la llama sagrada (Valle de Grothmar, mapa 1330).\nInicio (UTC): 00:10 02:10 04:10 06:10 08:10 10:10 12:10 14:10 16:10 18:10 20:10 22:10\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Ceremony of the Sacred Flame 3221792, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:56 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Ceremonia de la llama sagrada pronto en el Valle de Grothmar! Al escuadrón en la efigie del Campamento de la Legión de la Llama: Bosque de Dalada [&BA4MAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Dañar al elemental de fuego campeón para que la Legión de la Llama drene su poder. Un gran CC al principio (desmontar del springer) ayuda.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Elemental",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Llevar la llama: encender la antorcha en el brasero y lanzarla antes de que se apague; el siguiente la enciende en el fuego.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Antorchas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Hay que encender la efigie antes del amanecer!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Efigie",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La efigie arde. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1330
+            ],
+            "name": "Valle de Grothmar: Ceremonia de la llama sagrada",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete The Icebrood Saga (ES): Valle de Grothmar: El embrujo del Santuario Maldito (Valle de Grothmar, mapa 1330).\nInicio (UTC): 00:38 02:38 04:38 06:38 08:38 10:38 12:38 14:38 16:38 18:38 20:38 22:38\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Haunting of Doomlore Shrine 3221801, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:56 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Santuario Maldito pronto en el Valle de Grothmar! Al escuadrón, punto de ruta Bosque de Dalada [&BA4MAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escoltar al chamán hasta el Santuario Maldito.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Escolta",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Defender al chamán de la Legión de la Llama mientras invoca a Murakai, el Terror del Santuario Maldito.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Invocación",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Matar a Murakai!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Murakai",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "El santuario está a salvo por ahora. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1330
+            ],
+            "name": "Valle de Grothmar: El embrujo del Santuario Maldito",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete The Icebrood Saga (ES): Valle de Grothmar: Pruebas de la Fosa de Légamos (Valle de Grothmar, mapa 1330).\nInicio (UTC): 01:05 03:05 05:05 07:05 09:05 11:05 13:05 15:05 17:05 19:05 21:05 23:05\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Ooze Pit Trials 3221802, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:56 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Pruebas de la Fosa de Légamos pronto! Al escuadrón, punto de ruta Llanuras Bélicas [&BPgLAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Jurar un carril (Ceniza, Sangre o Hierro) con su capitán o soldado en la entrada del carril.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Juramento",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Completar las dos pruebas del carril: puntos de control y pozos de veneno, llenar el respiradero de aceite o limpiar cienos y obstáculos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Pruebas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Matar al gran cieno campeón (aparece otro enemigo si una legión falló).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Campeón",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Pruebas superadas. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1330
+            ],
+            "name": "Valle de Grothmar: Pruebas de la Fosa de Légamos",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete The Icebrood Saga (ES): Valle de Grothmar: Un concierto para la historia (Valle de Grothmar, mapa 1330).\nInicio (UTC): 01:40 03:40 05:40 07:40 09:40 11:40 13:40 15:40 17:40 19:40 21:40 23:40\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: A Concert for the Ages 3221789, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:56 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Un concierto para la historia pronto en El Peñasco, al este de las Llanuras Bélicas [&BPgLAAA=]! Al escuadrón y a disfrutar."
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "El público, atento al concierto: hacer los minieventos según salgan y matar a los Crazed Fans antes de que acaben con la banda.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Minieventos",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Hay que detener el final descontrolado y ocuparse de Pyrotorrick!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gran final",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Qué espectáculo! ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1330
+            ],
+            "name": "Valle de Grothmar: Un concierto para la historia",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete The Icebrood Saga (ES): Marca de Bjora: Campeón del dragón de hielo (Marca de Bjora, mapa 1343).\nInicio (UTC): 01:05 03:05 05:05 07:05 09:05 11:05 13:05 15:05 17:05 19:05 21:05 23:05\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Champion of the Ice Dragon 3181481, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:56 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Drakkar pronto en la Marca de Bjora! Al escuadrón, punto de ruta Aguas Tranquilas Que Hablan [&BDkMAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Seguir a Jhavi hasta la guarida de Drakkar.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Guarida",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Hay que luchar contra Drakkar y matar a los campeones del Águila, el Buey y el Glotón. Límite de 35 minutos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Drakkar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Los susurros se han callado. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1343
+            ],
+            "name": "Marca de Bjora: Campeón del dragón de hielo",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete The Icebrood Saga (ES): Marca de Bjora: Tormentas invernales (Marca de Bjora, mapa 1343).\nFortaleza de Jora (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45\nEsquirlas (UTC): 00:00 02:00 04:00 06:00 08:00 10:00 12:00 14:00 16:00 18:00 20:00 22:00\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Storms of Winter 3221799, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:56 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Tormentas invernales pronto en la Fortaleza de Jora! Al escuadrón, punto de ruta Fortaleza de Jora [&BCcMAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Montar las defensas: las hogueras quitan las acumulaciones de frío y los carros de flechas golpean enemigos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Preparar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Alejar a los enemigos de los santuarios del Cuervo para que Weibe cargue. Matar a los que capturan, cerrar portales e ignorar a los bombarderos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Santuarios",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Dividirse norte, sur y oeste: destruir las tres esquirlas corruptas y las nueve balistas Svanir.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Esquirlas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Frenar al ensamblaje de la progelie en el camino, tirar de las cadenas y matar a los campeones.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Ensamblaje",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La ventisca se ha ido y el Cuervo protege la fortaleza. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1343
+            ],
+            "name": "Marca de Bjora: Tormentas invernales",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete The Icebrood Saga (ES): Costa de Bosquellovizna: sur (Grito de batalla) (Costa de Bosquellovizna, mapa 1371).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Battle Cry 3212481, Vloxen Mine (meta event) 2097166, Fort Defiance (meta event) 2447114, Leadfoot Village (meta event) 2097167, Petraj Overlook (meta event) 3054196, Port Cascadia (meta event) 2447115, Lighthouse Point (meta event) 3054228, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:56 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Sur de Bosquellovizna (Grito de batalla)! Al escuadrón y elegir bando, oeste (Mina de Vloxen) o este (Mirador de Petraj). Campamento Base [&BGQMAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Oeste: Mina de Vloxen, Fuerte Desafío y Aldea de Atodogás. Subir la moral de las tropas con eventos y asaltar.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Oeste",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Este: Mirador de Petraj, Puerto de Cascadia y Punta del Faro. Subir la moral de las tropas y asaltar.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Este",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Las bases tomadas sufren asedios: defenderlas hasta que el Dominio se repliegue al Cruce del Lobo.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Defensa",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Ambos bandos se juntan en el puente del Cruce del Lobo: ¡a cruzar! Gracias a todos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1371
+            ],
+            "name": "Costa de Bosquellovizna: sur (Grito de batalla)",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete The Icebrood Saga (ES): Costa de Bosquellovizna: norte (Costa de Bosquellovizna, mapa 1371).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Alluring Sabotage 3212482, Assault on the Frost Citadel 3135295, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:56 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Norte de Bosquellovizna! Al escuadrón, punto de ruta Campamento Avanzado [&BHIMAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Cruzar el Cruce del Lobo y sacar y matar a los cuatro tribunos del Dominio para tomar sus regiones.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Tribunos",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Ciudadela de la Escarcha: capturar las zonas de aterrizaje, construir las armas de asedio y reventar la puerta a tiros.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Ciudadela",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Destruir el Portarruina en el hangar y luego las máquinas de la cámara de conversión.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Hangar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Ayudar a los aliados a escapar antes de que la ciudadela se derrumbe!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Huida",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Garra de Jormag: 20 minutos para echarla de la aguja y rematarla en el cañón.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Garra de Jormag",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La Garra ha caído. Recoger las recompensas antes de la tormenta. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1371
+            ],
+            "name": "Costa de Bosquellovizna: norte",
+            "type": "chain"
+          }
+        ],
+        "name": "The Icebrood Saga (ES)",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

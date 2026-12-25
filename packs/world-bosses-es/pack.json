@@ -1,0 +1,783 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Paquete Jefes de mundo (ES): Valle de la Reina: Behemot de las sombras (Valle de la Reina, mapa 15).\nInicio (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Shadow Behemoth 3029864, Defeat the shadow behemoth 3006237, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:44 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Behemot de las sombras pronto en Valle de la Reina! Al escuadrón en el Pantano Perdido de los Dioses, punto de ruta Refugio de Pantanoperdido [&BPcAAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Es inmune mientras haya portales del Inframundo: hay que destruirlos todos. Salen al inicio y al 75, 50 y 25% de vida, más cada vez.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Portales",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Todo el daño! Las armas a distancia ayudan cuando se alza. Hay que salir de los charcos de veneno y la niebla morada de su base.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Combate",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡El Behemot de las sombras ha caído! A por el cofre. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              15
+            ],
+            "name": "Valle de la Reina: Behemot de las sombras",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Jefes de mundo (ES): Provincia de Métrica: Elemental de fuego (Provincia de Métrica, mapa 35).\nInicio (UTC): 00:45 02:45 04:45 06:45 08:45 10:45 12:45 14:45 16:45 18:45 20:45 22:45\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Fire Elemental 3120381, Destroy the fire elemental created from chaotic energy fusing with the C.L.E.A.N. 5000's energy core 3175959, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:44 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Elemental de fuego pronto en la Provincia de Métrica! Al escuadrón en el Reactor Taumanova, punto de ruta Muridiano [&BEcAAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "No quedarse quieto: los meteoros derriban. Saltar las ondas de fuego y quedarse fuera del círculo amarillo de su base.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Combate",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Matar las brasas al aparecer para que no se acumulen. Reanimar a los derribados, sin meterse en las llamas por los muertos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Brasas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡El Elemental de fuego ha caído! A por el cofre. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              35
+            ],
+            "name": "Provincia de Métrica: Elemental de fuego",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Jefes de mundo (ES): Bosque de Caledon: Gran sierpe de la selva (Bosque de Caledon, mapa 34).\nInicio (UTC): 01:15 03:15 05:15 07:15 09:15 11:15 13:15 15:15 17:15 19:15 21:15 23:15\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Great Jungle Wurm 3193454, Defeat the great jungle wurm 3198917, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:44 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Gran sierpe de la selva pronto en el Bosque de Caledon! Al escuadrón en el Pantano Wychmire, punto de ruta Pérgola del Crepúsculo [&BEEFAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Detener los Ritual Husks: la sierpe se los come para curarse. Matar los husks del norte, sur, este y oeste antes de que lleguen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Husks",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Atacar a la sierpe. Ojo al mordisco que empuja, a las nubes de veneno y al miedo cuando se alza y ruge.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Combate",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡La Gran sierpe de la selva ha caído! A por el cofre. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              34
+            ],
+            "name": "Bosque de Caledon: Gran sierpe de la selva",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Jefes de mundo (ES): Colinas del Caminante: Jefe chamán Svanir (Colinas del Caminante, mapa 28).\nInicio (UTC): 00:15 02:15 04:15 06:15 08:15 10:15 12:15 14:15 16:15 18:15 20:15 22:15\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Champion Svanir Shaman Chief 3029861, Kill the Svanir shaman chief to break his control over the ice elemental 3119651, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:44 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Jefe chamán Svanir pronto en las Colinas del Caminante! Al escuadrón, punto de ruta Heredad de Krennak [&BMIDAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Esquivar el chorro de escarcha y las estacas de hielo, y salir de las tormentas de hielo. Carga por ahí, hay que seguirlo.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Combate",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Bajo el 50% es un goliat de hielo que golpea fuerte: esquivar o bloquear, y cuidado al reanimar junto a las tormentas.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Goliat",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡El Jefe chamán ha caído! A por el cofre. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              28
+            ],
+            "name": "Colinas del Caminante: Jefe chamán Svanir",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Jefes de mundo (ES): Interior Harathi: Ulgoth modniir (Interior Harathi, mapa 17).\nInicio (UTC): 01:30 04:30 07:30 10:30 13:30 16:30 19:30 22:30\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Modniir Ulgoth 3217570, Defeat Ulgoth the Modniir and his minions 3087406, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:44 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Ulgoth modniir pronto en el Interior Harathi! Al escuadrón, punto de ruta Campamento de la Intersección [&BLAAAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Matar las tres bestias de guerra y las dos Earth Elemental Hands: cada tanda le quita un 25% de vida, y es inmune hasta que caigan las manos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Bestias y manos",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Separarse y salir de los campos de fuego; las quemaduras se acumulan rápido. Evitar los vientos que derriban, y cegarlo o interrumpirlo.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Combate",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Ulgoth ha caído! A por el cofre. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              17
+            ],
+            "name": "Interior Harathi: Ulgoth modniir",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Jefes de mundo (ES): Costa Mareasangrienta: Taidha Covington (Costa Mareasangrienta, mapa 73).\nInicio (UTC): 00:00 03:00 06:00 09:00 12:00 15:00 18:00 21:00\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Admiral Taidha Covington 3194960, Kill Admiral Taidha Covington 3119650, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:44 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Almirante Taidha Covington pronto en la Costa Mareasangrienta! Al escuadrón en Isla Gaviota Sonriente [&BKgBAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Matar a los piratas y torretas de su alrededor. Ojo con su cañonazo que derriba, y no quedarse en su pólvora negra.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Combate",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Cuando arrastra jugadores, refleja proyectiles: a distancia, esperar a que acabe.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Tirón",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Taidha ha caído! A por el cofre. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              73
+            ],
+            "name": "Costa Mareasangrienta: Taidha Covington",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Jefes de mundo (ES): Estepas Crestafulgurante: El Asolador (Estepas Crestafulgurante, mapa 20).\nInicio (UTC): 01:00 04:00 07:00 10:00 13:00 16:00 19:00 22:00\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Shatterer 3203297, Slay the Shatterer 3203298, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:44 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡El Asolador pronto en las Estepas Crestafulgurante! Al escuadrón en Arroyo de la Vega [&BE4DAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Torretas y morteros son libres: bombardear y curar desde ellos. Planeando, las plataformas de salto permiten soltar bombas desde arriba.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Torretas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Cuando la barra de desafío se ponga turquesa, hay que romperla rápido o el dragón echa a volar y hace llover fuego y rayos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Barra de desafío",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Desde el 50% de vida llama a 5 cristales que lo curan: romper sus barras y destruir los cinco. Es inmune hasta entonces.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cristales",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡El Asolador ha caído! A por el cofre. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              20
+            ],
+            "name": "Estepas Crestafulgurante: El Asolador",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Jefes de mundo (ES): Monte Vorágine: Megadestructor (Monte Vorágine, mapa 39).\nInicio (UTC): 00:30 03:30 06:30 09:30 12:30 15:30 18:30 21:30\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Megadestroyer 3196055, Kill the megadestroyer before it blows everyone up 3003165, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:44 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Megadestructor pronto en Monte Vorágine! Al escuadrón, punto de ruta Vorágine [&BM0CAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Esquivar las rocas de lava cuando salta, son lentas. Hay 15 minutos antes de que explote, así que a golpear sin parar.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Combate",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Al 75% se esconde en la lava: matar los 3 Destroyer Crabs veteranos. Al 50% vuelve a esconderse: matar las 3 Destroyer Harpies veteranas.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Refuerzos de lava",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡El Megadestructor ha caído! A por el cofre. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              39
+            ],
+            "name": "Monte Vorágine: Megadestructor",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Jefes de mundo (ES): Monte Vorágine: Gólem serie II (Monte Vorágine, mapa 39).\nInicio (UTC): 02:00 05:00 08:00 11:00 14:00 17:00 20:00 23:00\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Inquest Golem Mark II 3176537, Defeat the Inquest's golem Mark II 3200172, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:44 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Gólem de la Inquisa serie II pronto en Monte Vorágine! Al escuadrón, punto de ruta Antigua Zona de Trineos [&BNQCAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Ojo a la plataforma: las zonas eléctricas matan rápido. Salir de ellas, o bloquear si no da tiempo.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Combate",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Muerde a izquierda, derecha y centro y lanza por los aires: no agolparse delante. Apartarse tras un mordisco.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Mordiscos",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡El gólem ha caído! A por el cofre. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              39
+            ],
+            "name": "Monte Vorágine: Gólem serie II",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Jefes de mundo (ES): Estrecho de Gorjaescarcha: Garra de Jormag (Estrecho de Gorjaescarcha, mapa 30).\nInicio (UTC): 02:30 05:30 08:30 11:30 14:30 17:30 20:30 23:30\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Claw of Jormag 3087458, Defeat the Claw of Jormag 3175242, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:44 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Garra de Jormag pronto en el Estrecho de Gorjaescarcha! Al escuadrón, punto de ruta Tiemblatierra [&BHoCAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Destruir el muro de hielo y golpear al dragón durante el breve aturdimiento. Lejos del suelo helado; armas de largo alcance o la bazuca del Pacto.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Fase 1: muro de hielo",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Bajo el 50% se estrella. Proteger a los Pact Bomb Golems para que aturdan a la Garra y golpear fuerte mientras esté aturdida.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Fase 2: gólems",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡La Garra de Jormag ha caído! A por el cofre. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              30
+            ],
+            "name": "Estrecho de Gorjaescarcha: Garra de Jormag",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Jefes de mundo (ES): Costa Mareasangrienta: Problema x3 (Costa Mareasangrienta, mapa 73).\nInicio (UTC): 01:00 04:00 08:00 12:30 17:00 20:00\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Triple Trouble 3190829, Defeat the amber head of the great jungle wurm 3186417, Defeat the cobalt head of the great jungle wurm 3186416, Defeat the crimson head of the great jungle wurm 3186418, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:44 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Problema x3 (tres sierpes) pronto en la Costa Mareasangrienta! Al escuadrón en Vigilia Estuario [&BKoBAAA=] Hace falta un grupo grande y organizado."
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escoltar a los cruzados hasta cada sierpe: Yipp a la carmesí, Zepp a la ámbar, Xutt a la cobalto. Matar huevos por el camino antes de que eclosionen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Escolta",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Carmesí: cruzar las nubes roja, amarilla y azul, ponerse en el extractor a juego para llenar los tres y quemar la sierpe.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Carmesí",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Ámbar: matar la abominación, quedarse en el círculo blanco, correr a la sierpe para ser engullido y arponear la Válvula pilórica por dentro.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Ámbar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Cobalto: llevar 20 barriles de pólvora del punto marcado a la sierpe. No soltarlos antes de tiempo, desaparecen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cobalto",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Decapitar las tres cabezas en el mismo minuto. ¡Esperar la señal antes de la última mecánica!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Sincronía",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Salen las cabezas: matar la propia en 2 minutos y tomar el portal a Vigilia Estuario para el cofre.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cabezas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Las tres sierpes han caído! A por el cofre. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              73
+            ],
+            "name": "Costa Mareasangrienta: Problema x3",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Jefes de mundo (ES): Pantano de las Centellas: Tequatl el Sombrío (Pantano de las Centellas, mapa 53).\nInicio (UTC): 00:00 03:00 07:00 11:30 16:00 19:00\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Tequatl the Sunless 3176236, Defeat Tequatl the Sunless 3160912, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:44 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Tequatl el Sombrío pronto en el Pantano de las Centellas! Al escuadrón, punto de ruta Costa Astillada [&BNABAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Juntarse en una pata delantera y saltar las ondas del pisotón. Matar a los resurgidos de las Hylek Turrets; quien use torreta quita las Hardened Scales.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Combate",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Muro de hueso: destruirlo antes de poder dañar otra vez a Tequatl.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Muro de hueso",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Vuela! Dividirse para el megaláser y las baterías este, oeste y norte, y aguantar 2 minutos. Usar las plataformas de salto.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Defensa",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Láser disparado! Está aturdido y recibe mucho más daño, ¡todo ahora!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Daño",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Tequatl ha caído! A por el cofre. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              53
+            ],
+            "name": "Pantano de las Centellas: Tequatl el Sombrío",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Jefes de mundo (ES): Cala del Sol Austral: Reina karka (Cala del Sol Austral, mapa 873).\nInicio (UTC): 02:00 06:00 10:30 15:00 18:00 23:00\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Legendary Karka Queen 3193486, Defeat the Karka Queen threatening the settlements 3137931, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:44 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Reina karka pronto en la Cala del Sol Austral! Al escuadrón, punto de ruta Islote Perlado [&BNUGAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Despejar primero los cuatro asentamientos: la reina solo aparece cuando la Guardia del León los tenga todos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Asentamientos",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Recoger Karka Eggs y lanzárselos a la reina para quitarle la armadura, y atacar. Apartarse de su pisotón y su carga rodante.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Combate",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡La Reina karka ha caído! A por el cofre. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              873
+            ],
+            "name": "Cala del Sol Austral: Reina karka",
+            "type": "chain"
+          }
+        ],
+        "name": "Jefes de mundo (ES)",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

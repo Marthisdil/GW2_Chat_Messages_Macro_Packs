@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-25T21:01:40Z",
+  "author": "Chat Messages",
+  "description": "Callouts for the metas and big events of Janthir, up to A Titanic Voyage in Bava Nisos.",
+  "id": "janthir-wilds-es",
+  "language": "es",
+  "machine_translated": true,
+  "name": "Janthir Wilds (ES)",
+  "official": true,
+  "submitter": {
+    "id": 98221,
+    "name": "Marthisdil"
+  },
+  "tags": [
+    "jw",
+    "janthir",
+    "a titanic voyage",
+    "of mists and monsters",
+    "sleuth brawlfields",
+    "valley of agony",
+    "wraith's pass",
+    "blood phenom's corridor",
+    "titan"
+  ],
+  "type": "metas",
+  "updated": "2026-12-25T21:01:40Z",
+  "version": 1
+}

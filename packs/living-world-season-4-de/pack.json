@@ -1,0 +1,657 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Paket Living World Season 4 (DE): Istan: Palawadan (Domäne Istan, Karte 1263).\nBeginn (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Palawadan, Jewel of Istan (meta event) 3087509, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Bald Palawadan in Istan! Kommt in den Trupp, Wegmarke Chalon-Docks [&BAkLAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet Jokos Champions, um den Weg nach Palawadan zu öffnen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Bresche",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Räumt die Erweckten im Norden und Süden, tötet die Anführer der Getreuen und reißt Jokos Statue ein.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Ansturm",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Versenkt die Schiffe mit Korsaren-Verstärkung.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Docks",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet den Erweckten Archon Iberu!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Iberu",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Holt euch Vorräte, solange es geht. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1263
+            ],
+            "name": "Istan: Palawadan",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Living World Season 4 (DE): Istan: Sonnenspeer-Aufstand (Domäne Istan, Karte 1263).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Sunspear Uprising 3052698, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Sonnenspeer-Aufstand in Istan: Kommt in den Trupp! Fangt die Leichenkarawanen ab und bekämpft Jokos Truppen. Champions Erwachen [&BBoLAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Große Halle: Brecht durchs Haupttor, räumt den Hof und tötet den Hauptmann der Mondsicheln (15 Minuten).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Tor",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Zerstört Jokos hypnotisierende Brunnen und besiegt Wärterin Amala!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Wärterin",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Plündert die Vorratslager. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1263
+            ],
+            "name": "Istan: Sonnenspeer-Aufstand",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Living World Season 4 (DE): Sandgepeitschte Inseln: Aufziehende Stürme (Sandgepeitschte Inseln, Karte 1271).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Gathering Storms 3036147, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Aufziehende Stürme auf den Sandgepeitschten Inseln! Kommt in den Trupp, Wegmarke Anniogel-Lager [&BCULAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet die Elementare und zerstört die Sturmrufer-Echos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Elementare",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Helft der Ältesten Rhona, den Ursprung des Sturms zu finden.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Rhona",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Besiegt Zohaqan in seiner Bucht!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Zohaqan",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Das Wetter ist ruhig. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1271
+            ],
+            "name": "Sandgepeitschte Inseln: Aufziehende Stürme",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Living World Season 4 (DE): Sandgepeitschte Inseln: Versuchsobjekt-Kammer (Sandgepeitschte Inseln, Karte 1271).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The Specimen Chamber 3003001, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Die Versuchsobjekt-Kammer auf den Sandgepeitschten Inseln! Kommt in den Trupp, Wegmarke Atholma [&BEMLAAA=] Hinein geht es über Tunnel Access Epsilon."
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Portale um Rata Primus: Haltet die Tresortür, bis den Lasern der Strom ausgeht (7 Minuten).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Verteidigung",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Drinnen: Besiegt nacheinander zwei zufällige Simulakrum-Bosse (15 Minuten).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Simulakren",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Beide Bosse kommen gemeinsam zurück: Sie teilen die Lebensenergie, es ist egal, welchen ihr angreift.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Beide",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Die Versuchsobjekte sind besiegt. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1271
+            ],
+            "name": "Sandgepeitschte Inseln: Versuchsobjekt-Kammer",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Living World Season 4 (DE): Domäne Kourna: Skarabäen-Seuche (Domäne Kourna, Karte 1288).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Containing the Scarab Plague 3070116, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Die Eindämmung der Skarabäen-Seuche in Kourna! Kommt in den Trupp, Wegmarke Lager der Verbündeten [&BFcLAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Sammelt Ersatzteile von den Erweckten und der Inquestur und zerstört die Kontrollpylonen im Norden, Südosten und Südwesten.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Vorbereiten",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Bewacht die Saboteure, sichert die West-, Nord- und Ostkanone und programmiert sie um, sodass sie auf die Anlage schießen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Kanonen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Beendet die Seuchen-Experimente, bevor das nekrotische Feld zurückkehrt.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Experimente",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Gut gemacht. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1288
+            ],
+            "name": "Domäne Kourna: Skarabäen-Seuche",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Living World Season 4 (DE): Jahai-Klippen: Todesgebrandmarkter Zerschmetterer (Jahai-Klippen, Karte 1301).\nEskorten (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00\nZerschmetterer (UTC): 01:15 03:15 05:15 07:15 09:15 11:15 13:15 15:15 17:15 19:15 21:15 23:15\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Dangerous Prey 3203295, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Bald Todesgebrandmarkter Zerschmetterer auf den Jahai-Klippen! Kommt in den Trupp, Wegmarke Rache der Seele [&BIMLAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Versorgt die Erweckten aus der Garnison, beschützt den Junundu und eskortiert die DERV zu den Gräben des Zerschmetterers.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Vorbereiten",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Vernichtet den Todesgebrandmarkten Zerschmetterer! Venta-Pass [&BJMLAAA=]",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Zerschmetterer",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Der Zerschmetterer ist tot. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1301
+            ],
+            "name": "Jahai-Klippen: Todesgebrandmarkter Zerschmetterer",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Living World Season 4 (DE): Jahai-Klippen: Jagt den Jäger (Jahai-Klippen, Karte 1301).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Hunt the Hunter 2712610, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Jagt den Jäger auf den Jahai-Klippen! Kommt in den Trupp, Wegmarke Yatendi-Dorf [&BH4LAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Bringt verlorene Vorräte zu den Zweiten Speeren Koja und Nimani.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Vorräte",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Sammelt Dolyak-Fleisch als Köder für die Gebrandmarkte Hydra.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Köder",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet die Champion-Hydra der Gebrandmarkten!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Hydra",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Die Versorgungswege sind sicher. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1301
+            ],
+            "name": "Jahai-Klippen: Jagt den Jäger",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Living World Season 4 (DE): Donnerkopf-Gipfel: Feste Donnerkopf (Donnerkopf-Gipfel, Karte 1310).\nBeginn (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Thunderhead Keep (meta event) 3175199, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Bald die Feste Donnerkopf! Kommt in den Trupp, Wegmarke Ende der Geschichte [&BLsLAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Vertreibt die Gebrandmarkten aus der Feste, dann repariert die Verteidigung und legt Minen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Säubern",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet Angreifer bei den ladenden Kristallen, um den Resonanzkristall zu füllen. Tötet die Risspirscher im Westen und Osten.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Kristall",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet den Zornbringer, bevor der Brandsturm kommt (20 Minuten)!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Zornbringer",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Zurück zur Schmiede! Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1310
+            ],
+            "name": "Donnerkopf-Gipfel: Feste Donnerkopf",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Living World Season 4 (DE): Donnerkopf-Gipfel: Öl auf dem Eis (Donnerkopf-Gipfel, Karte 1310).\nBeginn (UTC): 00:45 02:45 04:45 06:45 08:45 10:45 12:45 14:45 16:45 18:45 20:45 22:45\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The Oil Floes 3066913, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Bald Öl auf dem Eis auf den Donnerkopf-Gipfeln! Kommt in den Trupp, Wegmarke Herz der Revolution [&BKYLAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Beschützt Bergarbeiter Michail und die Ölbohrer.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Bohrer",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Reinigt die drei Öllachen mit den Aufbereitungspumpen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Öllachen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet Sulypix, bevor es das zurückgewonnene Öl absaugt (15 Minuten).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Sulypix",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Die Bohrer laufen. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1310
+            ],
+            "name": "Donnerkopf-Gipfel: Öl auf dem Eis",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket Living World Season 4 (DE): Drachensturz: Den Kristalldrachen überwinden (Drachensturz, Karte 1317).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The Battle of Dragonfall 3179690, Olmakhan Camp Operations 3179694, Crystal Bloom Camp Operations 3179695, Mist Warden Camp Operations 3179693, Break the Crystal Dragon 3179688, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Drachensturz-Meta! Kommt in den Trupp, Wegmarke Kommando des Pakts [&BN4LAAA=] Alle drei Lager müssen Stufe 4 erreichen."
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Eskortiert zu einem Lager: Nebelwächter (Südosten), Olmakhan (Südwesten, Unterwelt) oder Kristallblüte (Nordwesten, Brennender Wald).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Lager",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Steigert den Einfluss eures Lagers: Macht Events in der Nähe und belebt gefallene Verbündete wieder. Höhere Stufen bringen Sammel- und Feldtest-Events.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Einfluss",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Alle Lager Stufe 4: Schützt die Ley-Reflektor-Ingenieure in allen drei Gebieten und baut die Brandsturm-Unterbrecher.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Ley-Linien",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Der Sturm fällt: Angriff auf Kralkatorrik!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Kralkatorrik",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Gut gekämpft. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1317
+            ],
+            "name": "Drachensturz: Den Kristalldrachen überwinden",
+            "type": "chain"
+          }
+        ],
+        "name": "Living World Season 4 (DE)",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

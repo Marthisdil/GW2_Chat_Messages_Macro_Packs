@@ -1,0 +1,156 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Paquete Living World Season 2 (ES): Cima Seca: lugar del accidente y tormenta de arena (Cima Seca, mapa 988).\nLugar del accidente (UTC): 00:00 01:00 02:00 03:00 04:00 05:00 06:00 07:00 08:00 09:00 10:00 11:00 12:00 13:00 14:00 15:00 16:00 17:00 18:00 19:00 20:00 21:00 22:00 23:00\nTormenta de arena (UTC): 00:40 01:40 02:40 03:40 04:40 05:40 06:40 07:40 08:40 09:40 10:40 11:40 12:40 13:40 14:40 15:40 16:40 17:40 18:40 19:40 20:40 21:40 22:40 23:40\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Crash Site (meta event) 3221804, Sandstorm! 3221806, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:57 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Cima Seca, lugar del accidente: ¡al escuadrón! Hay que ayudar a los Cefiritas a subir su Bono antes de la tormenta. Reunión en Prosperidad [&BHoHAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Hacer los eventos de Cima Seca: cada éxito sube el Bono de los Cefiritas (hasta nivel 6) antes de la tormenta.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Bono",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Una tormenta de arena! Escoltar a Haze, volar los escombros del derrumbe, frenar a los skritt y matar a los campeones raros.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Tormenta de arena",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La tormenta destapa cofres cerrados: se abren con ganzúas cefiritas.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cofres",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La tormenta de arena ha terminado. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              988
+            ],
+            "name": "Cima Seca: lugar del accidente y tormenta de arena",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Living World Season 2 (ES): Los Páramos Argentos: la Brecha y Furienredadera (Los Páramos Argentos, mapa 1015).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Foothold 2972114, The Breach 3011000, Mordrem Vinewrath 3123444, Time Out (meta event) 3127720, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:57 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Tren de los Páramos Argentos! Al escuadrón, punto de ruta Campamento Determinación [&BH8HAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tomar los cuatro fuertes (Roca roja, Índigo, Oasis Azul, Ámbar) y escoltar suministros. Defenderlos y reparar muros para llenar el medidor del Pacto.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Fuertes",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La Brecha: cinco campeones, ¡5 minutos! Saltar por los agujeros de los fuertes: Cobre, Hierro, Plata y Oro, Platino.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "La Brecha",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Furienredadera: tres carriles repartidos por igual y proteger los portaasedios y las cajas de munición. El carril abierto (puerta roja) cae primero.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Furienredadera",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tiempo muerto: 18 minutos de pausa. Matar campeones y abrir capullos de pesadilla en el Laberinto enredado.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Tiempo muerto",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Gracias a todos por subir al tren!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1015
+            ],
+            "name": "Los Páramos Argentos: la Brecha y Furienredadera",
+            "type": "chain"
+          }
+        ],
+        "name": "Living World Season 2 (ES)",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Paquete Secrets of the Obscure (ES): Archipiélago Vistacielo: Torre del Brujo (Archipiélago Vistacielo, mapa 1510).\nInicio (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Unlocking the Wizard's Tower 3221803, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:52 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡\"Accediendo a la torre del brujo\" pronto en el Archipiélago Vistacielo! Al escuadrón en la Luz de Droknar [&BL4NAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Recolectar esencia de asombro por Luz de Droknar.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Asombro",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Repartirse por las cinco islas para más esencias: Mech Zone 03, Marca Celeste, Paseo de Rata Novus, Garenhoff devastada, Maguuma primigenia.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Esencias",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Lyhr forja la llave en la Forja de Droknar: ¡hay que reunir esencia para que la forja no pare!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Forja",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Purgar la corrupción Kryptis de Lyhr cerca de Luz de Droknar.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Purificar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "El patio de la Torre del Brujo se abre un rato. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1510
+            ],
+            "name": "Archipiélago Vistacielo: Torre del Brujo",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Secrets of the Obscure (ES): Amnytas: La Defensa de Amnytas (Amnytas, mapa 1517).\nInicio (UTC): 00:00 02:00 04:00 06:00 08:00 10:00 12:00 14:00 16:00 18:00 20:00 22:00\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Defense of Amnytas 3221800, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:52 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡La Defensa de Amnytas pronto! Al escuadrón, punto de ruta Bastión de lo Natural [&BDQOAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Seis grietas de tentáculos que cerrar en 25 minutos: repartirse por los bastiones, matar al tentáculo de Nourys y cerrar la grieta.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Grietas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Ayudar a invocar a los seis guardianes: equilibrio, conocimiento, natural, fuerza, celestial y oscuro.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Guardianes",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Derrotar a Nourys, los Ojos del Abismo, en la aguja. Defender La aguja del mundo de los tentáculos y las torretas Kryptis.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Nourys",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La barrera aguanta. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1517
+            ],
+            "name": "Amnytas: La Defensa de Amnytas",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Secrets of the Obscure (ES): Zona interior de Nayos: El camino a Heitor (Zona interior de Nayos, mapa 1526).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Road to Heitor 3094490, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:52 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡El camino a Heitor en la zona interior de Nayos! Eventos para preparar el Resguardo Astral y al escuadrón en el Campamento del Resguardo Astral [&BGYOAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Sobrecargar las balizas sur y norte: recoger residuos emocionales y llevar la llama de la baliza.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Balizas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Mantener la zona mientras cae la barrera de la puerta de Heitor y matar a General Ignaxious.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Puerta",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "El territorio de Heitor está limpio. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1526
+            ],
+            "name": "Zona interior de Nayos: El camino a Heitor",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Secrets of the Obscure (ES): Zona interior de Nayos: Los colmillos que rechinan (Zona interior de Nayos, mapa 1526).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Fangs That Gnash 3080360, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:52 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Los colmillos que rechinan en Nyedra! Al escuadrón, punto de ruta Vivac avanzado [&BHYOAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Hay que dividirse: escoltar a Major Emund a la Fortaleza de la Fundación (Abraxces), o a Frode al campamento Kryptis (Valthrog).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Asalto",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Ambos lados tomados: abrirse paso entre los leales hasta Nyedra.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Nyedra",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡A por el guiverno de Eparch, Knaebelag, el Terror!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Knaebelag",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Nyedra está libre de leales. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1526
+            ],
+            "name": "Zona interior de Nayos: Los colmillos que rechinan",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Secrets of the Obscure (ES): Zona interior de Nayos: En la guarida de la araña (Zona interior de Nayos, mapa 1526).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Into the Spider's Lair 3117449, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:52 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "En la guarida de la araña (Zakiros) se abre cuando acaban El camino a Heitor y Los colmillos que rechinan. ¡Al escuadrón!"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Despejar la niebla maligna: desactivar las torres extractoras y derrotar al celador Vialgos.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Niebla",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Hay que dividirse: Aguja de Redención (liberar presos y luego Karax) o Aguja de Creación (destruir la incubadora y luego Charybda).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Agujas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Eparch: unos 10 a 12 jugadores a campeones y grietas, el resto a Eparch. Las grietas sin cerrar lo refuerzan.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Grietas",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Recoger la sintonía roja (Rage) para daño de poder y mantenerla.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Sintonías",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Eparch se retira! El mapa se cierra pronto. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1526
+            ],
+            "name": "Zona interior de Nayos: En la guarida de la araña",
+            "type": "chain"
+          }
+        ],
+        "name": "Secrets of the Obscure (ES)",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

@@ -1,0 +1,657 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Paquete Living World Season 4 (ES): Istan: Palawadan (Dominio de Istan, mapa 1263).\nInicio (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Palawadan, Jewel of Istan (meta event) 3087509, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Palawadan pronto en Istan! Al escuadrón, punto de ruta Muelles de Chalon [&BAkLAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Matar a los campeones de Joko para abrir el camino a Palawadan.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "La Brecha",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Limpiar a los Despertados del norte y del sur, matar a los líderes leales y derribar la estatua de Joko.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Asalto",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Hundir los barcos que traen refuerzos corsarios.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Muelles",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Matar al arconte Iberu despertado!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Iberu",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tomar suministros mientras se pueda. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1263
+            ],
+            "name": "Istan: Palawadan",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Living World Season 4 (ES): Istan: Rebelión de los Lanceros del Sol (Dominio de Istan, mapa 1263).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Sunspear Uprising 3052698, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Rebelión de los Lanceros del Sol en Istan: ¡al escuadrón! Interceptar las caravanas de cadáveres y luchar contra Joko. Amanecer del Campeón [&BBoLAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Gran Salón: romper la puerta principal, despejar el patio y matar al capitán del Creciente Acerado (15 minutos).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Puerta",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Destruir las fuentes hipnotizantes de Joko y derrotar a la guarda Amala!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Guarda",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tomar los alijos de suministros. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1263
+            ],
+            "name": "Istan: Rebelión de los Lanceros del Sol",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Living World Season 4 (ES): Islas Arenosas: Tormentas inminentes (Islas Arenosas, mapa 1271).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Gathering Storms 3036147, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Tormentas inminentes en las Islas Arenosas! Al escuadrón, punto de ruta Campamento de Anniogel [&BCULAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Matar a los elementales y destruir los ecos del llamatormentas.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Elementales",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Ayudar a la anciana Rhona a localizar el origen de la tormenta!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Rhona",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Derrotar a Zohaqan en su cala!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Zohaqan",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "El tiempo está en calma. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1271
+            ],
+            "name": "Islas Arenosas: Tormentas inminentes",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Living World Season 4 (ES): Islas Arenosas: La cámara de especímenes (Islas Arenosas, mapa 1271).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Specimen Chamber 3003001, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡La cámara de especímenes en las Islas Arenosas! Al escuadrón, punto de ruta Atholma [&BEMLAAA=] Se entra por Tunnel Access Epsilon."
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Portales alrededor de Rata Primus: resistir en la puerta de la cámara hasta que los láseres se queden sin energía (7 minutos).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Defensa",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Dentro: vencer a dos jefes simulacro al azar, uno tras otro (15 minutos).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Simulacros",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Los dos jefes vuelven juntos: comparten vida, así que vale golpear a cualquiera.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Ambos",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Los sujetos de prueba han caído. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1271
+            ],
+            "name": "Islas Arenosas: La cámara de especímenes",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Living World Season 4 (ES): Dominio de Kourna: Plaga de los Escarabajos (Dominio de Kourna, mapa 1288).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Containing the Scarab Plague 3070116, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Contención de la plaga de escarabajos en Kourna! Al escuadrón, punto de ruta Campamento Aliado [&BFcLAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Recoger piezas de los Despertados y la Inquisa y destruir los pilones de control norte, sureste y suroeste.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Preparar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Proteger a los saboteadores, asegurar los cañones oeste, norte y este y reprogramarlos contra la instalación.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cañones",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Poner fin a los experimentos de la plaga antes de que vuelva el campo necrótico.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Experimentos",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Bien hecho. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1288
+            ],
+            "name": "Dominio de Kourna: Plaga de los Escarabajos",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Living World Season 4 (ES): Acantilados de Jahai: Asolador marcado por la muerte (Acantilados de Jahai, mapa 1301).\nEscoltas (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00\nAsolador (UTC): 01:15 03:15 05:15 07:15 09:15 11:15 13:15 15:15 17:15 19:15 21:15 23:15\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Dangerous Prey 3203295, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Asolador marcado por la muerte pronto en los Acantilados de Jahai! Al escuadrón: Venganza de las Almas [&BIMLAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Alimentar a los Despertados de la guarnición, proteger al junundu y escoltar a los VIA hasta las Trincheras del Asolador.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Preparar",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Destruir al Asolador marcado por la muerte! Paso de Venta [&BJMLAAA=]",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Asolador",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "El Asolador ha caído. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1301
+            ],
+            "name": "Acantilados de Jahai: Asolador marcado por la muerte",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Living World Season 4 (ES): Acantilados de Jahai: Cazadores cazados (Acantilados de Jahai, mapa 1301).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Hunt the Hunter 2712610, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Cazadores cazados en los Acantilados de Jahai! Al escuadrón, punto de ruta Aldea de Yatendi [&BH4LAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Llevar los suministros perdidos a los lanceros de segunda Koja y Nimani.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Suministros",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Recoger carne de dolyak como cebo para la hidra marcada.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cebo",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Matar a la hidra campeona marcada!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Hidra",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Las rutas de suministro son seguras. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1301
+            ],
+            "name": "Acantilados de Jahai: Cazadores cazados",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Living World Season 4 (ES): Picos del Trueno: Torre del Trueno (Picos del Trueno, mapa 1310).\nInicio (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: Thunderhead Keep (meta event) 3175199, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Torre del Trueno pronto! Al escuadrón, punto de ruta Fin de la Historia [&BLsLAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Eliminar a los marcados de la torre, después reparar las defensas y poner minas.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Limpieza",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Matar invasores junto a los cristales en carga para llenar el cristal de resonancia. Matar a los acechagrietas oeste y este.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Cristal",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡Matar al Heraldo de ira antes de que llegue la tormenta de la Marca (20 minutos)!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Heraldo de ira",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "¡De vuelta a La Forja! ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1310
+            ],
+            "name": "Picos del Trueno: Torre del Trueno",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Living World Season 4 (ES): Picos del Trueno: Los témpanos de petróleo (Picos del Trueno, mapa 1310).\nInicio (UTC): 00:45 02:45 04:45 06:45 08:45 10:45 12:45 14:45 16:45 18:45 20:45 22:45\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Oil Floes 3066913, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Los témpanos de petróleo pronto en los Picos del Trueno! Al escuadrón, punto de ruta Corazón de la Revolución [&BKYLAAA=]"
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Proteger al minero Mikhail y las perforadoras de petróleo.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Perforadoras",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Limpiar los tres vertidos con las bombas de recuperación.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Vertidos",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Matar a Sulypix antes de que drene el petróleo recuperado (15 minutos).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Sulypix",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Las perforadoras funcionan. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1310
+            ],
+            "name": "Picos del Trueno: Los témpanos de petróleo",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paquete Living World Season 4 (ES): Dragoncaído: Quiebra al dragón de cristal (Dragoncaído, mapa 1317).\nDatos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.\nRevisiones de la wiki: The Battle of Dragonfall 3179690, Olmakhan Camp Operations 3179694, Crystal Bloom Camp Operations 3179695, Mist Warden Camp Operations 3179693, Break the Crystal Dragon 3179688, datos del temporizador de eventos 3217039.\nCreado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "¡Meta de Dragoncaído! Al escuadrón, punto de ruta Estado Mayor del Pacto [&BN4LAAA=] Los tres campamentos deben llegar al nivel 4."
+                  }
+                ],
+                "name": "Reunión",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Escoltar a un campamento: Guardanieblas (sureste), Olmakhan (suroeste, Inframundo) o Floración de Cristal (noroeste, Bosque Ardiente).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Campamentos",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Subir la influencia del campamento: eventos cercanos y reanimar aliados caídos. Los niveles altos traen eventos de recogida y de pruebas de campo.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Influencia",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Todos los campamentos al nivel 4: proteger a los ingenieros de reflectores ley en las tres zonas y construir los disruptores de tormentas de la Marca.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Líneas Ley",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "La tormenta cae: ¡atacar a Kralkatorrik!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Kralkatorrik",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Buena pelea. ¡Gracias a todos!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Gracias",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1317
+            ],
+            "name": "Dragoncaído: Quiebra al dragón de cristal",
+            "type": "chain"
+          }
+        ],
+        "name": "Living World Season 4 (ES)",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

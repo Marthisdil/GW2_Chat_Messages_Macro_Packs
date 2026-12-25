@@ -1,0 +1,31 @@
+{
+  "added": "2026-12-25T21:01:40Z",
+  "author": "Chat Messages",
+  "description": "Callouts for the metas and big events of Living World Season 4, from Palawadan to Dragonfall.",
+  "id": "living-world-season-4",
+  "language": "en",
+  "machine_translated": false,
+  "name": "Living World Season 4",
+  "official": true,
+  "submitter": {
+    "id": 98221,
+    "name": "Marthisdil"
+  },
+  "tags": [
+    "lws4",
+    "ls4",
+    "palawadan",
+    "sunspear uprising",
+    "gathering storms",
+    "the specimen chamber",
+    "scarab plague",
+    "death-branded shatterer",
+    "hunt the hunter",
+    "thunderhead keep",
+    "the oil floes",
+    "kralkatorrik"
+  ],
+  "type": "metas",
+  "updated": "2026-12-25T21:01:40Z",
+  "version": 1
+}

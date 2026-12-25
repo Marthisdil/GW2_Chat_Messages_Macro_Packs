@@ -1,0 +1,487 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Paket End of Dragons (DE): Provinz Seitung: Ätherklingen-Angriff (Provinz Seitung, Karte 1442).\nBeginn (UTC): 01:30 03:30 05:30 07:30 09:30 11:30 13:30 15:30 17:30 19:30 21:30 23:30\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Aetherblade Assault 3066905, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:10 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Bald Ätherklingen-Angriff in der Provinz Seitung! Kommt in den Trupp, Wegmarke Daigo-Bezirk [&BGUNAAA=] Die Jade-Kanone nordwestlich davon bringt euch zu den Kämpfen."
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Teilt euch auf: Shinota-Küste, Haiju-Ebene und Haiju-Lagune. Stoppt die Plünderer, zerstört die Kanonen an der Absturzstelle, dann tötet den Anführer.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Drei Fronten",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Alle zum Ätherklingen-Versteck: Besiegt Renyak in 10 Minuten!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Renyak",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Die Ätherklingen sind geschlagen. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1442
+            ],
+            "name": "Provinz Seitung: Ätherklingen-Angriff",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket End of Dragons (DE): Stadt Neu-Kaineng: Kaineng-Energieausfall (Stadt Neu-Kaineng, Karte 1438).\nBeginn (UTC): 00:00 02:00 04:00 06:00 08:00 10:00 12:00 14:00 16:00 18:00 20:00 22:00\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Kaineng Blackout 3140144, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:10 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Bald Kaineng-Energieausfall! Kommt in den Trupp, Wegmarke Ministeriumsviertel [&BBkNAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "10 Minuten, um alle 7 Stromzonen zu stabilisieren: Verteilt euch und macht die Events in jedem Bezirk.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Stromzonen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Teilt euch auf die zwei Labore auf: Im Norden die Techniker verteidigen, im Süden den Batteriediebstahl stoppen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Labore",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Yao und Mizuki drängen die Verderbnis zu den Umspannwerken: aufteilen, sie eskortieren, die Sicherungskästen erobern und halten (16 Minuten).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Sicherungen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Reinigt das Kraftwerk von der Verderbnis, bevor sie entkommt (15 Minuten)!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Kraftwerk",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Die Stadt hat wieder Strom. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1438
+            ],
+            "name": "Stadt Neu-Kaineng: Kaineng-Energieausfall",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket End of Dragons (DE): Die Echowald-Wildnis: Bandenkrieg (Die Echowald-Wildnis, Karte 1452).\nBeginn (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The Gang War of Echovald 3106374, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:10 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Bald Bandenkrieg von Echovald! Kommt in den Trupp, Wegmarke Kropa [&BMwMAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Befreit Kropa Village, dann teilt euch auf Teleri, Karstadt und Goa auf. Alle Außenposten in 20 Minuten.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Außenposten",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Alle zum Xunlai-Jade-Schrottplatz: Haltet beide Banden davon ab, ihn zu erobern, und tötet ihre Leutnants.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Schrottplatz",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet den Prototyp XJ-1 (15 Minuten). Vor seinem Händeklatschen hinter einen Schrotthaufen: Das Klatschen tötet.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Prototyp XJ-1",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Echovald hat vorerst Frieden. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1452
+            ],
+            "name": "Die Echowald-Wildnis: Bandenkrieg",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket End of Dragons (DE): Die Echowald-Wildnis: Espenwald (Die Echowald-Wildnis, Karte 1452).\nBeginn (UTC): 01:40 03:40 05:40 07:40 09:40 11:40 13:40 15:40 17:40 19:40 21:40 23:40\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Use the siege turtles to destroy the shield generators as you fight through the fort 3189797, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:10 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Bald Espenwald (zu Beginn der Nacht in Cantha)! Kommt in den Trupp, Wegmarke Jadetor [&BPkMAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kämpft euch mit den Siege Turtles durch das Fort: drei Paare Schildgeneratoren, 15 Minuten bis zum Not-Aus.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Siege Turtles",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Zerstört beide Generatoren draußen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Außen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Dann beide Generatoren im Hof, dann beide drinnen.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Hof und Inneres",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Espenwald ist geschafft. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1452
+            ],
+            "name": "Die Echowald-Wildnis: Espenwald",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket End of Dragons (DE): Drachen-Ende: Die Schlacht ums Jademeer (Drachen-Ende, Karte 1422).\nVorbereitung (UTC): 00:00 00:13 00:53 02:00 02:13 02:53 04:00 04:13 04:53 06:00 06:13 06:53 08:00 08:13 08:53 10:00 10:13 10:53 12:00 12:13 12:53 14:00 14:13 14:53 16:00 16:13 16:53 18:00 18:13 18:53 20:00 20:13 20:53 22:00 22:13 22:53\nJademeer (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Preparations 3066819, The Battle for the Jade Sea 3116320, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:10 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Bald Jademeer im Drachen-Ende! Jetzt in den Trupp und Vorbereitungs-Events in Nord, Mitte und Süd machen: Jedes gibt einen Stapel für die Schlusskisten."
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Treffpunkt Jadesteinbruch [&BKIMAAA=] Feuertrupps: Ost, Mitte, West (mind. 5 je Leiter). Bringt Alacrity, Might und Quickness mit.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Treffen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Eskortiert euer Team zum Außenposten, tötet den Void und den Saltspray-Drachen und zerstört die Void-Schilde (Siege Turtles helfen). Trotzleisten brechen!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Eskorten",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Reinigt die Void-Ausbrüche: Ost und West aufteilen, dann alle nach Branded Rise. Werft die Void-Magie in die prismatischen Kristalle.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Ausbrüche",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Ladet alle fünf Kristalle am Erntetempel im Abstand von höchstens einer Minute auf. Obere Plattform fängt, untere tötet und wirft.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Kristalle",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Per Seilrutsche den Erntetempel hinauf und gegen Soo-Won kämpfen. Viel Glück!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Soo-Won",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Das Jademeer hat Frieden. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1422
+            ],
+            "name": "Drachen-Ende: Die Schlacht ums Jademeer",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket End of Dragons (DE): Gyala-Senke: Die Jadekrise (Gyala-Senke, Karte 1490).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: The Jade Crisis 2784028, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:10 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Die Jadekrise in der Gyala-Senke! Kommt in den Trupp und hört Chul-Moos Bitte, Wegmarke Jadesäulen-Punkt [&BKQNAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Nehmt die Basis am Jadesäulen-Punkt ein und besiegt den erzürnten Hauptmann.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Jadesäulen-Punkt",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Teilt euch auf: Yao eskortieren (Mal-Chin) und Rama und Gorrik eskortieren, um die Behemoth-Bresche zu erobern.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Höhlen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Tötet den Oni-Lästerer, eskortiert Rama und erobert den Luxon-Endpunkt.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Jadebecken",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Geht tiefer in die Mine und tötet den gierigen Wanderer!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Die Tiefe",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Räumt die letzten Gefahren in der Tiefe, bevor die Karte schließt. Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1490
+            ],
+            "name": "Gyala-Senke: Die Jadekrise",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Paket End of Dragons (DE): Arborstein: Canachs Klub (Arborstein, Karte 1428).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Club Canach (meta event) 3031164, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:10 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Spiele in Canachs Klub in Arborstein! Kommt in den Trupp, Wegmarke Canachs Klub [&BHoNAAA=]"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Ratet, welcher Mini-Moa gewinnt, und feuert ihn an!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Moa-Rennen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Sammelt so viele Münzen wie möglich, bevor die Zeit abläuft!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Münzen",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Gut gespielt! Danke an alle!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Danke",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1428
+            ],
+            "name": "Arborstein: Canachs Klub",
+            "type": "chain"
+          }
+        ],
+        "name": "End of Dragons (DE)",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

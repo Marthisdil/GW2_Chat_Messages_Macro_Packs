@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-25T21:01:40Z",
+  "author": "Chat Messages",
+  "description": "Callouts for the metas and big events of Grothmar Valley, Bjora Marches and Drizzlewood Coast.",
+  "id": "icebrood-saga-de",
+  "language": "de",
+  "machine_translated": true,
+  "name": "The Icebrood Saga (DE)",
+  "official": true,
+  "submitter": {
+    "id": 98221,
+    "name": "Marthisdil"
+  },
+  "tags": [
+    "ibs",
+    "drakkar",
+    "claw of jormag",
+    "battle cry",
+    "storms of winter",
+    "champion of the ice dragon",
+    "a concert for the ages",
+    "haunting of doomlore shrine",
+    "ooze pit trials",
+    "effigy"
+  ],
+  "type": "metas",
+  "updated": "2026-12-25T21:01:40Z",
+  "version": 1
+}

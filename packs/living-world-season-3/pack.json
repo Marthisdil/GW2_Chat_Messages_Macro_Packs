@@ -1,0 +1,410 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "chain_note": "Living World Season 3 pack: Bloodstone Fen: Bloodstone Maw (Bloodstone Fen, map 1165).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Bloodstone Maw (meta event) 2912632, event timer data 3217039.\nBuilt 2026-12-23 04:00 UTC with tools/meta_pack (facts read 2026-12-23 03:58 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Bloodstone Maw in Bloodstone Fen! Join the squad, waypoint Depths of the Maw [&BD8JAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill the jade constructs before they drain the bloodstone (four locations).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Constructs",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Disperse the Unbound Guardian at the bottom of the maw. If all jade bosses fall, a legendary one appears in the Cavern of Unseen Lights.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Guardian",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Done. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1165
+            ],
+            "name": "Bloodstone Fen: Bloodstone Maw",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Living World Season 3 pack: Bloodstone Fen: Fragmented Wastes (Bloodstone Fen, map 1165).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Fragmented Wastes (meta event) 2921980, event timer data 3217039.\nBuilt 2026-12-23 04:00 UTC with tools/meta_pack (facts read 2026-12-23 03:58 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Fragmented Wastes rifts in Bloodstone Fen! Join the squad, waypoint Ground Zero [&BEEJAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Close all eight rifts: kill the beasts that come out of the blazing, frigid and rumbling rifts.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Rifts",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "All rifts closed: kill the enormous bloodstone elemental at Bloodstone's Shell!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Elemental",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1165
+            ],
+            "name": "Bloodstone Fen: Fragmented Wastes",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Living World Season 3 pack: Bloodstone Fen: Spirits of the Canyons (Bloodstone Fen, map 1165).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The spirits mostly come out at night. Mostly... 3066807, event timer data 3217039.\nBuilt 2026-12-23 04:00 UTC with tools/meta_pack (facts read 2026-12-23 03:58 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Haunted Canyons spirits in Bloodstone Fen (night meta): join the squad! Waypoint Zealot's Overlook [&BE4JAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "At night: exorcise the angered spirits in the canyons.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Exorcise",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Beat the angry spirits in turn: Ehrin, Nyle, Josa and Lloyd, then escort Alari Doubleblade.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Spirits",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The canyons are quiet. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1165
+            ],
+            "name": "Bloodstone Fen: Spirits of the Canyons",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Living World Season 3 pack: Bitterfrost: Beacons of Koda (Bitterfrost Frontier, map 1178).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Beacons of Koda 2395196, event timer data 3217039.\nBuilt 2026-12-23 04:00 UTC with tools/meta_pack (facts read 2026-12-23 03:58 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Beacons of Koda in Bitterfrost Frontier! Join the squad, waypoint Koda's Welcome [&BIEJAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Light the nine braziers of Koda before the storm arrives, and keep them lit.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Light",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Jormag's blizzard: split up, keep defending and relighting the braziers.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Blizzard",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill Jormag's nine champions and keep the braziers lit!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Champions",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Koda's Flame burns bright: use it to find treasures in the ice. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1178
+            ],
+            "name": "Bitterfrost: Beacons of Koda",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Living World Season 3 pack: Lake Doric: White Mantle Control (Lake Doric, map 1185).\nSaidra (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00\nLoamhurst (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45\nNoran (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Lake Doric White Mantle Control 3175913, event timer data 3217039.\nBuilt 2026-12-23 04:00 UTC with tools/meta_pack (facts read 2026-12-23 03:58 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Lake Doric settlement fights: join the squad! The target is announced 5 minutes before it starts. Doric's Landing [&BK0JAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Saidra's Haven [&BK0JAAA=] New Loamhurst [&BLQJAAA=] Noran's Homestead [&BK8JAAA=]",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Settlements",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Defend or retake the announced settlement. Everyone to it!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Fight",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Well fought. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1185
+            ],
+            "name": "Lake Doric: White Mantle Control",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Living World Season 3 pack: Siren's Landing: Shrine Power Grid (Siren's Landing, map 1203).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Orrian Shrine Power Grid 2648853, event timer data 3217039.\nBuilt 2026-12-23 04:00 UTC with tools/meta_pack (facts read 2026-12-23 03:58 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Orrian Shrine Power Grid in Siren's Landing! Join the squad, waypoint Camp Reclamation [&BO8JAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Split into four: power the northeast, northwest, southeast and southwest shrines.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Power",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Defend the four shrines and keep the grid powered.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Defend",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The grid is restored. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1203
+            ],
+            "name": "Siren's Landing: Shrine Power Grid",
+            "type": "chain"
+          },
+          {
+            "chain_note": "Living World Season 3 pack: Draconis Mons: Cull the Destroyers (Draconis Mons, map 1195).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Cull the destroyers 3180962, event timer data 3217039.\nBuilt 2026-12-23 04:00 UTC with tools/meta_pack (facts read 2026-12-23 03:58 UTC).",
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Cull the destroyers in Draconis Mons! Join the squad, waypoint Mariner Landing [&BL0JAAA=]"
+                  }
+                ],
+                "name": "Formup",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Thin out the amassing destroyers (seven groups).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Amassing",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Destroy the burrow clusters and the champions guarding them (four).",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Burrows",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Kill both destroyer lieutenants in the Boiling Sea, west and east.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Lieutenants",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "The destroyers are culled. Thanks, everyone!",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Thanks",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1195
+            ],
+            "name": "Draconis Mons: Cull the Destroyers",
+            "type": "chain"
+          }
+        ],
+        "name": "Living World Season 3",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}
