@@ -1,0 +1,36 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Bitte am Lager sammeln"
+                  }
+                ],
+                "name": "Sammeln",
+                "type": "macro"
+              }
+            ],
+            "map_ids": [
+              1330
+            ],
+            "name": "Drakkar",
+            "type": "chain"
+          }
+        ],
+        "name": "Équipe 团队",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "root": {
+    "children": []
+  }
+}

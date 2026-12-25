@@ -25,6 +25,7 @@ class SiteCase(PublishCase):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         self.site, self.out = Path(temp.name) / "site", Path(temp.name) / "_site"
+        self.site.mkdir()
         self.map_names = {1422: "Dragon's End", 15: "Queensdale"}
         self.web = {}  # the website as it is now: {path: bytes}
         self.asked = []  # the ids of each question for maps
@@ -160,7 +161,6 @@ class TheLists(SiteCase):
 
     def test_the_websites_own_files(self):
         self.build()
-        self.site.mkdir()
         (self.site / "index.html").write_text("Hi")
         (self.out / "old.html").write_text("Old")
         self.build()

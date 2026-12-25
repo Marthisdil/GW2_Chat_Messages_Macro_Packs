@@ -44,7 +44,6 @@ jobs:
         with:
           persist-credentials: false
       - name: The website's tests
-        if: hashFiles('tests/site/*.test.mjs') != '' # there's no website yet
         run: node --test tests/site/*.test.mjs
 
   # Building PackCheck takes minutes, so only for a change to a pack or to how packs are checked.

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-25T13:32:31Z",
+  "author": "Jörg",
+  "description": "Kurze Ansagen für Drakkar.",
+  "id": "equipe-zh",
+  "language": "de",
+  "machine_translated": false,
+  "name": "Équipe 团队",
+  "official": false,
+  "submitter": {
+    "id": 1,
+    "name": "some-player"
+  },
+  "tags": [
+    "drakkar"
+  ],
+  "type": "metas",
+  "updated": "2026-12-25T13:32:31Z",
+  "version": 1
+}
