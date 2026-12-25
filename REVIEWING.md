@@ -22,6 +22,9 @@ players' PCs, and I can't take it back from there.
 
 If the submitter changes the pack after your approval, the approval no longer counts. Read it again.
 
+The pack comes from the **issue**. Only an edit there changes it; the pull request's own text is just a
+view that the check writes again. So don't edit that.
+
 ## Refuse it when it has
 
 - Insults, hate, threats, or anything sexual.
