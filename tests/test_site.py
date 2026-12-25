@@ -23,10 +23,18 @@ def read(name):
 class TheSite(unittest.TestCase):
     def test_a_packs_text_is_never_markup(self):
         for path in SITE.iterdir():
+            text = path.read_text(encoding="utf-8")
             for word in ("innerHTML", "outerHTML", "insertAdjacentHTML", "document.write", "DOMParser", "srcdoc",
                          "createContextualFragment", "setHTML", "eval(", "Function(", "javascript:"):
                 with self.subTest(path.name, word=word):
-                    self.assertNotIn(word, path.read_text(encoding="utf-8"))
+                    self.assertNotIn(word, text)
+
+    def test_a_new_list_never_comes_with_old_messages(self):
+        """GitHub lets a browser use its copy for 10 minutes. Then the list says version 2 and the messages are 1's."""
+        loads = re.findall(r"\bfetch\([^;]*;", read("app.js"))
+        self.assertTrue(loads)
+        for load in loads:
+            self.assertIn('cache: "no-cache"', load)
 
     def test_the_policy(self):
         page = read("index.html")

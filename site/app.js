@@ -35,7 +35,8 @@ const count = (number, one, many) => `${number.toLocaleString("en")} ${number ==
 const day = (date) => date.slice(0, 10);
 
 async function read(path) {
-  const answer = await fetch(path, { signal: AbortSignal.timeout(SECONDS * 1000) });
+  // Not from the browser's copy without asking: a new list with old messages would be wrong.
+  const answer = await fetch(path, { cache: "no-cache", signal: AbortSignal.timeout(SECONDS * 1000) });
   if (!answer.ok) throw new Error(`${path}: ${answer.status}`);
   return answer.json();
 }
