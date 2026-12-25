@@ -63,5 +63,10 @@ and close it. Changes to scripts, forms or rules are mine to approve.
 
 ## Something is wrong with a published pack
 
-Reports come in as issues with the label `report`. If a pack has to go, tell me: only I can take one
-down.
+Reports come in as issues with the label `report`.
+
+- **A mistake in it:** write a comment on the issue the pack was sent with, even though it's closed, and
+  say what needs fixing. GitHub tells the submitter, and the pack stays up. Only they can send a new
+  version with the form.
+- **It breaks the rules above:** tell me. Only I can take a pack down, and that's final: its id is never
+  used again, so a fixed one has to come back as a new pack.

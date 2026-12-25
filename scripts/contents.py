@@ -21,6 +21,11 @@ _WEB = re.compile(
 _ACCOUNT_NAME = re.compile(r"[^\W\d_]\w{0,27}\.[0-9]{4}(?![0-9])")  # Name.1234
 _SECTION_TITLES = {"library": "Library", "chains": "Chains", "scheduled": "Scheduled"}
 MAX_POINTS = 100  # of each kind, so that many of one can't bury another
+_KIND_TITLES = {
+    "web": "Web addresses", "account": "Words like an account name (Name.1234)", "command": "Chat commands",
+    "broadcast": "Squad broadcasts", "hidden": "Hidden characters", "note": "Notes (they're published)",
+    "characters": "Characters some PCs can't type", "advanced": "Needs Advanced options",
+    "recipient": "Whispers without a name", "more": "Not listed"}
 
 
 # --- Markdown ----------------------------------------------------------------------------------
@@ -48,6 +53,33 @@ def md_block(text: str) -> str:
     """A code block; only line breaks keep their meaning."""
     fence = _fence(text, 3)
     return f"{fence}\n{_shown(text, keep=chr(10))}\n{fence}"
+
+
+def md_list(items: list[str], room: int) -> str:
+    """A list of Markdown lines, at most room characters long: "...and 5 more." ends one that's cut."""
+    lines, left = [], room - 30
+    for item in items:
+        left -= len(item) + 3
+        if left < 0:
+            lines.append(f"- ...and {len(items) - len(lines)} more.")
+            break
+        lines.append(f"- {item}")
+    return "\n".join(lines)
+
+
+def cut_md(text: str, room: int, more: str) -> str:
+    """A text made of md_block's blocks, at most room characters long. more ends one that's cut."""
+    if len(text) <= room:
+        return text
+    lines, fence, left = [], "", room - len(more) - 100  # for the line breaks and a fence
+    for line in text.split("\n"):
+        left -= len(line) + 1
+        if left < 0:
+            break
+        lines.append(line)
+        if re.fullmatch("`{3,}", line) and fence in ("", line):
+            fence = "" if fence else line
+    return "\n".join(lines + [fence] * bool(fence) + ["", more])
 
 
 # --- Points ------------------------------------------------------------------------------------
@@ -86,6 +118,28 @@ def points(pack: dict, checked: list[dict]) -> list[dict]:
                 add("broadcast", where, message)
     return found + [{"kind": kind, "where": "The whole pack", "text": f"...and {number - MAX_POINTS} more."}
                     for kind, number in count.items() if number > MAX_POINTS]
+
+
+def points_md(found: list[dict], room: int) -> str:
+    """The points by kind, at most room characters long. Every kind is named, whatever else is cut."""
+    kinds = {}
+    for point in found:
+        kinds.setdefault(point["kind"], []).append(point)
+    parts = []
+    for kind, some in kinds.items():
+        title = f"**{_KIND_TITLES.get(kind) or md_code(kind)}**"
+        lines = [_point_md(point["where"], point["text"]) for point in some]
+        parts.append(f"{title}\n\n{md_list(lines, room // len(kinds) - len(title) - 4)}")
+    return "\n\n".join(parts)
+
+
+def _point_md(where: str, text: str) -> str:
+    """At most 2,800 characters, though a hidden one takes up to 9. The place is the less important part."""
+    return ": ".join(md_code(part) for part in (_short(_shown(where), 150), _short(text, 250)) if part)
+
+
+def _short(text: str, length: int) -> str:
+    return text if len(text) <= length else text[:length] + "..."
 
 
 def _with_paths(pack: dict):

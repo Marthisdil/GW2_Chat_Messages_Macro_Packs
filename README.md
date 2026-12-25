@@ -4,8 +4,8 @@ Chain and macro packs for [Chat Messages](https://github.com/Marthisdil/GW2_Chat
 for Guild Wars 2. Players share their packs here, and everyone can use them: callouts for metas, raids
 and WvW, and also guild messages, roleplay, jokes and greetings.
 
-**The library isn't open yet.** I'm still building it, so there are no packs and no website, and
-nothing answers if you send one. This line goes away when it opens.
+**The library isn't open yet.** I'm still building it, so there are no packs and no website. A pack you
+send now gets checked, but I can't publish it before the library opens. This part goes away then.
 
 ## Get a pack
 
@@ -33,7 +33,8 @@ anything private first, above all other players' names. Notes stay in a pack; ho
 taken out.
 
 **A new version:** use the same form from the same GitHub account, and fill in the pack's id under
-**New version of a pack**.
+**New version of a pack**. Nobody else can update your pack with the form. If something in it needs
+fixing, I'll write to you on the issue you sent it with.
 
 ## Rate a pack
 

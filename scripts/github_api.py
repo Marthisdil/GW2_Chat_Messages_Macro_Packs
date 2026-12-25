@@ -33,7 +33,8 @@ class Api:
     """Paths are those under /repos/<repo>/. In a workflow both values come from the environment."""
 
     def __init__(self, repo: str | None = None, token: str | None = None):
-        self._base = f"/repos/{repo or os.environ['GITHUB_REPOSITORY']}/"
+        self.repo = repo or os.environ["GITHUB_REPOSITORY"]
+        self._base = f"/repos/{self.repo}/"
         self._headers = {**_AGENT, "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28",
                          "Authorization": f"Bearer {token or os.environ['GITHUB_TOKEN']}"}
 
