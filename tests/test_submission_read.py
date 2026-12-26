@@ -7,6 +7,7 @@ from pathlib import Path
 
 from support import ROOT, SAMPLE, SAMPLES, chain, folder, line, macro, pack
 from fake_api import FakeApi
+from check_packs import load_pin
 from local_server import LocalServer
 from github_api import ApiError
 from packlib import dump
@@ -92,7 +93,7 @@ class Read(unittest.TestCase):
         self.file({"fake": "refuse"})
         result = self.read()
         self.assertEqual(len(result["errors"]), 1)
-        self.assertIn("Dragon's End: fast run: refused at format 2", result["errors"][0])
+        self.assertIn(f"Dragon's End: fast run: refused at format {load_pin()['max_format']}", result["errors"][0])
         self.assertEqual(result["fields"]["type"], "metas")
 
     def test_a_check_that_could_not_run_answers_nothing(self):

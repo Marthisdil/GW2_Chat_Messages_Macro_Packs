@@ -10,6 +10,7 @@ from support import ROOT, SAMPLE, line, macro, pack
 from fake_api import BOT
 from test_submission_apply import NASTY, OTHER, Case, published, without_code
 import publish
+from check_packs import load_pin
 from contents import contents_md
 from github_api import ApiError
 from packlib import OWNER_ID, dump, marked
@@ -226,7 +227,7 @@ class Verify(PublishCase):
 
     def test_pack_check_refuses_it(self):
         self.submit()
-        for how, why in (("refuse", "refused at format 2"), ("change", "PackCheck makes")):
+        for how, why in (("refuse", f"refused at format {load_pin()['max_format']}"), ("change", "PackCheck makes")):
             with self.subTest(how):
                 self.api.commit_to_main({"packs/library-test/pack.json": dump({**SAMPLE, "fake": how})})
                 self.refused(why)

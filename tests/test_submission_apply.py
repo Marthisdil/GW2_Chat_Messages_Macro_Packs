@@ -7,6 +7,7 @@ from pathlib import Path
 
 from support import SAMPLE, info, line, macro, pack
 from fake_api import BOT, FakeApi
+from check_packs import load_pin
 from contents import contents_md
 from github_api import ApiError
 from packlib import OWNER_ID, PackError, dump, marked
@@ -357,7 +358,8 @@ class ChangedByHand(Case):
 
     def test_pack(self):
         big = json.dumps(pack([macro("Hi", line("x" * 2_000_000))])).encode()
-        for data in (big, b"{}", b"[]", b"{", b"", b"\xff", dump({**SAMPLE, "kind": "library"}), dump({**SAMPLE, "format": 3}),
+        newer = load_pin()["max_format"] + 1
+        for data in (big, b"{}", b"[]", b"{", b"", b"\xff", dump({**SAMPLE, "kind": "library"}), dump({**SAMPLE, "format": newer}),
                      b'{"format":1,"kind":"export","root":{"children":[]}}'):
             with self.subTest(data[:20]):
                 self.result()
