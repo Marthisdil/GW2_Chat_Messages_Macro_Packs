@@ -12,7 +12,7 @@ from test_publish import HELPER, OWNER, PublishCase
 from test_submission_apply import NASTY, OTHER
 import build_site
 from github_api import ApiError
-from packlib import dump
+from packlib import MAX_FILE, PackError, dump
 
 HOST, LIST = "marthisdil.github.io", "/packs/packs.json"
 MAPS = "api.guildwars2.com"
@@ -37,6 +37,8 @@ class SiteCase(PublishCase):
         if host == HOST:
             if path not in self.web:
                 raise ApiError(404, "made up")
+            if len(self.web[path]) > limit:
+                raise PackError("made up")
             return self.web[path]
         self.assertEqual(host, MAPS)
         start, _, ids = path.partition("&ids=")
@@ -121,7 +123,7 @@ class TheLists(SiteCase):
         self.assertEqual(self.listed(), ["good-one"])
         self.submit(9, made=SAMPLE, update_of="good-one")  # and the run that publishes it failed
         self.assertEqual(self.build(), [])
-        self.assertEqual(self.listed(), [])
+        self.assertEqual(self.listed(), [])  # the website didn't list the earlier version, so nobody checked it
 
     def test_a_draft_and_an_unfinished_release(self):
         self.submit()
@@ -271,6 +273,99 @@ class WhatCounts(SiteCase):
                 return real(path, **query)
             with self.subTest(part), mock.patch.object(self.api, "get", get), self.assertRaises(ApiError):
                 self.build()
+        self.assertEqual((self.out / "packs.json").read_bytes(), before)
+
+
+class TheEarlierVersion(SiteCase):
+    """It stays on the website while the version on main has no release."""
+
+    def setUp(self):
+        super().setUp()
+        self.publish(8, name="Good one", made=OTHER)
+        self.publish()
+        self.build()
+        self.deploy()
+        self.before = self.read()["packs"]
+        self.file = self.web["/packs/packs/library-test.json"]
+
+    def update(self, approve=OWNER):
+        self.submit(9, made=OTHER, update_of="library-test", description="Something new.", approve=approve)
+
+    def stays(self):
+        self.assertEqual(self.build(), [])
+        self.listed()
+        self.assertEqual(self.read()["packs"], self.before)
+        self.assertEqual((self.out / "packs" / "library-test.json").read_bytes(), self.file)
+
+    def goes(self):
+        self.assertEqual(self.build(), [])
+        self.assertEqual(self.listed(), ["good-one"])
+
+    def test_when_the_run_failed(self):
+        self.update()
+        self.stays()
+
+    def test_when_the_new_one_was_refused(self):
+        self.update(approve=None)
+        self.run_all()
+        self.assertEqual(len(self.problems()), 1)
+        self.stays()
+
+    def test_as_long_as_it_takes(self):
+        self.update()
+        for _ in range(2):
+            self.stays()
+            self.deploy()
+        self.run_all()
+        self.assertEqual(self.build(), [])
+        self.assertEqual([(one["id"], one["version"]) for one in self.read()["packs"]],
+                         [("good-one", 1), ("library-test", 2)])
+        self.assertNotEqual((self.out / "packs" / "library-test.json").read_bytes(), self.file)
+
+    def test_its_downloads_still_count(self):
+        self.update()
+        self.api.releases[-1]["assets"][0]["download_count"] = 5
+        self.stays()
+        self.assertEqual(self.read("ratings.json")["packs"]["library-test"], {"downloads": 5})
+
+    def test_not_when_the_website_does_not_list_it(self):
+        self.update()
+        self.web.clear()
+        self.goes()
+
+    def test_not_when_it_was_taken_down(self):
+        self.update()
+        self.api.commit_to_main({"packs/retired.json": dump({"library-test": "2026-12-25"})})
+        self.goes()
+
+    def test_not_without_its_release(self):
+        self.update()
+        release = self.api.releases[-1]
+        with mock.patch.dict(release, draft=True):
+            self.goes()
+        self.api.releases.remove(release)
+        self.goes()
+
+    def test_not_when_its_release_was_changed(self):
+        self.update()
+        asset = self.api.releases[-1]["assets"][0]
+        for change in ({"digest": "sha256:" + "0" * 64}, {"digest": None}, {"size": 1}):
+            with self.subTest(change), mock.patch.dict(asset, change):
+                [problem] = self.build()
+                self.assertRegex(problem, "^library-test: .*release")
+                self.assertEqual(self.listed(), ["good-one"])
+
+    def test_the_websites_file_is_not_the_listed_one(self):
+        # The list and the file can come from two versions of the website for some minutes.
+        self.update()
+        before = (self.out / "packs.json").read_bytes()
+        for data in (b"{}", self.file + b" ", b"x" * (MAX_FILE + 1)):
+            with self.subTest(size=len(data)), self.assertRaisesRegex(RuntimeError, "library-test"):
+                self.web["/packs/packs/library-test.json"] = data
+                self.build()
+        del self.web["/packs/packs/library-test.json"]
+        with self.assertRaises(ApiError):
+            self.build()
         self.assertEqual((self.out / "packs.json").read_bytes(), before)
 
 

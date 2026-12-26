@@ -111,7 +111,8 @@ jobs:
             python scripts/publish.py release "$GITHUB_SHA"
           fi
 
-  # Also when verify or release failed: it lists only what is published, and checks that itself.
+  # Also when verify or release failed: it lists only what is published, and checks that itself. A pack
+  # whose new version has no release keeps the version that the website lists now.
   site:
     needs: [plan, release]
     if: ${{ !cancelled() && needs.plan.result == 'success' }}
