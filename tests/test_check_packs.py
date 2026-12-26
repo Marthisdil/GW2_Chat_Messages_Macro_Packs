@@ -7,7 +7,7 @@ from pathlib import Path
 
 from support import ROOT, SAMPLE, info
 from check_packs import check_packs, for_log, load_pin
-from packlib import dump
+from packlib import dump, marked
 
 FAKE = [sys.executable, str(ROOT / "tests" / "fake_pack_check.py")]
 
@@ -23,8 +23,9 @@ class CheckPacks(unittest.TestCase):
     def add(self, pack_id, pack=SAMPLE, **changes):
         folder = self.packs / pack_id
         folder.mkdir()
-        (folder / "pack.json").write_bytes(dump(pack))
-        (folder / "info.json").write_bytes(dump(info(id=pack_id, **changes)))
+        made = info(id=pack_id, **changes)
+        (folder / "pack.json").write_bytes(marked(dump(pack), made))
+        (folder / "info.json").write_bytes(dump(made))
         return folder
 
     def problems(self):
@@ -46,6 +47,20 @@ class CheckPacks(unittest.TestCase):
     def test_a_pack_that_would_be_cleaned(self):
         self.add("library-test", {"fake": "change"})
         self.assertIn("library-test: pack.json isn't the file PackCheck makes", self.problems()[0])
+
+    def test_a_mark_that_is_not_its_own(self):
+        folder, own = self.add("library-test", version=2), info(version=2)
+        for wrong in (dump(SAMPLE), *(marked(dump(SAMPLE), {**own, **change}) for change in (
+                {"version": 1}, {"id": "other-pack"}, {"name": "Other"}, {"author": "Somebody"}))):
+            with self.subTest(wrong[-120:]):
+                (folder / "pack.json").write_bytes(wrong)
+                self.assertEqual(len(self.problems()), 1)
+                self.assertIn("pack.json isn't the file PackCheck makes", self.problems()[0])
+
+    def test_other_white_space(self):
+        file = self.add("library-test") / "pack.json"
+        file.write_bytes(file.read_bytes() + b" ")
+        self.assertIn("pack.json isn't the file PackCheck makes", self.problems()[0])
 
     def test_a_check_that_could_not_run_is_no_answer(self):
         self.add("library-test", {"fake": "crash"})

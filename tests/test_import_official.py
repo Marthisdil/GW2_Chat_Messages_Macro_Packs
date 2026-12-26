@@ -13,7 +13,7 @@ from support import ROOT, chain, folder, info, line, macro, pack
 import import_official
 from contents import contents_md
 from import_official import ABOUT, import_packs
-from packlib import DESCRIPTION_LENGTH, OWNER_ID, PackError, check_info, clean_line, clean_tags, dump, valid_id
+from packlib import DESCRIPTION_LENGTH, OWNER_ID, PackError, check_info, clean_line, clean_tags, dump, marked, valid_id
 
 FAKE = [sys.executable, str(ROOT / "tests" / "fake_pack_check.py")]
 NOW, LATER = datetime(2026, 12, 26, 9, 0, tzinfo=UTC), datetime(2027, 1, 5, 9, 0, tzinfo=UTC)
@@ -94,7 +94,7 @@ class NewPacks(ImportCase):
         self.add("en", "two-maps", callouts("Two Maps", fake="change"))
         self.run_import()
         self.assertEqual((self.packs / "two-maps" / "pack.json").read_bytes(),
-                         dump(callouts("Two Maps", fake="change")) + b" ")
+                         marked(dump({**callouts("Two Maps", fake="change"), "changed": True}), self.info("two-maps")))
 
 
 class Again(ImportCase):
@@ -120,6 +120,13 @@ class Again(ImportCase):
         after = self.files()
         self.assertEqual({name for name in after if after[name] != before[name]},
                          {"two-maps/info.json", "two-maps/pack.json", "two-maps/contents.md"})
+
+    def test_a_pack_without_a_mark_gets_one(self):
+        file = self.packs / "two-maps" / "pack.json"
+        file.write_bytes(dump(callouts("Two Maps")))
+        self.assertEqual(self.run_import(LATER), ["two-maps: version 2"])
+        self.assertEqual(file.read_bytes(), marked(dump(callouts("Two Maps")), self.info("two-maps")))
+        self.assertEqual(self.run_import(LATER), [])
 
     def test_another_description_is_no_new_version(self):
         ABOUT["two-maps"] = ("Better words.", "first boss")

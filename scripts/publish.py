@@ -21,7 +21,7 @@ import tempfile
 from pathlib import Path
 
 from approval import approved, submission_of
-from check_packs import ROOT, for_log, load_pin, read_info, run_check
+from check_packs import NOT_MADE, ROOT, for_log, is_made, load_pin, read_info, run_check
 from contents import contents_md, md_code
 from github_api import Api, ApiError, Once
 from packlib import LANGUAGES, TYPES, PackError, valid_id
@@ -127,8 +127,8 @@ def _check_files(folder: Path, info: dict, command: list[str]) -> None:
     result, made = run_check(command, data, info["name"], load_pin()["max_format"])
     if made is None:
         raise PackError("PackCheck refuses it: " + " ".join(result["errors"]))
-    if made != data:
-        raise PackError("pack.json isn't the file PackCheck makes of it.")
+    if not is_made(data, made, info):
+        raise PackError(NOT_MADE + ".")
     if contents_md(info, json.loads(data)).encode() != (folder / "contents.md").read_bytes():
         raise PackError("contents.md doesn't say what's in the pack.")
 

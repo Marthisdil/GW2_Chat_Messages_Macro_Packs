@@ -2,18 +2,20 @@
 """Stands in for PackCheck.exe in the tests, with the same commands, files and exit codes.
 
 A pack's file says how it answers: {"fake": "refuse"}, "change" (cleaned, so other bytes) or "crash".
-Anything else passes unchanged. "official" lists the official packs and refuses one called "bad-pack".
+Anything else passes unchanged, but as with the real one a mark is left out. "official" lists the official packs and refuses one called "bad-pack".
 """
 import json
 import sys
 from pathlib import Path
 
+import support  # noqa: F401 - the path to scripts/
+from packlib import dump
+
 
 def check(request, out):
     asked = json.loads(Path(request).read_bytes())
     assert set(asked) == {"pack", "name", "max_format"} and type(asked["max_format"]) is int
-    data = Path(asked["pack"]).read_bytes()
-    pack = json.loads(data)
+    pack = json.loads(Path(asked["pack"]).read_bytes())
     how = pack.get("fake")
     if how == "crash":
         print("PackCheck couldn't run: made up", file=sys.stderr)
@@ -24,7 +26,10 @@ def check(request, out):
     Path(out, "result.json").write_text(json.dumps(result), encoding="utf-8")
     if how == "refuse":
         return 1
-    Path(out, "pack.json").write_bytes(data + b" " if how == "change" else data)
+    pack.pop("pack", None)
+    if how == "change":
+        pack["changed"] = True
+    Path(out, "pack.json").write_bytes(dump(pack))
     return 0
 
 
