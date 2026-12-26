@@ -29,6 +29,7 @@ LEFT_OUT = 3
 MAPS_HOST, MAPS_PATH = "api.guildwars2.com", "/v2/maps?lang=en&ids="
 MAPS_AT_ONCE = 200  # the most that the API gives
 MAX_MAP_NAME = 100
+SCHEDULED_SINCE = "2026.12.26.0130"  # the addon's first release that reads scheduled macros (export format 3)
 _KEPT = ("id", "name", "description", "type", "language", "tags", "author", "version", "added", "updated",
          "official", "machine_translated")  # of info.json: nothing about the submitter's account
 _TROUBLE = (ApiError, PackError, OSError, http.client.HTTPException, ValueError, RecursionError)
@@ -173,8 +174,10 @@ def _map_names(ids: list[int], old: dict[int, str]) -> dict[int, str]:
 
 def _entry(info: dict, data: bytes) -> dict:
     pack = json.loads(data)
+    tree = name_tree(pack)  # without the sections that hold nothing
+    needs = {"min_addon": SCHEDULED_SINCE} if "scheduled" in tree else {}
     return {**{field: info[field] for field in _KEPT}, "size": len(data), "sha256": hashlib.sha256(data).hexdigest(),
-            **facts(pack), "tree": name_tree(pack)}
+            **facts(pack), **needs, "tree": tree}
 
 
 def _write(listed: dict, downloads: dict[str, int], old_names: dict[int, str], site: Path, out: Path) -> None:
