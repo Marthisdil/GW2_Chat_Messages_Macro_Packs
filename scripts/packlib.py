@@ -23,6 +23,7 @@ AUTHOR_LENGTH = (1, 60)
 MAX_TAGS = 15
 MAX_TAG_LENGTH = 30
 MAX_LEVELS = 6  # folders and chains above a macro, as in the addon
+MAX_FILE = 1024 * 1024  # bytes of a pack.json, and of a file that's sent
 
 SECTIONS = {"library": "root", "chains": "chains", "scheduled": "scheduled"}  # name: the export's field
 GAME_MODES = ("pve", "wvw", "pvp")
@@ -256,3 +257,14 @@ def facts(pack: dict) -> dict:
 def dump(value) -> bytes:
     """JSON as this repository keeps it: the same value always gives the same bytes."""
     return (json.dumps(value, ensure_ascii=False, allow_nan=False, indent=2, sort_keys=True) + "\n").encode()
+
+
+def marked(data: bytes, info: dict) -> bytes:
+    """PackCheck's file with the mark that says which pack it is, for the addon's updates.
+
+    The only place that makes a mark. One that was in the file never survives.
+    """
+    made = dump({**json.loads(data), "pack": {field: info[field] for field in ("id", "version", "name", "author")}})
+    if len(made) > MAX_FILE:
+        raise PackError("With the pack's id and version added, the file is over 1 MB. Make the pack a little smaller.")
+    return made
