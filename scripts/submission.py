@@ -19,7 +19,7 @@ from check_packs import load_pin, run_check
 from contents import contents_md, cut_md, md_code, md_list, points, points_md
 from forms import SHARE, share_fields
 from github_api import Api, ApiError, download
-from packlib import MAX_FILE, PackError, check_info, dump, make_id, name_tree, sections, valid_id
+from packlib import MAX_FILE, PackError, check_info, dump, make_id, marked, name_tree, sections, valid_id
 
 MAX_NAMES = 32 * 1024  # of a pack in packs.json
 LABEL = "pack"
@@ -56,12 +56,24 @@ def read(api, issue: int, command: list[str], out: Path) -> None:
         result.update(errors=checked["errors"], cleaned=checked["cleaned"])
         if pack is not None:
             result["points"] = _look_at(json.loads(pack), checked["points"])
+            if (other := origin(data)) not in ("", fields["update_of"]):
+                text = f"The file came from the pack {other}"
+                result["points"].insert(0, {"kind": "origin", "where": "", "text": text})
     except PackError as error:
         result["errors"], pack = [str(error)], None
     result["ok"] = pack is not None
     if pack is not None:
         (out / "pack.json").write_bytes(pack)
     (out / "result.json").write_bytes(dump(result))
+
+
+def origin(sent: bytes) -> str:
+    """The id of the pack that a sent file was before, or "". PackCheck takes the mark out, and it proves nothing."""
+    try:
+        mark = json.loads(sent)["pack"]
+        return mark["id"] if valid_id(mark["id"]) else ""
+    except (ValueError, RecursionError, LookupError, TypeError):  # no mark, or something else in its place
+        return ""
 
 
 def _open_submission(api, issue: int) -> dict:
@@ -107,6 +119,10 @@ def apply(api, issue: int, folder: Path) -> None:
             errors = [str(error)]
         else:
             info = _info(fields, found, earlier, main)
+            try:
+                data = marked(data, info)
+            except PackError as error:
+                errors = [str(error)]
     if errors:
         if pull:
             set_status(api, pull["head"]["sha"], CHECK, "failure", "The issue has a comment that says why")
