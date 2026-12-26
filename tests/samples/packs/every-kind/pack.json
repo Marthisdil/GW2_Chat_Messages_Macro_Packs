@@ -60,6 +60,12 @@
   },
   "format": 3,
   "kind": "export",
+  "pack": {
+    "author": "Some Player",
+    "id": "every-kind",
+    "name": "Every kind of message",
+    "version": 1
+  },
   "root": {
     "children": [
       {

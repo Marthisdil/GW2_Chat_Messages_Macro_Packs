@@ -30,6 +30,12 @@
   },
   "format": 2,
   "kind": "export",
+  "pack": {
+    "author": "Jörg",
+    "id": "equipe-zh",
+    "name": "Équipe 团队",
+    "version": 1
+  },
   "root": {
     "children": []
   }
