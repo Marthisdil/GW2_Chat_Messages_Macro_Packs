@@ -534,6 +534,12 @@
   },
   "format": 2,
   "kind": "export",
+  "pack": {
+    "author": "Chat Messages",
+    "id": "icebrood-saga-es",
+    "name": "The Icebrood Saga (ES)",
+    "version": 2
+  },
   "root": {
     "children": []
   }

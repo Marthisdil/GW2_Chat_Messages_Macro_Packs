@@ -2,7 +2,7 @@
 
 `Callouts for Dry Top and the Silverwastes: the crash site, the sandstorm, the breach and the Vinewrath.`
 
-By `Chat Messages`. Metas and world bosses, French. Version 1.
+By `Chat Messages`. Metas and world bosses, French. Version 2.
 
 ## Chains
 

@@ -77,7 +77,7 @@ jobs:
           packs=true
           if [ -n "$from" ]; then
             files=$(git diff --name-only "$from" HEAD -- 'packs/*/*' scripts/pack_check_pin.json \
-              scripts/check_packs.py .github/actions/pack-check)
+              scripts/check_packs.py scripts/packlib.py .github/actions/pack-check)
             if [ -z "$files" ]; then packs=false; fi
           fi
           echo "Check the packs: $packs"

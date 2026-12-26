@@ -2,7 +2,7 @@
 
 `Callouts for the big group events on the core maps, from Queensdale to the temples of Orr. The world bosses have a pack of their own.`
 
-By `Chat Messages`. Metas and world bosses, French. Version 1.
+By `Chat Messages`. Metas and world bosses, French. Version 2.
 
 ## Chains
 

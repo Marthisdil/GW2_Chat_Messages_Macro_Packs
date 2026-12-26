@@ -2,7 +2,7 @@
 
 `Callouts for the metas of Castora, from Hammerhart Rumble to Depths of Cruelty.`
 
-By `Chat Messages`. Metas and world bosses, French. Version 1.
+By `Chat Messages`. Metas and world bosses, French. Version 2.
 
 ## Chains
 

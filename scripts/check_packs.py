@@ -11,10 +11,11 @@ import sys
 import tempfile
 from pathlib import Path
 
-from packlib import PackError, check_info
+from packlib import PackError, check_info, marked
 
 ROOT = Path(__file__).resolve().parent.parent
 SECONDS = 60  # for one run of PackCheck
+NOT_MADE = "pack.json isn't the file PackCheck makes of it, with this pack's mark"
 
 
 def load_pin() -> dict:
@@ -29,7 +30,7 @@ def check_packs(command: list[str], packs: Path, max_format: int) -> list[str]:
         try:
             info = read_info(folder)
             official = official or info["official"]
-            found = _check_pack(command, folder / "pack.json", info["name"], max_format)
+            found = _check_pack(command, folder / "pack.json", info, max_format)
         except PackError as error:
             found = [str(error)]
         problems += [f"{folder.name}: {one}" for one in found]
@@ -55,12 +56,17 @@ def read_info(folder: Path) -> dict:
     return info
 
 
-def _check_pack(command: list[str], pack: Path, name: str, max_format: int) -> list[str]:
+def _check_pack(command: list[str], pack: Path, info: dict, max_format: int) -> list[str]:
     data = pack.read_bytes()
-    result, made = run_check(command, data, name, max_format)
+    result, made = run_check(command, data, info["name"], max_format)
     if made is None:
         return result["errors"]
-    return [] if made == data else ["pack.json isn't the file PackCheck makes of it"]
+    return [] if is_made(data, made, info) else [NOT_MADE]
+
+
+def is_made(data: bytes, made: bytes, info: dict) -> bool:
+    """Whether a pack.json is, byte for byte, the file PackCheck made with the mark of info.json."""
+    return data == marked(made, info)
 
 
 def run_check(command: list[str], data: bytes, name: str, max_format: int) -> tuple[dict, bytes | None]:

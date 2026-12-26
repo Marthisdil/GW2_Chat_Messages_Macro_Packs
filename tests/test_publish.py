@@ -12,7 +12,7 @@ from test_submission_apply import NASTY, OTHER, Case, published, without_code
 import publish
 from contents import contents_md
 from github_api import ApiError
-from packlib import OWNER_ID, dump
+from packlib import OWNER_ID, dump, marked
 from submission import withdraw
 
 FAKE = [sys.executable, str(ROOT / "tests" / "fake_pack_check.py")]
@@ -178,7 +178,8 @@ class Verify(PublishCase):
 
     def test_a_push_without_a_pull_request(self):
         self.submit()
-        self.api.commit_to_main({"packs/library-test/pack.json": dump(OTHER)})
+        info = json.loads(self.api.files("main")["packs/library-test/info.json"])
+        self.api.commit_to_main({"packs/library-test/pack.json": marked(dump(OTHER), info)})
         self.refused("contents.md|pull request")
 
     def test_an_approved_commit_that_hides_another(self):
@@ -229,6 +230,11 @@ class Verify(PublishCase):
             with self.subTest(how):
                 self.api.commit_to_main({"packs/library-test/pack.json": dump({**SAMPLE, "fake": how})})
                 self.refused(why)
+
+    def test_a_mark_that_is_not_its_own(self):
+        self.submit()
+        self.api.commit_to_main({"packs/library-test/pack.json": dump(SAMPLE)})
+        self.refused("PackCheck makes")
 
     def test_a_pack_check_that_cannot_run_refuses_nothing(self):
         self.submit()

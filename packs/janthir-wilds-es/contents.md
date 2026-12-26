@@ -2,7 +2,7 @@
 
 `Callouts for the metas and big events of Janthir, up to A Titanic Voyage in Bava Nisos.`
 
-By `Chat Messages`. Metas and world bosses, Spanish. Version 1.
+By `Chat Messages`. Metas and world bosses, Spanish. Version 2.
 
 ## Chains
 

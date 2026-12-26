@@ -14,7 +14,7 @@ from pathlib import Path
 
 from check_packs import ROOT, check_packs, for_log, load_pin, read_info, run_check
 from contents import contents_md
-from packlib import OWNER_ID, PackError, check_info, clean_tags, dump, sections
+from packlib import OWNER_ID, PackError, check_info, clean_tags, dump, marked, sections
 
 LANGUAGES = ("en", "de", "fr", "es")  # PackCheck knows our packs in these
 
@@ -136,13 +136,13 @@ def _made(command: list[str], file: Path, pack: str, language: str, packs: Path,
         if not old["official"]:
             raise PackError(f"{pack_id}: a player's pack has this id.")
         info.update({key: old[key] for key in ("version", "added", "updated")})
-        if (packs / pack_id / "pack.json").read_bytes() != data:
+        if (packs / pack_id / "pack.json").read_bytes() != marked(data, info):  # with the old version in its mark
             info.update(version=old["version"] + 1, updated=date)
             what = f"version {info['version']}"
         else:
             what = "" if info == old else "its description or tags"
     check_info(info)
-    return info, data, what
+    return info, marked(data, info), what
 
 
 def _command(exe: str) -> list[str]:  # replaced in the tests

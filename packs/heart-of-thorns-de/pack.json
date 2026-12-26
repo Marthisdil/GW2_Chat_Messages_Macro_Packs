@@ -337,6 +337,12 @@
   },
   "format": 2,
   "kind": "export",
+  "pack": {
+    "author": "Chat Messages",
+    "id": "heart-of-thorns-de",
+    "name": "Heart of Thorns (DE)",
+    "version": 2
+  },
   "root": {
     "children": []
   }

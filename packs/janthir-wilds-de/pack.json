@@ -395,6 +395,12 @@
   },
   "format": 2,
   "kind": "export",
+  "pack": {
+    "author": "Chat Messages",
+    "id": "janthir-wilds-de",
+    "name": "Janthir Wilds (DE)",
+    "version": 2
+  },
   "root": {
     "children": []
   }

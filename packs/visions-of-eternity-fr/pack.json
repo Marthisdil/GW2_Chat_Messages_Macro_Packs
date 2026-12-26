@@ -278,6 +278,12 @@
   },
   "format": 2,
   "kind": "export",
+  "pack": {
+    "author": "Chat Messages",
+    "id": "visions-of-eternity-fr",
+    "name": "Visions of Eternity (FR)",
+    "version": 2
+  },
   "root": {
     "children": []
   }

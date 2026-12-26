@@ -1,6 +1,12 @@
 {
   "format": 1,
   "kind": "export",
+  "pack": {
+    "author": "</title><b>x",
+    "id": "nasty",
+    "name": "<img src=x onerror=alert(1)>",
+    "version": 3
+  },
   "root": {
     "children": [
       {

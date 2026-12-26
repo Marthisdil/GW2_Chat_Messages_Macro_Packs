@@ -2,7 +2,7 @@
 
 `Callouts for the metas of the Maguuma Jungle: the night bosses, Tarir, the Chak Gerent and Dragon's Stand.`
 
-By `Chat Messages`. Metas and world bosses, French. Version 1.
+By `Chat Messages`. Metas and world bosses, French. Version 2.
 
 ## Chains
 

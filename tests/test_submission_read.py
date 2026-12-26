@@ -5,12 +5,12 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from support import ROOT, SAMPLE, SAMPLES, chain, line, macro, pack
+from support import ROOT, SAMPLE, SAMPLES, chain, folder, line, macro, pack
 from fake_api import FakeApi
 from local_server import LocalServer
 from github_api import ApiError
 from packlib import dump
-from submission import read
+from submission import origins, read
 
 FAKE = [sys.executable, str(ROOT / "tests" / "fake_pack_check.py")]
 GOOD = (SAMPLES / "issue_share.md").read_text(encoding="utf-8")
@@ -50,6 +50,43 @@ class Read(unittest.TestCase):
         result = self.read()
         self.assertEqual([point["kind"] for point in result["points"]], ["advanced", "command"])
         self.assertEqual(result["cleaned"], ["Hotkeys"])
+
+    def test_a_file_made_from_another_pack(self):
+        self.file({**SAMPLE, "pack": {"id": "end-of-dragons", "version": 1, "name": "x", "author": "y"}})
+        self.assertEqual(self.read()["points"][0],
+                         {"kind": "origin", "where": "", "text": "The file came from the pack end-of-dragons"})
+
+    def test_a_folder_that_came_from_another_pack(self):
+        """The addon will keep the mark on the folder that it imports, and in an export of it."""
+        def marked_folder(pack_id):
+            return folder(pack_id, chain("Meta", macro("Hi", line("Hi"))), pack={"id": pack_id, "version": 1})
+        self.file(pack(chains=[marked_folder(name) for name in ("end-of-dragons", "core-tyria", "core-tyria")]))
+        self.assertEqual([point["text"] for point in self.read()["points"] if point["kind"] == "origin"],
+                         ["The file came from the pack end-of-dragons", "The file came from the pack core-tyria"])
+
+    def test_the_marks_of_every_section(self):
+        for section in ("root", "chains", "scheduled"):
+            self.assertEqual(origins(dump({section: {"children": [{"pack": {"id": "core-tyria"}}]}})), ["core-tyria"])
+
+    def test_very_many_marks(self):
+        found = origins(dump({"root": {"children": [{"pack": {"id": f"pack-{number}"}} for number in range(3000)]}}))
+        self.assertEqual(found, [f"pack-{number}" for number in range(10)])
+
+    def test_a_new_version_of_the_same_pack(self):
+        self.api.add_issue(7, GOOD.replace("_No response_", "end-of-dragons", 1))
+        self.file({**SAMPLE, "pack": {"id": "end-of-dragons", "version": 1, "name": "x", "author": "y"}})
+        self.assertNotIn("origin", [point["kind"] for point in self.read()["points"]])
+
+    def test_a_mark_that_is_none(self):
+        for mark in (5, None, [], {}, {"id": 5}, {"id": "../x"}, {"id": "<b>@everyone"}, {"id": "a" * 100}):
+            with self.subTest(mark):
+                self.file({**SAMPLE, "pack": mark})
+                self.assertNotIn("origin", [point["kind"] for point in self.read()["points"]])
+
+    def test_a_file_that_python_cannot_read(self):
+        for data in (b'{"pack": ' + b"9" * 5000 + b"}", b"[" * 100_000, b"\xff", b"[]", b'{"root": 5}',
+                     b'{"chains": {"children": 5}}', b'{"root": {"children": [5, {"pack": 5}, {"pack": {"id": []}}]}}'):
+            self.assertEqual(origins(data), [])
 
     def test_refused_by_pack_check(self):
         self.file({"fake": "refuse"})

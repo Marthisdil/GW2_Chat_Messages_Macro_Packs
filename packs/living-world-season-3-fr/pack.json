@@ -404,6 +404,12 @@
   },
   "format": 2,
   "kind": "export",
+  "pack": {
+    "author": "Chat Messages",
+    "id": "living-world-season-3-fr",
+    "name": "Living World Season 3 (FR)",
+    "version": 2
+  },
   "root": {
     "children": []
   }

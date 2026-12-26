@@ -22,6 +22,7 @@ _ACCOUNT_NAME = re.compile(r"[^\W\d_]\w{0,27}\.[0-9]{4}(?![0-9])")  # Name.1234
 _SECTION_TITLES = {"library": "Library", "chains": "Chains", "scheduled": "Scheduled"}
 MAX_POINTS = 100  # of each kind, so that many of one can't bury another
 _KIND_TITLES = {
+    "origin": "Made from another pack",
     "web": "Web addresses", "account": "Words like an account name (Name.1234)", "command": "Chat commands",
     "broadcast": "Squad broadcasts", "hidden": "Hidden characters", "note": "Notes (they're published)",
     "characters": "Characters some PCs can't type", "advanced": "Needs Advanced options",

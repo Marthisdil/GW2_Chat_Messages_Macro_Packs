@@ -651,6 +651,12 @@
   },
   "format": 2,
   "kind": "export",
+  "pack": {
+    "author": "Chat Messages",
+    "id": "living-world-season-4-fr",
+    "name": "Living World Season 4 (FR)",
+    "version": 2
+  },
   "root": {
     "children": []
   }

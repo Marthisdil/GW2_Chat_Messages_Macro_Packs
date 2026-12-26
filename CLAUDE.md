@@ -26,7 +26,8 @@ owner's PC) has the design, `docs/design.md`, "Macro pack library", and the plan
 - To look at the website: `py scripts/build_site.py --local tests/samples/packs` makes `_site/`. Python's
   own web server sometimes loses the end of a big file on Windows, and the page then waits.
 - CI (`tests.yml`) builds PackCheck and checks every pack only when a pack, the pin,
-  `scripts/check_packs.py` or the `pack-check` action changed, or when it's started by hand.
+  `scripts/check_packs.py`, `scripts/packlib.py` or the `pack-check` action changed, or when it's started
+  by hand.
 
 ## Safety rules
 
@@ -57,6 +58,9 @@ owner's PC) has the design, `docs/design.md`, "Macro pack library", and the plan
 - **Our own packs** (`official`) come from the addon's repository, never by hand:
   `py scripts/import_official.py <its packs folder> --exe <PackCheck.exe>`. It raises the version of the
   changed ones. Descriptions and tags are in that script. The owner opens and merges the pull request.
+- **The mark in a pack** (`"pack"` at the top of `pack.json`: id, version, name, author) comes only from
+  `marked` in `scripts/packlib.py`, never from a submitter. The addon knows by it which pack a file is, so
+  its form stays as it is. It isn't on the folders: the addon would show them as **NEWER VERSION**.
 - **A release proves nothing**: a helper can change one, or make one by hand. `scripts/build_site.py`
   lists a pack only when its release holds the file on `main` and the approval counts, and makes the run
   fail for one that's left out. What the website lists already was checked before: only `main` can

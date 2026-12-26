@@ -481,6 +481,12 @@
   },
   "format": 2,
   "kind": "export",
+  "pack": {
+    "author": "Chat Messages",
+    "id": "end-of-dragons-fr",
+    "name": "End of Dragons (FR)",
+    "version": 2
+  },
   "root": {
     "children": []
   }

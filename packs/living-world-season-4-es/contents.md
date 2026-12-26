@@ -2,7 +2,7 @@
 
 `Callouts for the metas and big events of Living World Season 4, from Palawadan to Dragonfall.`
 
-By `Chat Messages`. Metas and world bosses, Spanish. Version 1.
+By `Chat Messages`. Metas and world bosses, Spanish. Version 2.
 
 ## Chains
 

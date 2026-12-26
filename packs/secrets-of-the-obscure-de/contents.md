@@ -2,7 +2,7 @@
 
 `Callouts for the metas of Skywatch Archipelago, Amnytas and Inner Nayos.`
 
-By `Chat Messages`. Metas and world bosses, German. Version 1.
+By `Chat Messages`. Metas and world bosses, German. Version 2.
 
 ## Chains
 

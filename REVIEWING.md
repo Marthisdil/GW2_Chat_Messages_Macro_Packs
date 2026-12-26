@@ -40,6 +40,8 @@ Whether a pack is better than another one doesn't matter. Several packs for the 
 
 ## Look twice at
 
+- **Made from another pack.** The file was a pack of this library before. That's allowed when it's really
+  changed and the description names the first author, as the licence asks. Refuse a plain copy.
 - **Web addresses.** Open none you don't know. Refuse the pack if you can't tell why it's there.
 - **Messages that start with `/`.** They're chat commands: they can send a whisper or do something else
   than talk. Is it what the pack says it does?

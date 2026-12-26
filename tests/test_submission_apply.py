@@ -9,7 +9,7 @@ from support import SAMPLE, info, line, macro, pack
 from fake_api import BOT, FakeApi
 from contents import contents_md
 from github_api import ApiError
-from packlib import OWNER_ID, PackError, dump
+from packlib import OWNER_ID, PackError, dump, marked
 from submission import apply, withdraw
 from test_contents import outside_blocks
 
@@ -21,7 +21,7 @@ NASTY = "`@everyone` <b> #1"
 
 def published(pack_id="library-test", **changes):
     made = info(id=pack_id, **changes)
-    return {f"packs/{pack_id}/info.json": dump(made), f"packs/{pack_id}/pack.json": dump(SAMPLE),
+    return {f"packs/{pack_id}/info.json": dump(made), f"packs/{pack_id}/pack.json": marked(dump(SAMPLE), made),
             f"packs/{pack_id}/contents.md": contents_md(made, SAMPLE).encode()}
 
 
@@ -80,9 +80,15 @@ class NewPack(Case):
             "language": "en", "tags": ["meta"], "author": "Some Player", "submitter": {"id": 1, "name": "some-player"},
             "version": 1, "added": "2026-12-25T13:32:31Z", "updated": "2026-12-25T13:32:31Z", "official": False,
             "machine_translated": False})
-        self.assertEqual(new, {"packs/library-test/info.json": dump(made), "packs/library-test/pack.json": dump(SAMPLE),
+        self.assertEqual(new, {"packs/library-test/info.json": dump(made),
+                               "packs/library-test/pack.json": marked(dump(SAMPLE), made),
                                "packs/library-test/contents.md": contents_md(made, SAMPLE).encode()})
         self.assertEqual(self.api.commits[self.head()]["parents"], [self.api.branches["main"]])
+
+    def test_a_false_mark_is_replaced(self):
+        self.apply(made={**SAMPLE, "pack": {"id": "end-of-dragons", "version": 9, "name": "x", "author": "y"}})
+        self.assertEqual(json.loads(self.api.files("submission-7")["packs/library-test/pack.json"])["pack"],
+                         {"id": "library-test", "version": 1, "name": "Library test", "author": "Some Player"})
 
     def test_pull_request(self):
         self.apply(cleaned=["2 hotkeys taken out"], points=[{"kind": "web", "where": "Meta > Boss", "text": "a.com"}])
@@ -120,6 +126,12 @@ class Refused(Case):
         self.assertIn("Hi, line 1: too long.", self.comment())
         self.assertIn("Another.", self.comment())
         self.assertEqual(([*self.api.branches], self.api.pulls, self.api.statuses), (["main"], {}, []))
+
+    def test_too_big_with_its_mark(self):
+        room = 1024 * 1024 - len(dump(pack([macro("Hi", line(""))])))
+        self.apply(made=pack([macro("Hi", line("x" * room))]))
+        self.assertIn("over 1 MB", self.comment())
+        self.assertEqual(([*self.api.branches], self.api.pulls), (["main"], {}))
 
     def test_it_was_good_before(self):
         self.apply()
@@ -183,7 +195,8 @@ class Again(Case):
                 self.apply()
                 self.assertNotEqual(self.head(), one)
                 self.assertNotIn("scripts/x.py", self.api.files("submission-7"))
-                self.assertEqual(self.api.files("submission-7")["packs/library-test/pack.json"], dump(SAMPLE))
+                self.assertEqual(self.api.files("submission-7")["packs/library-test/pack.json"],
+                                 marked(dump(SAMPLE), self.info()))
 
     def test_a_branch_on_a_commit_that_isnt_on_main(self):
         self.apply()
@@ -227,7 +240,8 @@ class Again(Case):
         self.api.merge(100)
         self.apply(8, made=OTHER)
         self.assertEqual(self.info("library-test-2", "submission-8")["submitter"], {"id": 2, "name": "other-player"})
-        self.assertEqual(self.api.files("submission-8")["packs/library-test/pack.json"], dump(SAMPLE))
+        self.assertEqual(self.api.files("submission-8")["packs/library-test/pack.json"],
+                         marked(dump(SAMPLE), self.info(branch="submission-8")))
         self.api.merge(101)
 
     def test_a_merged_one_is_done(self):
@@ -260,8 +274,14 @@ class NewVersion(Case):
         self.assertEqual({key: made[key] for key in ("id", "name", "version", "added", "updated", "official")}, {
             "id": "library-test", "name": "Another name", "version": 5, "added": "2026-11-01T00:00:00Z",
             "updated": "2026-12-25T13:32:31Z", "official": True})
-        self.assertEqual(self.api.files("submission-7")["packs/library-test/pack.json"], dump(OTHER))
+        self.assertEqual(self.api.files("submission-7")["packs/library-test/pack.json"], marked(dump(OTHER), made))
         self.assertIn("ersion 5", self.api.pulls[100]["body"])
+
+    def test_the_mark_has_the_new_version(self):
+        self.apply(made={**OTHER, "pack": {"id": "library-test", "version": 4, "name": "Library test",
+                                           "author": "Some Player"}}, update_of="library-test")
+        made = json.loads(self.api.files("submission-7")["packs/library-test/pack.json"])
+        self.assertEqual(made["pack"]["version"], 5)
 
     def test_the_owners_own_pack(self):
         owner = {"id": OWNER_ID, "name": "Marthisdil"}

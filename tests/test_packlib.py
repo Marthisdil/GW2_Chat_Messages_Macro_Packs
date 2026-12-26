@@ -1,9 +1,10 @@
 # SPDX-License-Identifier: LGPL-3.0-only
+import json
 import unittest
 
 from support import INFO, SAMPLE, chain, folder, info, line, macro, pack
-from packlib import (LANGUAGES, OWNER_ID, TYPES, PackError, check_info, clean_line, clean_tags, dump,
-                     facts, make_id, name_tree, valid_id)
+from packlib import (LANGUAGES, MAX_FILE, OWNER_ID, TYPES, PackError, check_info, clean_line, clean_tags, dump,
+                     facts, make_id, marked, name_tree, valid_id)
 
 
 class MakeId(unittest.TestCase):
@@ -207,6 +208,30 @@ class Facts(unittest.TestCase):
 class Dump(unittest.TestCase):
     def test_bytes(self):
         self.assertEqual(dump({"b": "é", "a": [1]}), '{\n  "a": [\n    1\n  ],\n  "b": "é"\n}\n'.encode())
+
+
+class Marked(unittest.TestCase):
+    def test_bytes(self):
+        made = marked(dump(SAMPLE), info(version=2))
+        self.assertEqual(made, dump({**SAMPLE, "pack": {
+            "id": "library-test", "version": 2, "name": "Library test", "author": "Some Player"}}))
+
+    def test_a_mark_that_was_there_is_replaced(self):
+        for there in ({"id": "end-of-dragons", "version": 9, "more": 1}, 5, None):
+            with self.subTest(there):
+                self.assertEqual(marked(dump({**SAMPLE, "pack": there}), info()), marked(dump(SAMPLE), info()))
+
+    def test_names_stay_as_they_are(self):
+        names = {"name": 'Équipe "团队" \\ x', "author": "Jörg \U0001f409"}
+        self.assertEqual({key: json.loads(marked(dump(SAMPLE), info(**names)))["pack"][key] for key in names}, names)
+
+    def test_at_most_1_mb(self):
+        def of(size):
+            return dump(pack([macro("Hi", line("x" * size))]))
+        room = 1024 * 1024 - len(marked(of(0), info()))
+        self.assertEqual(len(marked(of(room), info())), MAX_FILE)
+        with self.assertRaisesRegex(PackError, "over 1 MB"):
+            marked(of(room + 1), info())
 
 
 class Tables(unittest.TestCase):

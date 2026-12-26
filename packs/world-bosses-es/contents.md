@@ -2,7 +2,7 @@
 
 `Callouts for the core world bosses, from the Shadow Behemoth to Tequatl, Triple Trouble and the Karka Queen.`
 
-By `Chat Messages`. Metas and world bosses, Spanish. Version 1.
+By `Chat Messages`. Metas and world bosses, Spanish. Version 2.
 
 ## Chains
 
