@@ -19,7 +19,7 @@ from check_packs import load_pin, run_check
 from contents import contents_md, cut_md, md_code, md_list, points, points_md
 from forms import SHARE, share_fields
 from github_api import Api, ApiError, download
-from packlib import MAX_FILE, PackError, check_info, dump, make_id, marked, name_tree, sections, valid_id
+from packlib import MAX_FILE, SECTIONS, PackError, check_info, dump, make_id, marked, name_tree, sections, valid_id
 
 MAX_NAMES = 32 * 1024  # of a pack in packs.json
 LABEL = "pack"
@@ -29,6 +29,7 @@ MAX_RESULT = 16 * 1024 * 1024
 MAX_TEXTS = 100  # errors, and things that were cleaned
 MAX_TEXT = 4000  # characters of one
 MAX_POINTS = 2000
+MAX_ORIGINS = 10  # packs that a file came from
 MAX_POST = 60_000  # characters of a comment or a pull request; GitHub takes 65,536
 BOT_ID = 41898282  # the account github-actions[bot], which the workflows act as
 MARK = "<!-- pack-check -->"
@@ -56,9 +57,8 @@ def read(api, issue: int, command: list[str], out: Path) -> None:
         result.update(errors=checked["errors"], cleaned=checked["cleaned"])
         if pack is not None:
             result["points"] = _look_at(json.loads(pack), checked["points"])
-            if (other := origin(data)) not in ("", fields["update_of"]):
-                text = f"The file came from the pack {other}"
-                result["points"].insert(0, {"kind": "origin", "where": "", "text": text})
+            result["points"] = [{"kind": "origin", "where": "", "text": f"The file came from the pack {pack_id}"}
+                                for pack_id in origins(data) if pack_id != fields["update_of"]] + result["points"]
     except PackError as error:
         result["errors"], pack = [str(error)], None
     result["ok"] = pack is not None
@@ -67,13 +67,27 @@ def read(api, issue: int, command: list[str], out: Path) -> None:
     (out / "result.json").write_bytes(dump(result))
 
 
-def origin(sent: bytes) -> str:
-    """The id of the pack that a sent file was before, or "". PackCheck takes the mark out, and it proves nothing."""
+def origins(sent: bytes) -> list[str]:
+    """The ids of the packs that a sent file, or one of its top folders, was before: at most MAX_ORIGINS.
+
+    PackCheck takes these marks out. They prove nothing: they're only a hint for the reviewer.
+    """
     try:
-        mark = json.loads(sent)["pack"]
-        return mark["id"] if valid_id(mark["id"]) else ""
-    except (ValueError, RecursionError, LookupError, TypeError):  # no mark, or something else in its place
-        return ""
+        file = json.loads(sent)
+    except (ValueError, RecursionError):
+        return []
+    found = [_marked_id(file)]
+    for field in SECTIONS.values():
+        holder = file.get(field) if isinstance(file, dict) else None
+        children = holder.get("children") if isinstance(holder, dict) else None
+        found += [_marked_id(child) for child in (children if isinstance(children, list) else ())]
+    return list(dict.fromkeys(filter(None, found)))[:MAX_ORIGINS]
+
+
+def _marked_id(node) -> str:
+    mark = node.get("pack") if isinstance(node, dict) else None
+    pack_id = mark.get("id") if isinstance(mark, dict) else None
+    return pack_id if valid_id(pack_id) else ""
 
 
 def _open_submission(api, issue: int) -> dict:

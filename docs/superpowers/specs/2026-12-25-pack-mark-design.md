@@ -45,9 +45,10 @@ error or warning, and what comes out is the file without the mark, byte for byte
    The only place that knows what the mark looks like. A file that's over 1 MB with its mark is refused.
 2. **`scripts/submission.py`:** `apply` marks the pack when its id and version are settled. The first job
    can't know them. A submitter with a file that's too big gets the usual answer.
-3. **Another pack's mark in a sent file:** PackCheck takes it out. When it names another pack than the one
-   being updated, the reviewer gets a point: "The file came from the pack `<id>`". Only a valid id is
-   shown; anything else is ignored. It refuses nothing: the reviewer decides.
+3. **Another pack's mark in a sent file**, at its top level or on a top folder (where the addon will keep
+   it): PackCheck takes it out. For each other pack than the one being updated, at most 10, the reviewer
+   gets a point: "The file came from the pack `<id>`". Only a valid id is shown; anything else is ignored.
+   It refuses nothing: the reviewer decides.
 4. **`scripts/check_packs.py`, `publish.py`:** a `pack.json` is right when it's PackCheck's file with the
    mark from its `info.json`. So a missing or wrong mark is refused in CI and again before publishing.
 5. **`scripts/import_official.py`:** compares and writes marked files.
