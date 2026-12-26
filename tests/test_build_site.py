@@ -97,6 +97,14 @@ class TheLists(SiteCase):
         self.assertEqual((self.out / "packs" / "library-test.json").read_bytes(), data)
         self.assertEqual(self.listed(), ["library-test"])
 
+    def test_scheduled_macros_need_a_newer_addon(self):
+        timed = macro("Timed", line("Now"), schedule={"kind": "every", "every_min": 5})
+        self.publish(name="Timed", made=pack(scheduled=[folder("Times", timed)]))
+        self.publish(8, name="Empty", made={**OTHER, "format": 3, "scheduled": {"children": []}})
+        self.build()
+        self.assertEqual({one["id"]: one.get("min_addon") for one in self.read()["packs"]},
+                         {"empty": None, "timed": "2026.12.26.0130"})
+
     def test_nothing_about_the_submitters_account(self):
         self.publish(by=(987654321, "secret-account"))
         self.build()
