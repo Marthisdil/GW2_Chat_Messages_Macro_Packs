@@ -115,16 +115,11 @@
               },
               {
                 "channel": "whisper",
-                "message": "Your group is ready",
-                "whisper_to": "{target}"
+                "message": "Your group is ready"
               },
               {
                 "channel": "reply",
                 "message": "On my way"
-              },
-              {
-                "channel": "brand-new",
-                "message": "From a newer addon"
               }
             ],
             "name": "One of each",
@@ -190,7 +185,9 @@
             "schedule": {
               "days": "daily",
               "every_min": 60,
-              "kind": "every"
+              "from": "19:00",
+              "kind": "every",
+              "to": "22:00"
             },
             "type": "macro"
           }

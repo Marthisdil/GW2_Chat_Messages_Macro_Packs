@@ -49,7 +49,7 @@ jobs:
       - name: The website's tests
         run: node --test tests/site/*.test.mjs
 
-  # Building PackCheck takes minutes, so only for a change to a pack or to how packs are checked.
+  # Building PackCheck takes minutes, so only for a change to a pack, a sample or how packs are checked.
   changed:
     if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.fork
     runs-on: ubuntu-latest
@@ -77,7 +77,8 @@ jobs:
           packs=true
           if [ -n "$from" ]; then
             files=$(git diff --name-only "$from" HEAD -- 'packs/*/*' scripts/pack_check_pin.json \
-              scripts/check_packs.py scripts/packlib.py .github/actions/pack-check)
+              scripts/check_packs.py scripts/packlib.py .github/actions/pack-check \
+              tests/samples/packs tests/test_samples.py)
             if [ -z "$files" ]; then packs=false; fi
           fi
           echo "Check the packs: $packs"
@@ -104,3 +105,8 @@ jobs:
         env:
           PACK_CHECK: ${{ steps.pack-check.outputs.exe }}
         run: python scripts/check_packs.py "$env:PACK_CHECK"
+      # The other tests use a stand-in for PackCheck, which doesn't know the addon's rules.
+      - name: Check the sample packs
+        env:
+          PACK_CHECK: ${{ steps.pack-check.outputs.exe }}
+        run: python -m unittest discover -s tests -p test_samples.py

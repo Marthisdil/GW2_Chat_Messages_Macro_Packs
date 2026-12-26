@@ -18,6 +18,8 @@ owner's PC) has the design, `docs/design.md`, "Macro pack library", and the plan
 ## Tests
 
 - `py -m unittest discover -s tests`: no network and no PackCheck needed. A test comes before its code.
+  `tests/test_samples.py` runs the real PackCheck on the sample packs, and only when the environment
+  variable `PACK_CHECK` names `PackCheck.exe` (CI's `packs` job sets it); without it, it's skipped.
 - Workflows: `py -m check_jsonschema --builtin-schema vendor.github-workflows <file>`
   (`check-jsonschema` 0.40.0); the action with `vendor.github-actions`, the forms with
   `vendor.github-issue-forms`.
@@ -25,9 +27,9 @@ owner's PC) has the design, `docs/design.md`, "Macro pack library", and the plan
   `deno test --no-check --allow-read tests/site`.
 - To look at the website: `py scripts/build_site.py --local tests/samples/packs` makes `_site/`. Python's
   own web server sometimes loses the end of a big file on Windows, and the page then waits.
-- CI (`tests.yml`) builds PackCheck and checks every pack only when a pack, the pin,
-  `scripts/check_packs.py`, `scripts/packlib.py` or the `pack-check` action changed, or when it's started
-  by hand.
+- CI (`tests.yml`) builds PackCheck and checks every pack and sample only when a pack, a sample, the pin,
+  `scripts/check_packs.py`, `scripts/packlib.py`, `tests/test_samples.py` or the `pack-check` action
+  changed, or when it's started by hand.
 
 ## Safety rules
 
