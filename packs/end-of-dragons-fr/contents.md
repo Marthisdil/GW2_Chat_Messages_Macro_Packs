@@ -2,7 +2,7 @@
 
 `Callouts for the metas of Cantha, up to the Battle for the Jade Sea with Soo-Won.`
 
-By `Chat Messages`. Metas and world bosses, French. Version 1.
+By `Chat Messages`. Metas and world bosses, French. Version 2.
 
 ## Chains
 

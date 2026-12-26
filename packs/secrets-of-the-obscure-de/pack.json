@@ -342,6 +342,12 @@
   },
   "format": 2,
   "kind": "export",
+  "pack": {
+    "author": "Chat Messages",
+    "id": "secrets-of-the-obscure-de",
+    "name": "Secrets of the Obscure (DE)",
+    "version": 2
+  },
   "root": {
     "children": []
   }

@@ -2,7 +2,7 @@
 
 `Callouts for the metas and big events of Grothmar Valley, Bjora Marches and Drizzlewood Coast.`
 
-By `Chat Messages`. Metas and world bosses, German. Version 1.
+By `Chat Messages`. Metas and world bosses, German. Version 2.
 
 ## Chains
 

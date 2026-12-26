@@ -2310,6 +2310,12 @@
   },
   "format": 2,
   "kind": "export",
+  "pack": {
+    "author": "Chat Messages",
+    "id": "core-tyria",
+    "name": "Core Tyria",
+    "version": 2
+  },
   "root": {
     "children": []
   }

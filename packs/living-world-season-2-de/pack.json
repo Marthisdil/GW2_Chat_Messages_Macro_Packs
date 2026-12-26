@@ -150,6 +150,12 @@
   },
   "format": 2,
   "kind": "export",
+  "pack": {
+    "author": "Chat Messages",
+    "id": "living-world-season-2-de",
+    "name": "Living World Season 2 (DE)",
+    "version": 2
+  },
   "root": {
     "children": []
   }

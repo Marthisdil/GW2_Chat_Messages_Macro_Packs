@@ -2,7 +2,7 @@
 
 `Callouts for the metas and big events of the Crystal Desert, from Casino Blitz to Serpents' Ire.`
 
-By `Chat Messages`. Metas and world bosses, Spanish. Version 1.
+By `Chat Messages`. Metas and world bosses, Spanish. Version 2.
 
 ## Chains
 

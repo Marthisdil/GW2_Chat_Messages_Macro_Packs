@@ -426,6 +426,12 @@
   },
   "format": 2,
   "kind": "export",
+  "pack": {
+    "author": "Chat Messages",
+    "id": "path-of-fire",
+    "name": "Path of Fire",
+    "version": 2
+  },
   "root": {
     "children": []
   }

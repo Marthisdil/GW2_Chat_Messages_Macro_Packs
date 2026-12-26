@@ -2,7 +2,7 @@
 
 `Callouts for the bigger events of Living World Season 3, from Bloodstone Fen to Draconis Mons.`
 
-By `Chat Messages`. Metas and world bosses, English. Version 1.
+By `Chat Messages`. Metas and world bosses, English. Version 2.
 
 ## Chains
 

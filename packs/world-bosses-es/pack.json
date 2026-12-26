@@ -777,6 +777,12 @@
   },
   "format": 2,
   "kind": "export",
+  "pack": {
+    "author": "Chat Messages",
+    "id": "world-bosses-es",
+    "name": "Jefes de mundo (ES)",
+    "version": 2
+  },
   "root": {
     "children": []
   }

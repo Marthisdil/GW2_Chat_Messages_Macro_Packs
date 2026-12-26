@@ -777,6 +777,12 @@
   },
   "format": 2,
   "kind": "export",
+  "pack": {
+    "author": "Chat Messages",
+    "id": "world-bosses",
+    "name": "World bosses",
+    "version": 2
+  },
   "root": {
     "children": []
   }
