@@ -20,7 +20,7 @@ from urllib.parse import urlsplit
 
 from check_packs import ROOT, for_log, read_info
 from github_api import Api, ApiError, Once, fetch
-from packlib import PackError, facts, name_tree
+from packlib import MAX_FILE, PackError, facts, name_tree
 from publish import check_origin, is_whole, retired, split_tag, website
 
 FORMAT = 1
@@ -42,14 +42,15 @@ def build(api, packs: Path, commit: str, site: Path, out: Path) -> list[str]:
     listed, problems = {}, []
     for info, data in _packs(packs):
         assets = _files_of(releases, info)
-        if not assets:
-            continue  # not published (yet): that's publishing's to report
         try:
-            _check(api, packs, commit, info, data, assets, known)
+            if assets:
+                _check(api, packs, commit, info, data, assets, known)
+                listed[info["id"]] = (info, data)
+            elif earlier := _earlier(api, releases, known.get(info["id"])):  # why is publishing's to report
+                listed[info["id"]] = earlier
+                print(for_log(f"{info['id']}: version {info['version']} has no release, so an earlier one stays"))
         except PackError as error:
             problems.append(f"{info['id']}: {error}")
-        else:
-            listed[info["id"]] = (info, data)
     _write(listed, _downloads(releases), map_names, site, out)
     return problems
 
@@ -82,10 +83,35 @@ def _files_of(releases: list[dict], info: dict) -> list[dict]:
 def _check(api, packs: Path, commit: str, info: dict, data: bytes, assets: list[dict], known: dict) -> None:
     """A helper can change releases, and make one by hand: a release alone doesn't mean that a pack was approved."""
     digest = hashlib.sha256(data).hexdigest()
-    if any((asset["digest"], asset["size"]) != (f"sha256:{digest}", len(data)) for asset in assets):
+    if not _is_in(assets, data):
         raise PackError("The file in its release isn't the one on main.")
     if known.get(info["id"]) != {**{field: info[field] for field in _KEPT}, "sha256": digest}:
         check_origin(api, packs / info["id"], info, commit)
+
+
+def _earlier(api, releases: list[dict], now: dict | None) -> tuple[dict, bytes] | None:
+    """What the website lists of a pack now, if that's still published: it stays until the version on main is.
+
+    It was checked before it was listed. When the website's file isn't the listed one, the run fails: the
+    list and the file can come from two versions of the website for some minutes.
+    """
+    assets = _files_of(releases, now) if now else []
+    if not assets:
+        return None
+    try:
+        data = _from_website(api, f"packs/{now['id']}.json", MAX_FILE)
+    except PackError:
+        data = b""  # too big, so it isn't the listed one either
+    if hashlib.sha256(data).hexdigest() != now["sha256"]:
+        raise RuntimeError(f"The website's file of {now['id']} isn't the one in its list")
+    if not _is_in(assets, data):
+        raise PackError("The file in the release of its earlier version isn't the one on the website.")
+    return now, data
+
+
+def _is_in(assets: list[dict], data: bytes) -> bool:
+    expected = (f"sha256:{hashlib.sha256(data).hexdigest()}", len(data))
+    return all((asset["digest"], asset["size"]) == expected for asset in assets)
 
 
 def _present(api) -> tuple[dict[str, dict], dict[int, str]]:
@@ -94,9 +120,8 @@ def _present(api) -> tuple[dict[str, dict], dict[int, str]]:
     It's deployed from main only, so what it says was checked here before. When it doesn't answer, the run
     fails: to check all again could leave packs out, as an old approval may not count any more (a helper left).
     """
-    address = urlsplit(website(api))
     try:
-        data = fetch(address.netloc, address.path + "packs.json", MAX_LIST)
+        data = _from_website(api, "packs.json", MAX_LIST)
     except ApiError as error:
         if error.status != 404:
             raise
@@ -108,6 +133,11 @@ def _present(api) -> tuple[dict[str, dict], dict[int, str]]:
     except (ValueError, RecursionError, KeyError, TypeError) as error:
         print(for_log(f"The present list makes no sense: {error!r}"))
         return {}, {}
+
+
+def _from_website(api, name: str, limit: int) -> bytes:
+    address = urlsplit(website(api))
+    return fetch(address.netloc, address.path + name, limit)
 
 
 # --- What the lists say ------------------------------------------------------------------------

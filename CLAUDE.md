@@ -65,6 +65,8 @@ owner's PC) has the design, `docs/design.md`, "Macro pack library", and the plan
   lists a pack only when its release holds the file on `main` and the approval counts, and makes the run
   fail for one that's left out. What the website lists already was checked before: only `main` can
   deploy it (the environment `github-pages`; keep it that way).
+- **While the version on `main` has no release**, the website keeps the version it lists now, if that one's
+  release still holds the listed file. So a failed run or a refused version takes no pack off the website.
 - Owner: GitHub account `Marthisdil`, id `98221`. Compare ids, never names.
 
 ## Fixed names and limits
