@@ -1,0 +1,49 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Gather at Tin Bridge for the Teapot Golem."
+                  }
+                ],
+                "name": "Step 1",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Wave when you're ready."
+                  }
+                ],
+                "name": "Step 2",
+                "type": "macro"
+              }
+            ],
+            "name": "Trial event",
+            "type": "chain"
+          }
+        ],
+        "name": "Library test",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "pack": {
+    "author": "Marth",
+    "id": "library-test-2",
+    "name": "Library test",
+    "version": 1
+  },
+  "root": {
+    "children": []
+  }
+}
