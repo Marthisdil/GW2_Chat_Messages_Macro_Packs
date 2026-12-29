@@ -1,0 +1,42 @@
+name: Rate a pack
+description: Give a pack 1 to 5, and write a comment if you like.
+title: "[RATING] "
+labels: ["rating"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for rating a pack. It helps other players to find the good ones.
+
+        **Everyone can read your rating and your comment**, with your GitHub name. Write about the pack
+        only: nothing about other players, and nothing private.
+
+        Each account has one vote for a pack: a new rating replaces your older one. Your own pack you
+        can't rate. This issue is closed by itself when your rating is counted. The website shows it a
+        few minutes later.
+
+  - type: input
+    id: pack
+    attributes:
+      label: Pack
+      description: The pack's id. It's filled in when you come from the website or the game. The website shows it with the pack.
+      placeholder: end-of-dragons
+    validations:
+      required: true
+
+  - type: input
+    id: rating
+    attributes:
+      label: Rating
+      description: A whole number from 1 to 5. 5 is the best.
+      placeholder: "5"
+    validations:
+      required: true
+
+  - type: textarea
+    id: comment
+    attributes:
+      label: Comment
+      description: What's good, and what could be better? You can leave it empty.
+    validations:
+      required: false

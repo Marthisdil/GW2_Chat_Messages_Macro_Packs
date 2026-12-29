@@ -1,0 +1,39 @@
+# SPDX-License-Identifier: LGPL-3.0-only
+name: Answer a rating
+
+# An issue made with "Rate a pack" is a stranger's text. One job is enough all the same: no file is read, and
+# nothing that a player wrote is written back or gets into a command, only the issue's number. The website's
+# next run counts all ratings again, so this one only says whether it counts, closes it and starts that run.
+on:
+  issues:
+    types: [opened, edited, reopened]
+
+permissions: {}
+
+# One at a time for each issue. Of several that wait GitHub keeps the last, and every run looks at the
+# issue as it is by then.
+concurrency:
+  group: rating-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  answer:
+    if: contains(github.event.issue.labels.*.name, 'rating')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+      actions: write # to start the workflow Publish
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Answer it
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: python scripts/ratings.py answer "$ISSUE"

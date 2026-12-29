@@ -48,7 +48,7 @@ class Read(unittest.TestCase):
         self.assertEqual((self.out / "pack.json").read_bytes(), dump(SAMPLE))
 
     def with_code(self, text):
-        body = GOOD.replace("### Share code\n\n_No response_", f"### Share code\n\n```text\n{text}\n```")
+        body = GOOD.replace("### Share code\n\n```text\n\n```", f"### Share code\n\n```text\n{text}\n```")
         self.api.add_issue(7, body.replace(FILE, "_No response_"))
 
     def test_a_code(self):
