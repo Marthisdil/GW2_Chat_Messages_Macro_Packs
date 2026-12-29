@@ -67,6 +67,9 @@ owner's PC) has the design, `docs/design.md`, "Macro pack library", and the plan
   lists a pack only when its release holds the file on `main` and the approval counts, and makes the run
   fail for one that's left out. What the website lists already was checked before: only `main` can
   deploy it (the environment `github-pages`; keep it that way).
+- **A rating is counted by `scripts/ratings.py` only**, from all issues with the label `rating`, again each
+  time the website is made: there's no tally. `rate.yml` answers one, closes it and starts Publish. What the
+  player wrote is never repeated, and only the number of comments gets into `ratings.json`.
 - **While the version on `main` has no release**, the website keeps the version it lists now, if that one's
   release still holds the listed file. So a failed run or a refused version takes no pack off the website.
 - Owner: GitHub account `Marthisdil`, id `98221`. Compare ids, never names.
@@ -74,7 +77,13 @@ owner's PC) has the design, `docs/design.md`, "Macro pack library", and the plan
 ## Fixed names and limits
 
 - Status names, exactly: `pack-check` and `reviewer-check`. Labels: `pack`, `report`,
-  `publishing-problem`.
+  `publishing-problem`, `rating`, and `rated:<id>` cut to 50 characters.
+- **The addon relies on these, so they can't change:** the form files `share-a-pack.yml` and
+  `rate-a-pack.yml`; their field ids `name`, `description`, `tags`, `author`, `update_of`, `pack` and
+  `rating`; the label `rated:<id>`; in `ratings.json` `format` 1, `downloads`, `votes`, `average`, `score`
+  and `comments`.
+- A share code: `CHATMSG1:`, at most 65,536 characters (`scripts/share_code.py`). The addon makes at most
+  60,000, which GitHub's form takes (tried on 2026-12-28).
 - File 1 MB; name 3 to 60 characters; description 300; 15 tags of 30; names in the list 32 KB a pack;
   `packs.json` 4 MB.
 

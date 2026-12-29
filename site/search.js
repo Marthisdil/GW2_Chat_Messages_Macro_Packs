@@ -66,12 +66,21 @@ export function matches(pack, query, filters) {
 
 export const downloadsOf = (pack, ratings) => (Object.hasOwn(ratings, pack.id) ? ratings[pack.id].downloads : 0);
 
+// { votes, average, score, comments }, or null when nobody has rated it yet.
+export const ratingOf = (pack, ratings) =>
+  (Object.hasOwn(ratings, pack.id) && ratings[pack.id].votes > 0 ? ratings[pack.id] : null);
+
+// The label of the ratings with a comment: scripts/ratings.py cuts it to GitHub's 50 characters too.
+export const ratedLabel = (id) => `rated:${id}`.slice(0, 50);
+
 const names = new Intl.Collator("en", { numeric: true });
 
-// A new list: "downloads", "newest" or "name". What's equal goes by name.
+// A new list: "downloads", "best", "newest" or "name". What's equal goes by name.
 export function sort(packs, ratings, how) {
   const byName = (a, b) => names.compare(a.name, b.name);
+  const score = (pack) => ratingOf(pack, ratings)?.score ?? 0;
   const orders = {
+    best: (a, b) => score(b) - score(a) || byName(a, b),
     downloads: (a, b) => downloadsOf(b, ratings) - downloadsOf(a, ratings) || byName(a, b),
     newest: (a, b) => names.compare(b.added, a.added) || byName(a, b),
     name: byName,
