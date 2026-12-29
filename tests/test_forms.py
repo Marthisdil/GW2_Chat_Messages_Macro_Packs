@@ -9,7 +9,7 @@ from packlib import LANGUAGES, TYPES, PackError
 
 GOOD = (SAMPLES / "issue_share.md").read_text(encoding="utf-8")
 CODE = "CHATMSG1:e30="
-NO_CODE = "### Share code\n\n_No response_"
+NO_CODE = "### Share code\n\n```text\n\n```"
 FILE = "[end.json](https://github.com/user-attachments/files/123/end.json)"
 
 
@@ -30,6 +30,8 @@ class Parse(unittest.TestCase):
                     "hello\n\n### A\n\nx\n\n### B\n\ny", "## A\n\nx\n\n### B\n\ny"):
             with self.subTest(bad), self.assertRaisesRegex(PackError, "use the form"):
                 parse(bad, ["A", "B"])
+        with self.assertRaisesRegex(PackError, "with \"Some form\""):
+            parse("", ["A"], "Some form")
 
 
 class ShareFields(unittest.TestCase):

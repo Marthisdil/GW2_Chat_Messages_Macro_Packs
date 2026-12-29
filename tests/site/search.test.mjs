@@ -6,7 +6,7 @@ import { test } from "node:test";
 
 // As text, because an older Node takes a .js file for CommonJS.
 const code = readFileSync(new URL("../../site/search.js", import.meta.url), "utf8");
-const { fold, matches, sort, typeOf, languageOf } =
+const { fold, matches, ratedLabel, ratingOf, sort, typeOf, languageOf } =
   await import("data:text/javascript;charset=utf-8," + encodeURIComponent(code));
 
 const pack = (changes = {}) => ({
@@ -75,10 +75,24 @@ test("sort", () => {
     pack({ id: "a", name: "Alpha 2", added: "2026-12-27T00:00:00Z" }),
     pack({ id: "z", name: "Zulu", added: "2026-12-28T00:00:00Z" }),
   ];
-  const ratings = { z: { downloads: 3 }, b: { downloads: 20 } };
+  const ratings = { z: { downloads: 3, votes: 1, average: 5, score: 4.1, comments: 0 }, b: { downloads: 20 },
+    a: { downloads: 0, votes: 40, average: 4.6, score: 4.5, comments: 2 } };
   const ids = (how) => sort(some, ratings, how).map((one) => one.id).join(" ");
   assert.equal(ids("downloads"), "b z a constructor");
   assert.equal(ids("newest"), "z a b constructor");
   assert.equal(ids("name"), "a constructor b z");
+  assert.equal(ids("best"), "a z constructor b", "without votes last, by name");
   assert.equal(some[0].id, "b", "the list itself stays as it is");
+});
+
+test("a pack without votes has no rating", () => {
+  const rated = { downloads: 1, votes: 2, average: 4.5, score: 4, comments: 0 };
+  const ratings = { "end-of-dragons": rated, b: { downloads: 3 } };
+  assert.equal(ratingOf(pack(), ratings), rated);
+  for (const id of ["b", "c", "constructor"]) assert.equal(ratingOf(pack({ id }), ratings), null);
+});
+
+test("the label of a pack's comments is cut as scripts/ratings.py cuts it", () => {
+  assert.equal(ratedLabel("end-of-dragons"), "rated:end-of-dragons");
+  assert.equal(ratedLabel("a".repeat(60)), "rated:" + "a".repeat(44));
 });

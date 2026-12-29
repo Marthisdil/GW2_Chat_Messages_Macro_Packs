@@ -91,3 +91,15 @@ Reports come in as issues with the label `report`.
 
 GitHub says that the pull request has a conflict? Then `main` changed in the meantime: run the workflow
 again with the same id, and approve it again.
+
+## Ratings
+
+Players rate packs with a form too. A script counts them, so there's nothing to approve. Their issues have
+the label `rating`, and also `rated:<the pack's id>` when there's a comment.
+
+- **A bad comment** (see "Refuse it when it has"): edit the issue and take the text out, but leave the
+  headings. The vote stays. The old text is still under **edited** at the top of the issue: open it there and
+  choose **Delete revision from history**. Or I delete the whole issue, which takes the vote out too.
+- **A vote that shouldn't count,** for example when somebody rates with several accounts: take the label
+  `rating` off the issue. It's gone from the website when that's made the next time, within a day.
+- **A low rating** isn't a bad comment. It stays.

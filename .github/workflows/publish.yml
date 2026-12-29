@@ -3,7 +3,7 @@ name: Publish
 
 # Makes a release of every approved version on main that has none yet, then the lists and the website.
 # A run that stopped half way is finished by the next one: at the latest by the daily one, which is
-# also there for the download counts.
+# also there for the download counts. After a rating rate.yml starts it, and it counts all of them again.
 on:
   push:
     branches: [main]

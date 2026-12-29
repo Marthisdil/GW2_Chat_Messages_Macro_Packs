@@ -41,7 +41,16 @@ fixing, I'll write to you on the issue you sent it with.
 
 ## Rate a pack
 
-That comes later.
+You need a GitHub account. Choose the pack on
+[the website](https://marthisdil.github.io/GW2_Chat_Messages_Macro_Packs/) and click **Rate this pack**. The
+form already has the pack's id: give it 1 to 5 (5 is the best), write a comment if you like, and send it.
+
+- **Everyone can read your rating and your comment.** Write about the pack only, not about other players.
+- Your issue is closed by itself, and the website shows the new average a few minutes later. If something
+  was wrong, a comment says what: edit your issue, and it's read again.
+- You have one vote for each pack. To change it, edit your issue or send the form again: the newest one
+  counts.
+- You can't rate a pack that you shared yourself.
 
 ## Report a pack
 

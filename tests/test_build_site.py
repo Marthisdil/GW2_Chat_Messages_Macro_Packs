@@ -163,6 +163,32 @@ class TheLists(SiteCase):
         self.assertEqual(self.read("ratings.json")["packs"],
                          {"raids": {"downloads": 35}, "raids-2": {"downloads": 70}})
 
+    def rate(self, number, account, pack_id, stars, comment="_No response_"):
+        self.api.add_issue(number, f"### Pack\n\n{pack_id}\n\n### Rating\n\n{stars}\n\n### Comment\n\n{comment}",
+                           ("rating",), state="closed", user=(account, "secret-account"))
+
+    def test_ratings(self):
+        self.publish()
+        self.publish(8, name="Good one", made=OTHER)
+        self.submit(9, name="Not published", made=pack([macro("New", line("New"))]), approve=None)
+        self.api.releases[0]["assets"][0]["download_count"] = 5
+        self.rate(20, 901, "library-test", 5, "Secret comment")
+        self.rate(21, 902, "library-test", 4)
+        self.rate(22, 901, "not-published", 1)
+        self.assertEqual(self.build(), [])
+        self.assertEqual(self.read("ratings.json")["packs"], {
+            "good-one": {"downloads": 0},
+            "library-test": {"downloads": 5, "votes": 2, "average": 4.5, "score": 4.5, "comments": 1}})
+        for path in self.out.rglob("*"):
+            if path.is_file():
+                self.assertNotRegex(path.read_text(encoding="utf-8").lower(), "secret|90[12]")
+
+    def test_the_submitters_own_rating(self):
+        self.publish()  # by account 1
+        self.rate(20, 1, "library-test", 5)
+        self.build()
+        self.assertEqual(self.read("ratings.json")["packs"], {"library-test": {"downloads": 0}})
+
     def test_too_big(self):
         self.publish()
         with mock.patch("build_site.MAX_LIST", 300), self.assertRaisesRegex(RuntimeError, "packs.json"):
@@ -220,7 +246,7 @@ class WhatCounts(SiteCase):
         self.deploy()
         with mock.patch.object(self.api, "get", wraps=self.api.get) as asked:
             self.assertEqual(self.build(), [])
-        self.assertEqual([call.args for call in asked.call_args_list], [("releases",)])
+        self.assertEqual([call.args for call in asked.call_args_list], [("releases",), ("issues",)])
         self.assertEqual(self.listed(), ["good-one", "library-test"])
 
     def test_the_website_knows_only_what_it_lists(self):
@@ -284,6 +310,20 @@ class WhatCounts(SiteCase):
         self.assertEqual((self.out / "packs.json").read_bytes(), before)
 
 
+    def test_without_the_ratings_nothing_changes(self):  # and not: nobody has rated anything
+        self.build()
+        before = (self.out / "ratings.json").read_bytes()
+        real = self.api.get_all
+
+        def get_all(path, /, **query):
+            if path == "issues":
+                raise ApiError(502, "made up")
+            return real(path, **query)
+        with mock.patch.object(self.api, "get_all", get_all), self.assertRaises(ApiError):
+            self.build()
+        self.assertEqual((self.out / "ratings.json").read_bytes(), before)
+
+
 class TheEarlierVersion(SiteCase):
     """It stays on the website while the version on main has no release."""
 
@@ -335,6 +375,14 @@ class TheEarlierVersion(SiteCase):
         self.api.releases[-1]["assets"][0]["download_count"] = 5
         self.stays()
         self.assertEqual(self.read("ratings.json")["packs"]["library-test"], {"downloads": 5})
+
+    def test_its_ratings_still_count(self):
+        self.update()
+        TheLists.rate(self, 20, 5, "library-test", 4)
+        TheLists.rate(self, 21, 1, "library-test", 1)  # the submitter's own
+        self.stays()
+        self.assertEqual(self.read("ratings.json")["packs"]["library-test"],
+                         {"downloads": 0, "votes": 1, "average": 4.0, "score": 4.0, "comments": 0})
 
     def test_not_when_the_website_does_not_list_it(self):
         self.update()

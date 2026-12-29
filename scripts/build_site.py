@@ -22,6 +22,7 @@ from check_packs import ROOT, for_log, read_info
 from github_api import Api, ApiError, Once, fetch
 from packlib import MAX_FILE, PackError, facts, name_tree
 from publish import check_origin, is_whole, retired, split_tag, website
+from ratings import LABEL, count
 
 FORMAT = 1
 MAX_LIST = 4 * 1024 * 1024  # bytes; the addon reads at most 8 MB
@@ -41,7 +42,8 @@ def build(api, packs: Path, commit: str, site: Path, out: Path) -> list[str]:
     releases = api.get_all("releases")
     known, map_names = _present(api)
     listed, problems = {}, []
-    for info, data in _packs(packs):
+    on_main = _packs(packs)
+    for info, data in on_main:
         assets = _files_of(releases, info)
         try:
             if assets:
@@ -52,12 +54,17 @@ def build(api, packs: Path, commit: str, site: Path, out: Path) -> list[str]:
                 print(for_log(f"{info['id']}: version {info['version']} has no release, so an earlier one stays"))
         except PackError as error:
             problems.append(f"{info['id']}: {error}")
-    _write(listed, _downloads(releases), map_names, site, out)
+    votes = count(api.get_all("issues", labels=LABEL, state="all"),
+                  {info["id"]: info for info, _ in on_main if info["id"] in listed})
+    downloads = _downloads(releases)
+    numbers = {pack_id: {"downloads": downloads.get(pack_id, 0), **votes.get(pack_id, {})} for pack_id in listed}
+    _write(listed, numbers, map_names, site, out)
     return problems
 
 
 def build_local(packs: Path, site: Path, out: Path) -> None:
-    _write({info["id"]: (info, data) for info, data in _packs(packs)}, {}, {}, site, out)
+    listed = {info["id"]: (info, data) for info, data in _packs(packs)}
+    _write(listed, {pack_id: {"downloads": 0} for pack_id in listed}, {}, site, out)
 
 
 def _packs(packs: Path) -> list[tuple[dict, bytes]]:
@@ -180,15 +187,14 @@ def _entry(info: dict, data: bytes) -> dict:
             **facts(pack), **needs, "tree": tree}
 
 
-def _write(listed: dict, downloads: dict[str, int], old_names: dict[int, str], site: Path, out: Path) -> None:
+def _write(listed: dict, numbers: dict[str, dict], old_names: dict[int, str], site: Path, out: Path) -> None:
     entries = [_entry(info, data) for info, data in listed.values()]
     names = _map_names(sorted({map_id for entry in entries for map_id in entry["map_ids"]}), old_names)
     for entry in entries:
         entry["maps"] = [{"id": map_id, "name": names[map_id]} for map_id in entry.pop("map_ids")]
     head = {"format": FORMAT, "updated": _now()}
     files = {"packs.json": _compact({**head, "packs": entries}),
-             "ratings.json": _compact({**head, "packs": {pack_id: {"downloads": downloads.get(pack_id, 0)}
-                                                         for pack_id in listed}})}
+             "ratings.json": _compact({**head, "packs": numbers})}
     for name, data in files.items():
         if len(data) > MAX_LIST:
             raise RuntimeError(f"{name} is too big: {len(data)} bytes, at most {MAX_LIST}")

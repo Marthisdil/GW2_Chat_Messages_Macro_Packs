@@ -28,7 +28,9 @@ _No response_
 
 ### Share code
 
-_No response_
+```text
+
+```
 
 ### The pack's file
 

@@ -34,12 +34,13 @@ _EMPTY = "_No response_"  # GitHub's text for a field left empty
 _LINK = re.compile(r"\[[^\n]*\]\((\S+)\)")
 _MAX_LINK = 1000
 _FILE = re.compile(r"https://github\.com/user-attachments/files/[0-9]{1,20}/[A-Za-z0-9._%()+-]{1,900}")
-_USE_THE_FORM = ("This isn't the form any more. Please use the form: open a new issue with \"Share a pack\", or put "
-                 "the headings and the tick boxes back as they were.")
+_SHARE_FORM = "Share a pack"
+_USE_THE_FORM = ("This isn't the form any more. Please use the form: open a new issue with \"{}\", or put its headings "
+                 "and any tick boxes back as they were.")
 
 
-def parse(body: str, labels: list[str]) -> dict[str, str]:
-    """The value under each label. Every label must be there once, in this order."""
+def parse(body: str, labels: list[str], form: str = _SHARE_FORM) -> dict[str, str]:
+    """The value under each label. Every label must be there once, in this order. form: its name, for the PackError."""
     values, current = [], None
     for line in (body or "").replace("\r\n", "\n").replace("\r", "\n").split("\n"):
         heading = line[4:].strip() if line.startswith("### ") else None
@@ -49,9 +50,9 @@ def parse(body: str, labels: list[str]) -> dict[str, str]:
         elif current is not None:
             current.append(line)
         elif line.strip():
-            raise PackError(_USE_THE_FORM)
+            raise PackError(_USE_THE_FORM.format(form))
     if [label for label, _ in values] != list(labels):
-        raise PackError(_USE_THE_FORM)
+        raise PackError(_USE_THE_FORM.format(form))
     texts = {label: "\n".join(lines).strip() for label, lines in values}
     return {label: "" if text == _EMPTY else text for label, text in texts.items()}
 
@@ -90,10 +91,10 @@ def _ticks(text: str, labels: list[str]) -> list[bool]:
     for line in filter(None, map(str.strip, text.split("\n"))):
         found = re.fullmatch(r"- \[([ xX])\] (.*)", line)
         if not found or len(ticks) == len(labels) or found[2] != labels[len(ticks)]:
-            raise PackError(_USE_THE_FORM)
+            raise PackError(_USE_THE_FORM.format(_SHARE_FORM))
         ticks.append(found[1] != " ")
     if len(ticks) != len(labels):
-        raise PackError(_USE_THE_FORM)
+        raise PackError(_USE_THE_FORM.format(_SHARE_FORM))
     return ticks
 
 

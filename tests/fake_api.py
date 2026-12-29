@@ -219,6 +219,13 @@ class FakeApi:
             case ["PATCH", "issues", number]:
                 self.issues[int(number)].update(body)
                 return self.issues[int(number)]
+            case ["PUT", "issues", number, "labels"]:  # these and no others; GitHub makes the ones it doesn't know
+                self._refuse(any(len(name) > 50 for name in body["labels"]))
+                self.issues[int(number)]["labels"] = [{"name": name} for name in body["labels"]]
+                return self.issues[int(number)]["labels"]
+            case ["POST", "actions", "workflows", "publish.yml", "dispatches"]:
+                assert body == {"ref": "main"}
+                return None
             case ["POST", "pulls"]:
                 self._refuse(any(pull["branch"] == body["head"] and pull["repo"] == self.repo and pull["state"] == "open"
                                  for pull in self.pulls.values()) or body["head"] not in self.branches)

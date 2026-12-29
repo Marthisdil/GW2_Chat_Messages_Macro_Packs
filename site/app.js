@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: LGPL-3.0-only
 // The page. Everything in a pack is a stranger's text: it only ever becomes text, never markup.
-import { LANGUAGES, TYPES, downloadsOf, fold, languageOf, matches, sort, typeOf, wordsOf } from "./search.js";
+import {
+  LANGUAGES, TYPES, downloadsOf, fold, languageOf, matches, ratedLabel, ratingOf, sort, typeOf, wordsOf,
+} from "./search.js";
 
 const REPOSITORY = "https://github.com/Marthisdil/GW2_Chat_Messages_Macro_Packs";
 const FORMAT = 1;
@@ -32,6 +34,7 @@ function el(tag, properties = {}, ...children) {
 }
 
 const count = (number, one, many) => `${number.toLocaleString("en")} ${number === 1 ? one : many}`;
+const starsOf = (rating) => `${rating.average.toFixed(1)} of 5`;
 const day = (date) => date.slice(0, 10);
 
 async function read(path) {
@@ -52,10 +55,13 @@ function marksOf(pack) {
 }
 
 function row(pack, why, chosen) {
+  const rating = ratingOf(pack, ratings);
+  const stars = rating && el("span", { className: "rating" },
+    `${starsOf(rating)} (${rating.votes.toLocaleString("en")})`);
   const link = el("a", { href: `#pack=${pack.id}` },
     el("span", { className: "name" }, pack.name), marksOf(pack),
     el("span", { className: "by" }, `by ${pack.author}`),
-    el("span", { className: "downloads" }, count(downloadsOf(pack, ratings), "download", "downloads")),
+    el("span", { className: "numbers" }, stars, stars && " ", count(downloadsOf(pack, ratings), "download", "downloads")),
     why ? el("span", { className: "why" }, `Found in ${why}`) : null);
   if (pack.id === chosen) link.setAttribute("aria-current", "true");
   return el("li", {}, link);
@@ -83,8 +89,8 @@ function chosenId() {
   return id !== undefined && ID.test(id) ? id : "";
 }
 
-function fact(name, value) {
-  return value ? [el("dt", {}, name), el("dd", {}, value)] : [];
+function fact(name, ...value) {
+  return value[0] ? [el("dt", {}, name), el("dd", {}, ...value)] : [];
 }
 
 function schedule(when) {
@@ -175,9 +181,19 @@ function showMessages(pack, place) {
   });
 }
 
+function ratingText(pack) {
+  const rating = ratingOf(pack, ratings);
+  if (!rating) return ["Not rated yet"];
+  const comments = `${REPOSITORY}/issues?q=${encodeURIComponent(`is:issue label:"${ratedLabel(pack.id)}"`)}`;
+  return [`${starsOf(rating)}, from ${count(rating.votes, "player", "players")}`,
+    ...(rating.comments > 0 ? [". ", el("a", { href: comments },
+      `Read ${count(rating.comments, "comment", "comments")}`)] : [])];
+}
+
 function detailsOf(pack) {
   const file = `${REPOSITORY}/releases/download/${pack.id}-v${Number(pack.version)}/${pack.id}.json`;
   const report = `${REPOSITORY}/issues/new?template=report-a-pack.yml&pack=${pack.id}`;
+  const rate = `${REPOSITORY}/issues/new?template=rate-a-pack.yml&pack=${pack.id}`;
   const messages = el("section", { className: "messages" });
   showMessages(pack, messages);
   return [
@@ -187,7 +203,7 @@ function detailsOf(pack) {
     ...(pack.min_addon ? [el("p", { className: "needs" },
       `Needs Chat Messages ${pack.min_addon} or newer, because it holds scheduled macros.`)] : []),
     el("p", { className: "actions" }, el("a", { className: "button", href: file }, "Download"),
-      el("a", { href: report }, "Report a problem")),
+      el("a", { href: rate }, "Rate this pack"), el("a", { href: report }, "Report a problem")),
     el("details", { className: "how" }, el("summary", {}, "How to import the file"), el("ol", {},
       el("li", {}, "Put the downloaded file into ", el("code", {}, "addons\\GW2_Chat_Messages\\imports"),
         " in your Guild Wars 2 folder."),
@@ -200,6 +216,7 @@ function detailsOf(pack) {
       ...fact("Maps", pack.maps.map((map) => map.name || `map ${map.id}`).join(", ")),
       ...fact("Tags", pack.tags.join(", ")),
       ...fact("Version", `${pack.version}, from ${day(pack.updated)}`),
+      ...fact("Rating", ...ratingText(pack)),
       ...fact("Downloads", `${downloadsOf(pack, ratings).toLocaleString("en")} (counted once a day)`),
       ...fact("Id", pack.id)),
     messages,
