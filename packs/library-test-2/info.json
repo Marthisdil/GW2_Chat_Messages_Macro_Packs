@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-29T01:57:57Z",
+  "author": "Marth",
+  "description": "test",
+  "id": "library-test-2",
+  "language": "en",
+  "machine_translated": false,
+  "name": "Library test",
+  "official": false,
+  "submitter": {
+    "id": 98221,
+    "name": "Marthisdil"
+  },
+  "tags": [
+    "test"
+  ],
+  "type": "other",
+  "updated": "2026-12-29T01:57:57Z",
+  "version": 1
+}

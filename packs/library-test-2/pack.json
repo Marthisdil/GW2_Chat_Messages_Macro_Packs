@@ -1,0 +1,2566 @@
+{
+  "chains": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Gather at Windmill Rest for the Marble Owl: stay behind the blue rope, and keep the left side free."
+                  }
+                ],
+                "name": "Step 1",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Leave the path at Quiet Quarry for the Velvet Crab: keep the left side free, and keep the left side free."
+                  }
+                ],
+                "name": "Step 2",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Meet the others by Windmill Rest for the Paper Giant: keep the left side free, and keep the left side free."
+                  }
+                ],
+                "name": "Step 3",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Meet the others by Saltgrass Pier for the Clockwork Goose: bring one lantern each, and turn round at the second flag.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 4",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Leave the path at Windmill Rest for the Paper Giant: wave when you're ready, and keep the left side free."
+                  }
+                ],
+                "name": "Step 5",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Wait near Saltgrass Pier for the Clockwork Goose: wave when you're ready, and wave when you're ready."
+                  }
+                ],
+                "name": "Step 6",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Walk slowly to Amber Terrace for the Biscuit Knight: bring one lantern each, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 7",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Wait near Foggy Orchard for the Clockwork Goose: count to three before you move, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 8",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Split up at Windmill Rest for the Velvet Crab: wave when you're ready, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 9",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Wait near Windmill Rest for the Teapot Golem: keep the left side free, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 10",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Wait near Saltgrass Pier for the Clockwork Goose: nobody touches the bell yet, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 11",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Gather at Quiet Quarry for the Paper Giant: share your soup with the group, and keep the left side free."
+                  }
+                ],
+                "name": "Step 12",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Walk slowly to Tin Bridge for the Paper Giant: turn round at the second flag, and keep the left side free."
+                  }
+                ],
+                "name": "Step 13",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Split up at Quiet Quarry for the Paper Giant: keep the left side free, and count to three before you move."
+                  }
+                ],
+                "name": "Step 14",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meet the others by Tin Bridge for the Biscuit Knight: wave when you're ready, and share your soup with the group."
+                  }
+                ],
+                "name": "Step 15",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Leave the path at Mossy Lantern for the Biscuit Knight: share your soup with the group, and nobody touches the bell yet.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 16",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Gather at Saltgrass Pier for the Velvet Crab: keep the left side free, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 17",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Gather at Amber Terrace for the Marble Owl: share your soup with the group, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 18",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Wait near Windmill Rest for the Marble Owl: bring one lantern each, and share your soup with the group.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 19",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Walk slowly to Quiet Quarry for the Biscuit Knight: turn round at the second flag, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 20",
+                "type": "macro"
+              }
+            ],
+            "name": "Trial event 1",
+            "type": "chain"
+          },
+          {
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Leave the path at Copper Hollow for the Teapot Golem: keep the left side free, and nobody touches the bell yet.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 1",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Walk slowly to Copper Hollow for the Teapot Golem: bring one lantern each, and turn round at the second flag.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 2",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meet the others by Quiet Quarry for the Paper Giant: bring one lantern each, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 3",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Gather at Windmill Rest for the Teapot Golem: share your soup with the group, and keep the left side free."
+                  }
+                ],
+                "name": "Step 4",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Leave the path at Windmill Rest for the Marble Owl: share your soup with the group, and count to three before you move."
+                  }
+                ],
+                "name": "Step 5",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Gather at Saltgrass Pier for the Clockwork Goose: bring one lantern each, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 6",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Gather at Amber Terrace for the Velvet Crab: nobody touches the bell yet, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 7",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Split up at Saltgrass Pier for the Clockwork Goose: nobody touches the bell yet, and keep the left side free."
+                  }
+                ],
+                "name": "Step 8",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Split up at Copper Hollow for the Clockwork Goose: nobody touches the bell yet, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 9",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Walk slowly to Saltgrass Pier for the Marble Owl: stay behind the blue rope, and wave when you're ready."
+                  }
+                ],
+                "name": "Step 10",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Meet the others by Quiet Quarry for the Biscuit Knight: stay behind the blue rope, and keep the left side free.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 11",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Meet the others by Amber Terrace for the Paper Giant: turn round at the second flag, and count to three before you move.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 12",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Meet the others by Saltgrass Pier for the Teapot Golem: nobody touches the bell yet, and wave when you're ready.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 13",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Walk slowly to Foggy Orchard for the Marble Owl: stay behind the blue rope, and turn round at the second flag.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 14",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Gather at Foggy Orchard for the Biscuit Knight: keep the left side free, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 15",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Wait near Foggy Orchard for the Marble Owl: stay behind the blue rope, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 16",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Gather at Tin Bridge for the Clockwork Goose: count to three before you move, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 17",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Meet the others by Amber Terrace for the Teapot Golem: wave when you're ready, and turn round at the second flag.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 18",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Gather at Tin Bridge for the Clockwork Goose: share your soup with the group, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 19",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meet the others by Amber Terrace for the Teapot Golem: keep the left side free, and share your soup with the group."
+                  }
+                ],
+                "name": "Step 20",
+                "type": "macro"
+              }
+            ],
+            "name": "Trial event 2",
+            "type": "chain"
+          },
+          {
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Meet the others by Amber Terrace for the Marble Owl: turn round at the second flag, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 1",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Meet the others by Tin Bridge for the Marble Owl: wave when you're ready, and keep the left side free."
+                  }
+                ],
+                "name": "Step 2",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Gather at Tin Bridge for the Velvet Crab: keep the left side free, and keep the left side free."
+                  }
+                ],
+                "name": "Step 3",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Split up at Amber Terrace for the Marble Owl: stay behind the blue rope, and keep the left side free."
+                  }
+                ],
+                "name": "Step 4",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Leave the path at Amber Terrace for the Marble Owl: keep the left side free, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 5",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Meet the others by Tin Bridge for the Velvet Crab: nobody touches the bell yet, and keep the left side free."
+                  }
+                ],
+                "name": "Step 6",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Split up at Foggy Orchard for the Velvet Crab: count to three before you move, and wave when you're ready."
+                  }
+                ],
+                "name": "Step 7",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Gather at Tin Bridge for the Teapot Golem: stay behind the blue rope, and count to three before you move."
+                  }
+                ],
+                "name": "Step 8",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Split up at Quiet Quarry for the Biscuit Knight: keep the left side free, and count to three before you move."
+                  }
+                ],
+                "name": "Step 9",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Gather at Windmill Rest for the Paper Giant: keep the left side free, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 10",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Split up at Copper Hollow for the Clockwork Goose: keep the left side free, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 11",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Walk slowly to Mossy Lantern for the Teapot Golem: turn round at the second flag, and count to three before you move."
+                  }
+                ],
+                "name": "Step 12",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Split up at Amber Terrace for the Marble Owl: wave when you're ready, and share your soup with the group."
+                  }
+                ],
+                "name": "Step 13",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Split up at Foggy Orchard for the Marble Owl: share your soup with the group, and stay behind the blue rope.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 14",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Leave the path at Copper Hollow for the Teapot Golem: wave when you're ready, and count to three before you move."
+                  }
+                ],
+                "name": "Step 15",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Leave the path at Copper Hollow for the Clockwork Goose: stay behind the blue rope, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 16",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Gather at Quiet Quarry for the Teapot Golem: keep the left side free, and count to three before you move."
+                  }
+                ],
+                "name": "Step 17",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Walk slowly to Foggy Orchard for the Paper Giant: nobody touches the bell yet, and turn round at the second flag.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 18",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Leave the path at Foggy Orchard for the Paper Giant: bring one lantern each, and nobody touches the bell yet.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 19",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Walk slowly to Mossy Lantern for the Biscuit Knight: count to three before you move, and count to three before you move."
+                  }
+                ],
+                "name": "Step 20",
+                "type": "macro"
+              }
+            ],
+            "name": "Trial event 3",
+            "type": "chain"
+          },
+          {
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Walk slowly to Windmill Rest for the Velvet Crab: bring one lantern each, and count to three before you move.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 1",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Leave the path at Quiet Quarry for the Velvet Crab: turn round at the second flag, and keep the left side free."
+                  }
+                ],
+                "name": "Step 2",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Gather at Tin Bridge for the Clockwork Goose: nobody touches the bell yet, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 3",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Split up at Mossy Lantern for the Clockwork Goose: bring one lantern each, and count to three before you move."
+                  }
+                ],
+                "name": "Step 4",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Leave the path at Windmill Rest for the Marble Owl: wave when you're ready, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 5",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Leave the path at Tin Bridge for the Velvet Crab: turn round at the second flag, and bring one lantern each.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 6",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Wait near Amber Terrace for the Paper Giant: keep the left side free, and wave when you're ready."
+                  }
+                ],
+                "name": "Step 7",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Wait near Mossy Lantern for the Paper Giant: wave when you're ready, and bring one lantern each.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 8",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Walk slowly to Amber Terrace for the Clockwork Goose: wave when you're ready, and wave when you're ready."
+                  }
+                ],
+                "name": "Step 9",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Gather at Copper Hollow for the Paper Giant: stay behind the blue rope, and count to three before you move."
+                  }
+                ],
+                "name": "Step 10",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Gather at Foggy Orchard for the Teapot Golem: count to three before you move, and keep the left side free."
+                  }
+                ],
+                "name": "Step 11",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Meet the others by Windmill Rest for the Clockwork Goose: share your soup with the group, and nobody touches the bell yet.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 12",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Gather at Mossy Lantern for the Velvet Crab: bring one lantern each, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 13",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Gather at Foggy Orchard for the Clockwork Goose: count to three before you move, and nobody touches the bell yet.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 14",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Gather at Copper Hollow for the Biscuit Knight: count to three before you move, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 15",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Wait near Tin Bridge for the Marble Owl: stay behind the blue rope, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 16",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Split up at Mossy Lantern for the Clockwork Goose: count to three before you move, and bring one lantern each.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 17",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Wait near Windmill Rest for the Clockwork Goose: count to three before you move, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 18",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Split up at Amber Terrace for the Paper Giant: keep the left side free, and count to three before you move.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 19",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meet the others by Amber Terrace for the Teapot Golem: wave when you're ready, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 20",
+                "type": "macro"
+              }
+            ],
+            "name": "Trial event 4",
+            "type": "chain"
+          },
+          {
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Gather at Amber Terrace for the Clockwork Goose: nobody touches the bell yet, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 1",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Wait near Windmill Rest for the Velvet Crab: bring one lantern each, and keep the left side free.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 2",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Gather at Windmill Rest for the Teapot Golem: wave when you're ready, and wave when you're ready."
+                  }
+                ],
+                "name": "Step 3",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Split up at Mossy Lantern for the Teapot Golem: share your soup with the group, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 4",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Split up at Amber Terrace for the Paper Giant: nobody touches the bell yet, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 5",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Gather at Foggy Orchard for the Teapot Golem: count to three before you move, and wave when you're ready.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 6",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Meet the others by Copper Hollow for the Biscuit Knight: count to three before you move, and count to three before you move.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 7",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Split up at Windmill Rest for the Paper Giant: share your soup with the group, and keep the left side free."
+                  }
+                ],
+                "name": "Step 8",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Gather at Copper Hollow for the Teapot Golem: bring one lantern each, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 9",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Gather at Saltgrass Pier for the Marble Owl: count to three before you move, and share your soup with the group."
+                  }
+                ],
+                "name": "Step 10",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Meet the others by Quiet Quarry for the Velvet Crab: keep the left side free, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 11",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Leave the path at Foggy Orchard for the Teapot Golem: share your soup with the group, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 12",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Leave the path at Quiet Quarry for the Paper Giant: stay behind the blue rope, and stay behind the blue rope.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 13",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Wait near Foggy Orchard for the Teapot Golem: stay behind the blue rope, and share your soup with the group."
+                  }
+                ],
+                "name": "Step 14",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Wait near Mossy Lantern for the Paper Giant: wave when you're ready, and share your soup with the group."
+                  }
+                ],
+                "name": "Step 15",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Wait near Amber Terrace for the Teapot Golem: bring one lantern each, and turn round at the second flag.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 16",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Split up at Windmill Rest for the Marble Owl: turn round at the second flag, and share your soup with the group.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 17",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Wait near Copper Hollow for the Teapot Golem: keep the left side free, and wave when you're ready."
+                  }
+                ],
+                "name": "Step 18",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Gather at Amber Terrace for the Marble Owl: turn round at the second flag, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 19",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Wait near Quiet Quarry for the Velvet Crab: stay behind the blue rope, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 20",
+                "type": "macro"
+              }
+            ],
+            "name": "Trial event 5",
+            "type": "chain"
+          },
+          {
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Split up at Quiet Quarry for the Marble Owl: count to three before you move, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 1",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meet the others by Windmill Rest for the Biscuit Knight: stay behind the blue rope, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 2",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Meet the others by Quiet Quarry for the Teapot Golem: turn round at the second flag, and stay behind the blue rope.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 3",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Split up at Saltgrass Pier for the Biscuit Knight: share your soup with the group, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 4",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Wait near Amber Terrace for the Marble Owl: nobody touches the bell yet, and share your soup with the group."
+                  }
+                ],
+                "name": "Step 5",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Meet the others by Copper Hollow for the Paper Giant: wave when you're ready, and wave when you're ready."
+                  }
+                ],
+                "name": "Step 6",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Leave the path at Quiet Quarry for the Teapot Golem: share your soup with the group, and stay behind the blue rope.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 7",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Wait near Mossy Lantern for the Velvet Crab: wave when you're ready, and bring one lantern each.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 8",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Wait near Quiet Quarry for the Clockwork Goose: keep the left side free, and keep the left side free."
+                  }
+                ],
+                "name": "Step 9",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Leave the path at Tin Bridge for the Paper Giant: wave when you're ready, and share your soup with the group.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 10",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Gather at Quiet Quarry for the Paper Giant: wave when you're ready, and count to three before you move."
+                  }
+                ],
+                "name": "Step 11",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Wait near Mossy Lantern for the Biscuit Knight: keep the left side free, and count to three before you move."
+                  }
+                ],
+                "name": "Step 12",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Split up at Tin Bridge for the Velvet Crab: bring one lantern each, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 13",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Leave the path at Quiet Quarry for the Marble Owl: share your soup with the group, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 14",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Split up at Tin Bridge for the Biscuit Knight: count to three before you move, and bring one lantern each.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 15",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Split up at Foggy Orchard for the Clockwork Goose: nobody touches the bell yet, and keep the left side free."
+                  }
+                ],
+                "name": "Step 16",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Gather at Windmill Rest for the Paper Giant: count to three before you move, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 17",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Wait near Foggy Orchard for the Paper Giant: stay behind the blue rope, and wave when you're ready."
+                  }
+                ],
+                "name": "Step 18",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Walk slowly to Saltgrass Pier for the Paper Giant: share your soup with the group, and keep the left side free."
+                  }
+                ],
+                "name": "Step 19",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meet the others by Copper Hollow for the Velvet Crab: bring one lantern each, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 20",
+                "type": "macro"
+              }
+            ],
+            "name": "Trial event 6",
+            "type": "chain"
+          },
+          {
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Walk slowly to Foggy Orchard for the Teapot Golem: wave when you're ready, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 1",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Gather at Windmill Rest for the Velvet Crab: bring one lantern each, and count to three before you move."
+                  }
+                ],
+                "name": "Step 2",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Split up at Foggy Orchard for the Marble Owl: share your soup with the group, and share your soup with the group."
+                  }
+                ],
+                "name": "Step 3",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Gather at Amber Terrace for the Velvet Crab: keep the left side free, and wave when you're ready."
+                  }
+                ],
+                "name": "Step 4",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Meet the others by Saltgrass Pier for the Biscuit Knight: count to three before you move, and wave when you're ready."
+                  }
+                ],
+                "name": "Step 5",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Wait near Amber Terrace for the Paper Giant: count to three before you move, and share your soup with the group.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 6",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Wait near Mossy Lantern for the Teapot Golem: wave when you're ready, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 7",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Wait near Saltgrass Pier for the Velvet Crab: count to three before you move, and count to three before you move."
+                  }
+                ],
+                "name": "Step 8",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Gather at Amber Terrace for the Biscuit Knight: wave when you're ready, and turn round at the second flag.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 9",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Wait near Quiet Quarry for the Biscuit Knight: keep the left side free, and share your soup with the group.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 10",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Wait near Windmill Rest for the Velvet Crab: keep the left side free, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 11",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Meet the others by Foggy Orchard for the Marble Owl: nobody touches the bell yet, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 12",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Leave the path at Windmill Rest for the Biscuit Knight: wave when you're ready, and wave when you're ready.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 13",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Walk slowly to Saltgrass Pier for the Marble Owl: nobody touches the bell yet, and share your soup with the group."
+                  }
+                ],
+                "name": "Step 14",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Gather at Foggy Orchard for the Paper Giant: nobody touches the bell yet, and stay behind the blue rope.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 15",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Meet the others by Copper Hollow for the Velvet Crab: keep the left side free, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 16",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Walk slowly to Mossy Lantern for the Velvet Crab: wave when you're ready, and count to three before you move."
+                  }
+                ],
+                "name": "Step 17",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Meet the others by Amber Terrace for the Teapot Golem: turn round at the second flag, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 18",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Split up at Windmill Rest for the Velvet Crab: bring one lantern each, and wave when you're ready."
+                  }
+                ],
+                "name": "Step 19",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meet the others by Tin Bridge for the Marble Owl: nobody touches the bell yet, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 20",
+                "type": "macro"
+              }
+            ],
+            "name": "Trial event 7",
+            "type": "chain"
+          },
+          {
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Wait near Amber Terrace for the Velvet Crab: share your soup with the group, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 1",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Split up at Windmill Rest for the Marble Owl: nobody touches the bell yet, and share your soup with the group."
+                  }
+                ],
+                "name": "Step 2",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Split up at Mossy Lantern for the Marble Owl: keep the left side free, and share your soup with the group."
+                  }
+                ],
+                "name": "Step 3",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meet the others by Saltgrass Pier for the Velvet Crab: bring one lantern each, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 4",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Leave the path at Windmill Rest for the Paper Giant: turn round at the second flag, and count to three before you move."
+                  }
+                ],
+                "name": "Step 5",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Gather at Tin Bridge for the Velvet Crab: bring one lantern each, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 6",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Gather at Windmill Rest for the Biscuit Knight: turn round at the second flag, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 7",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Meet the others by Copper Hollow for the Teapot Golem: count to three before you move, and share your soup with the group."
+                  }
+                ],
+                "name": "Step 8",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Leave the path at Windmill Rest for the Velvet Crab: bring one lantern each, and count to three before you move."
+                  }
+                ],
+                "name": "Step 9",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meet the others by Windmill Rest for the Clockwork Goose: nobody touches the bell yet, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 10",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Split up at Quiet Quarry for the Paper Giant: share your soup with the group, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 11",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Gather at Amber Terrace for the Teapot Golem: bring one lantern each, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 12",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Wait near Saltgrass Pier for the Velvet Crab: share your soup with the group, and count to three before you move."
+                  }
+                ],
+                "name": "Step 13",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Leave the path at Copper Hollow for the Paper Giant: share your soup with the group, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 14",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Split up at Amber Terrace for the Paper Giant: bring one lantern each, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 15",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Gather at Copper Hollow for the Marble Owl: keep the left side free, and keep the left side free."
+                  }
+                ],
+                "name": "Step 16",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Split up at Amber Terrace for the Clockwork Goose: wave when you're ready, and turn round at the second flag.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 17",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Gather at Tin Bridge for the Velvet Crab: turn round at the second flag, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 18",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Split up at Quiet Quarry for the Clockwork Goose: nobody touches the bell yet, and keep the left side free."
+                  }
+                ],
+                "name": "Step 19",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Leave the path at Windmill Rest for the Teapot Golem: nobody touches the bell yet, and keep the left side free.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 20",
+                "type": "macro"
+              }
+            ],
+            "name": "Trial event 8",
+            "type": "chain"
+          },
+          {
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Split up at Saltgrass Pier for the Velvet Crab: turn round at the second flag, and share your soup with the group."
+                  }
+                ],
+                "name": "Step 1",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Gather at Amber Terrace for the Clockwork Goose: nobody touches the bell yet, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 2",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Walk slowly to Foggy Orchard for the Biscuit Knight: wave when you're ready, and share your soup with the group."
+                  }
+                ],
+                "name": "Step 3",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Meet the others by Quiet Quarry for the Velvet Crab: stay behind the blue rope, and share your soup with the group.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 4",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Walk slowly to Tin Bridge for the Teapot Golem: nobody touches the bell yet, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 5",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Wait near Amber Terrace for the Biscuit Knight: keep the left side free, and share your soup with the group.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 6",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Walk slowly to Amber Terrace for the Teapot Golem: wave when you're ready, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 7",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Walk slowly to Windmill Rest for the Clockwork Goose: turn round at the second flag, and keep the left side free.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 8",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Wait near Mossy Lantern for the Teapot Golem: turn round at the second flag, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 9",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Meet the others by Amber Terrace for the Marble Owl: keep the left side free, and nobody touches the bell yet.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 10",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Split up at Copper Hollow for the Marble Owl: keep the left side free, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 11",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Walk slowly to Mossy Lantern for the Biscuit Knight: keep the left side free, and share your soup with the group.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 12",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Wait near Tin Bridge for the Marble Owl: wave when you're ready, and keep the left side free.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 13",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Gather at Foggy Orchard for the Paper Giant: count to three before you move, and wave when you're ready."
+                  }
+                ],
+                "name": "Step 14",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Split up at Quiet Quarry for the Biscuit Knight: count to three before you move, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 15",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Split up at Mossy Lantern for the Marble Owl: bring one lantern each, and bring one lantern each.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 16",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Gather at Foggy Orchard for the Velvet Crab: nobody touches the bell yet, and count to three before you move.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 17",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Walk slowly to Foggy Orchard for the Teapot Golem: bring one lantern each, and share your soup with the group.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 18",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Wait near Copper Hollow for the Paper Giant: nobody touches the bell yet, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 19",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Walk slowly to Quiet Quarry for the Marble Owl: nobody touches the bell yet, and share your soup with the group.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 20",
+                "type": "macro"
+              }
+            ],
+            "name": "Trial event 9",
+            "type": "chain"
+          },
+          {
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Split up at Foggy Orchard for the Biscuit Knight: stay behind the blue rope, and turn round at the second flag.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 1",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Gather at Saltgrass Pier for the Clockwork Goose: wave when you're ready, and wave when you're ready.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 2",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meet the others by Windmill Rest for the Paper Giant: keep the left side free, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 3",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Gather at Windmill Rest for the Velvet Crab: nobody touches the bell yet, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 4",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Walk slowly to Mossy Lantern for the Velvet Crab: nobody touches the bell yet, and share your soup with the group."
+                  }
+                ],
+                "name": "Step 5",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Wait near Quiet Quarry for the Biscuit Knight: stay behind the blue rope, and share your soup with the group.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 6",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Leave the path at Tin Bridge for the Teapot Golem: keep the left side free, and wave when you're ready."
+                  }
+                ],
+                "name": "Step 7",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Gather at Quiet Quarry for the Biscuit Knight: bring one lantern each, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 8",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Meet the others by Foggy Orchard for the Biscuit Knight: turn round at the second flag, and share your soup with the group."
+                  }
+                ],
+                "name": "Step 9",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Wait near Saltgrass Pier for the Biscuit Knight: nobody touches the bell yet, and stay behind the blue rope.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 10",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Split up at Saltgrass Pier for the Clockwork Goose: wave when you're ready, and keep the left side free."
+                  }
+                ],
+                "name": "Step 11",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Meet the others by Quiet Quarry for the Teapot Golem: keep the left side free, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 12",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Leave the path at Copper Hollow for the Biscuit Knight: stay behind the blue rope, and share your soup with the group.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 13",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Wait near Saltgrass Pier for the Teapot Golem: wave when you're ready, and wave when you're ready.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 14",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Wait near Foggy Orchard for the Marble Owl: share your soup with the group, and share your soup with the group.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 15",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Gather at Foggy Orchard for the Velvet Crab: stay behind the blue rope, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 16",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Leave the path at Foggy Orchard for the Teapot Golem: bring one lantern each, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 17",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Wait near Saltgrass Pier for the Biscuit Knight: bring one lantern each, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 18",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Leave the path at Foggy Orchard for the Clockwork Goose: share your soup with the group, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 19",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Leave the path at Amber Terrace for the Marble Owl: bring one lantern each, and count to three before you move."
+                  }
+                ],
+                "name": "Step 20",
+                "type": "macro"
+              }
+            ],
+            "name": "Trial event 10",
+            "type": "chain"
+          },
+          {
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Wait near Saltgrass Pier for the Clockwork Goose: stay behind the blue rope, and wave when you're ready.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 1",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Split up at Windmill Rest for the Marble Owl: bring one lantern each, and turn round at the second flag.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 2",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Wait near Mossy Lantern for the Clockwork Goose: bring one lantern each, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 3",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Gather at Quiet Quarry for the Marble Owl: share your soup with the group, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 4",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Leave the path at Windmill Rest for the Marble Owl: nobody touches the bell yet, and share your soup with the group."
+                  }
+                ],
+                "name": "Step 5",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Leave the path at Saltgrass Pier for the Biscuit Knight: bring one lantern each, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 6",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Leave the path at Foggy Orchard for the Velvet Crab: share your soup with the group, and keep the left side free."
+                  }
+                ],
+                "name": "Step 7",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Split up at Quiet Quarry for the Biscuit Knight: bring one lantern each, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 8",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Wait near Quiet Quarry for the Clockwork Goose: keep the left side free, and nobody touches the bell yet.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 9",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Walk slowly to Foggy Orchard for the Clockwork Goose: nobody touches the bell yet, and share your soup with the group.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 10",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Gather at Tin Bridge for the Clockwork Goose: turn round at the second flag, and stay behind the blue rope.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 11",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "map",
+                    "message": "Gather at Foggy Orchard for the Paper Giant: nobody touches the bell yet, and wave when you're ready."
+                  }
+                ],
+                "name": "Step 12",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Walk slowly to Foggy Orchard for the Velvet Crab: wave when you're ready, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 13",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Wait near Mossy Lantern for the Clockwork Goose: bring one lantern each, and count to three before you move."
+                  }
+                ],
+                "name": "Step 14",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Wait near Saltgrass Pier for the Paper Giant: keep the left side free, and count to three before you move."
+                  }
+                ],
+                "name": "Step 15",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Gather at Quiet Quarry for the Teapot Golem: keep the left side free, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 16",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Gather at Quiet Quarry for the Marble Owl: nobody touches the bell yet, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 17",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Walk slowly to Windmill Rest for the Marble Owl: nobody touches the bell yet, and keep the left side free."
+                  }
+                ],
+                "name": "Step 18",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "squad",
+                    "message": "Walk slowly to Windmill Rest for the Teapot Golem: share your soup with the group, and stay behind the blue rope.",
+                    "squad_broadcast": false
+                  }
+                ],
+                "name": "Step 19",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "party",
+                    "message": "Gather at Quiet Quarry for the Marble Owl: stay behind the blue rope, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 20",
+                "type": "macro"
+              }
+            ],
+            "name": "Trial event 11",
+            "type": "chain"
+          },
+          {
+            "children": [
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Meet the others by Mossy Lantern for the Velvet Crab: share your soup with the group, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 1",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Split up at Amber Terrace for the Marble Owl: wave when you're ready, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 2",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Split up at Amber Terrace for the Clockwork Goose: nobody touches the bell yet, and keep the left side free."
+                  }
+                ],
+                "name": "Step 3",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Leave the path at Tin Bridge for the Marble Owl: wave when you're ready, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 4",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Meet the others by Amber Terrace for the Teapot Golem: bring one lantern each, and wave when you're ready."
+                  }
+                ],
+                "name": "Step 5",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Walk slowly to Quiet Quarry for the Biscuit Knight: turn round at the second flag, and wave when you're ready."
+                  }
+                ],
+                "name": "Step 6",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Gather at Saltgrass Pier for the Clockwork Goose: count to three before you move, and wave when you're ready."
+                  }
+                ],
+                "name": "Step 7",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Split up at Quiet Quarry for the Velvet Crab: turn round at the second flag, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 8",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Leave the path at Saltgrass Pier for the Velvet Crab: nobody touches the bell yet, and keep the left side free."
+                  }
+                ],
+                "name": "Step 9",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Leave the path at Saltgrass Pier for the Biscuit Knight: bring one lantern each, and turn round at the second flag."
+                  }
+                ],
+                "name": "Step 10",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Meet the others by Mossy Lantern for the Clockwork Goose: count to three before you move, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 11",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Meet the others by Mossy Lantern for the Velvet Crab: bring one lantern each, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 12",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Meet the others by Amber Terrace for the Biscuit Knight: keep the left side free, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 13",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Wait near Saltgrass Pier for the Biscuit Knight: count to three before you move, and bring one lantern each."
+                  }
+                ],
+                "name": "Step 14",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Walk slowly to Tin Bridge for the Paper Giant: turn round at the second flag, and count to three before you move."
+                  }
+                ],
+                "name": "Step 15",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Meet the others by Mossy Lantern for the Paper Giant: wave when you're ready, and keep the left side free."
+                  }
+                ],
+                "name": "Step 16",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Walk slowly to Foggy Orchard for the Biscuit Knight: wave when you're ready, and share your soup with the group."
+                  }
+                ],
+                "name": "Step 17",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Leave the path at Tin Bridge for the Biscuit Knight: bring one lantern each, and nobody touches the bell yet."
+                  }
+                ],
+                "name": "Step 18",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Leave the path at Copper Hollow for the Biscuit Knight: keep the left side free, and keep the left side free."
+                  }
+                ],
+                "name": "Step 19",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Wait near Quiet Quarry for the Marble Owl: count to three before you move, and keep the left side free."
+                  }
+                ],
+                "name": "Step 20",
+                "type": "macro"
+              },
+              {
+                "lines": [
+                  {
+                    "channel": "say",
+                    "message": "Gather at Saltgrass Pier for the Velvet Crab: share your soup with the group, and stay behind the blue rope."
+                  }
+                ],
+                "name": "Step 21",
+                "type": "macro"
+              }
+            ],
+            "name": "Trial event last",
+            "type": "chain"
+          }
+        ],
+        "name": "Library test",
+        "type": "folder"
+      }
+    ]
+  },
+  "format": 2,
+  "kind": "export",
+  "pack": {
+    "author": "Marth",
+    "id": "library-test-2",
+    "name": "Library test",
+    "version": 1
+  },
+  "root": {
+    "children": []
+  }
+}
