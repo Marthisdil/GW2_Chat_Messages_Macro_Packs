@@ -18,6 +18,7 @@ SHARE = {
     "tags": "Tags",
     "author": "Name to credit",
     "update_of": "New version of a pack",
+    "code": "Share code",
     "file": "The pack's file",
     "translated": "Translation",
     "rules": "Before you send it",
@@ -56,12 +57,20 @@ def parse(body: str, labels: list[str]) -> dict[str, str]:
 
 
 def share_fields(body: str) -> dict:
-    """What the submitter filled in, cleaned. file_url is safe to download, the file itself isn't."""
+    """What the submitter filled in, cleaned. file_url is safe to download, the file itself isn't.
+
+    Either code or file_url is "", never both. The code is as it was pasted: share_code.decode reads it.
+    """
     values = parse(body, list(SHARE.values()))
     form = {field: values[label] for field, label in SHARE.items()}
     translated = _ticks(form["translated"], TRANSLATED)
     if not all(_ticks(form["rules"], RULES)):
         raise PackError(f"Please tick every box under \"{SHARE['rules']}\". A pack can't be published without them.")
+    code, file = _code(form["code"]), form["file"]
+    if code and file:
+        raise PackError("Please use the share code or the file, not both.")
+    if not code and not file:
+        raise PackError("The pack is missing: paste its share code, or drag the .json file into the form.")
     return {
         "name": clean_line(form["name"], "pack's name", *NAME_LENGTH),
         "description": clean_line(form["description"], "description", *DESCRIPTION_LENGTH),
@@ -71,7 +80,8 @@ def share_fields(body: str) -> dict:
         "author": clean_line(form["author"], "name to credit", *AUTHOR_LENGTH),
         "machine_translated": translated[0],
         "update_of": _update_of(form["update_of"]),
-        "file_url": _file_url(form["file"]),
+        "code": code,
+        "file_url": _file_url(file) if file else "",
     }
 
 
@@ -102,9 +112,15 @@ def _update_of(text: str) -> str:
     return pack_id
 
 
+def _code(text: str) -> str:
+    """The code without the fence GitHub puts around it, because the form shows it as a code block."""
+    lines = text.split("\n")
+    if len(lines) > 1 and lines[0] in ("```text", "```") and lines[-1] == "```":
+        text = "\n".join(lines[1:-1]).strip()
+    return "" if text == _EMPTY else text
+
+
 def _file_url(text: str) -> str:
-    if not text:
-        raise PackError("The pack's file is missing. Drag the .json file into the form.")
     if text.count("://") > 1 or "\n" in text:
         raise PackError("Please attach one file only. A pack is one export.")
     link = _LINK.fullmatch(text) if len(text) <= _MAX_LINK else None  # a long text is slow to search
