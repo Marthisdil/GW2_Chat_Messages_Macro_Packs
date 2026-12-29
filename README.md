@@ -19,17 +19,21 @@ German, French and Spanish. All but the English ones are machine-translated.
 You need a GitHub account, but no git.
 
 1. In the game, open the Chat Messages library and right-click a folder, chain or macro > **Export** >
-   **Save as a .json file**.
+   **Copy share code**.
 2. Open the form
    [Share a pack](https://github.com/Marthisdil/GW2_Chat_Messages_Macro_Packs/issues/new?template=share-a-pack.yml),
-   fill it in and drag the file into it.
+   fill it in and paste the code under **Share code**.
 3. A check answers in a comment. If something is wrong, edit your issue and it checks again.
 4. I, or someone who helps me, read the pack. Once it's approved, it's published and your issue gets
    the link.
 
-**Everything you send is public at once, the file too**, even if the pack isn't accepted. Take out
-anything private first, above all other players' names. Notes stay in a pack; hotkeys and link files are
-taken out.
+**Send the file instead** when the pack is too big for a code, or when you want your notes in it: the
+code leaves them out. Choose **Save as a .json file** in the same menu, and drag the file into the form.
+Use the code or the file, not both.
+
+**Everything you send is public at once, the code or the file too**, even if the pack isn't accepted.
+Take out anything private first, above all other players' names. Notes in a file stay in the pack;
+hotkeys and link files are taken out.
 
 **A new version:** use the same form from the same GitHub account, and fill in the pack's id under
 **New version of a pack**. Nobody else can update your pack with the form. If something in it needs

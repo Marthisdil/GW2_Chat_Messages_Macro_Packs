@@ -1,4 +1,5 @@
 # SPDX-License-Identifier: LGPL-3.0-only
+import base64
 import json
 import sys
 import tempfile
@@ -15,6 +16,7 @@ from submission import origins, read
 
 FAKE = [sys.executable, str(ROOT / "tests" / "fake_pack_check.py")]
 GOOD = (SAMPLES / "issue_share.md").read_text(encoding="utf-8")
+FILE = "[end.json](https://github.com/user-attachments/files/123/end.json)"
 PATH = "/user-attachments/files/123/end.json"
 
 
@@ -44,6 +46,31 @@ class Read(unittest.TestCase):
         self.assertEqual(result["fields"]["name"], "Dragon's End: fast run")
         self.assertNotIn("file_url", result["fields"])
         self.assertEqual((self.out / "pack.json").read_bytes(), dump(SAMPLE))
+
+    def with_code(self, text):
+        body = GOOD.replace("### Share code\n\n_No response_", f"### Share code\n\n```text\n{text}\n```")
+        self.api.add_issue(7, body.replace(FILE, "_No response_"))
+
+    def test_a_code(self):
+        sent = {**SAMPLE, "pack": {"id": "end-of-dragons", "version": 1, "name": "x", "author": "y"}}
+        self.file(sent)
+        from_file, pack_from_file = self.read(), (self.out / "pack.json").read_bytes()
+        self.server.seen.clear()
+        self.with_code("CHATMSG1:" + base64.b64encode(dump(sent)).decode())
+        self.assertEqual(self.read(), from_file)
+        self.assertEqual((self.out / "pack.json").read_bytes(), pack_from_file)
+        self.assertEqual(self.server.seen, [])
+
+    def test_a_damaged_code(self):
+        self.with_code("CHATMSG1:e30")
+        result = self.read()
+        self.assertEqual((result["ok"], len(result["errors"])), (False, 1))
+        self.assertIn("damaged", result["errors"][0])
+        self.assertEqual(self.server.seen, [])
+
+    def test_a_code_that_holds_something_else(self):
+        self.with_code("CHATMSG1:" + base64.b64encode(dump({"fake": "refuse"})).decode())
+        self.assertIn("refused at format", self.read()["errors"][0])
 
     def test_points_and_what_was_cleaned(self):
         self.file({**pack(chains=[chain("Meta", macro("Hi", line("/dance")))]), "fake_cleaned": ["Hotkeys"],

@@ -8,6 +8,8 @@ from forms import SHARE, parse, share_fields
 from packlib import LANGUAGES, TYPES, PackError
 
 GOOD = (SAMPLES / "issue_share.md").read_text(encoding="utf-8")
+CODE = "CHATMSG1:e30="
+NO_CODE = "### Share code\n\n_No response_"
 FILE = "[end.json](https://github.com/user-attachments/files/123/end.json)"
 
 
@@ -41,7 +43,7 @@ class ShareFields(unittest.TestCase):
             "name": "Dragon's End: fast run",
             "description": "Callouts for a fast Dragon's End, one chain from the camp to Soo-Won.",
             "type": "metas", "language": "en", "tags": ["meta", "jade sea", "soo-won"], "author": "Some Player",
-            "machine_translated": False, "update_of": "",
+            "machine_translated": False, "update_of": "", "code": "",
             "file_url": "https://github.com/user-attachments/files/123/end.json"})
 
     def test_windows_line_breaks(self):
@@ -58,6 +60,31 @@ class ShareFields(unittest.TestCase):
     def test_update_of_something_that_cant_be_an_id(self):
         after = "### New version of a pack\n\n"
         self.refused(changed(after + "_No response_", after + "../@x"), "New version")
+
+    def with_code(self, text, file="_No response_"):
+        return changed(NO_CODE, f"### Share code\n\n{text}").replace(FILE, file)
+
+    def test_a_code(self):
+        for text in (f"```text\n{CODE}\n```", f"```\n{CODE}\n```", CODE):
+            with self.subTest(text):
+                fields = share_fields(self.with_code(text))
+                self.assertEqual((fields["code"], fields["file_url"]), (CODE, ""))
+
+    def test_a_code_in_lines(self):
+        self.assertEqual(share_fields(self.with_code("```text\nCHATMSG1:\n\ne30=\n```"))["code"], "CHATMSG1:\n\ne30=")
+
+    def test_a_fence_that_was_pasted_stays(self):  # the code is then refused, not guessed
+        self.assertEqual(share_fields(self.with_code(f"```text\n```\n{CODE}\n```\n```"))["code"], f"```\n{CODE}\n```")
+
+    def test_no_code(self):
+        for empty in ("_No response_", "", "```text\n\n```", "```text\n```", "```\n```", "```text\n_No response_\n```"):
+            with self.subTest(empty):
+                fields = share_fields(self.with_code(empty, FILE))
+                self.assertEqual((fields["code"], fields["file_url"][-8:]), ("", "end.json"))
+                self.refused(self.with_code(empty), "missing")
+
+    def test_a_code_and_a_file(self):
+        self.refused(self.with_code(f"```text\n{CODE}\n```", FILE), "not both")
 
     def test_file_names(self):
         for name in ("end.json", "My%20pack.json", "end.(2).json", "a+b_c-d.json"):
@@ -86,7 +113,8 @@ class ShareFields(unittest.TestCase):
 
     def test_crafted_values_take_no_time(self):  # an issue holds up to 65,536 characters
         many_tags = ",".join(f"{number:x}" for number in range(13_000))
-        for old, new in ((FILE, "[" + "](" * 30_000), (FILE, "[](" * 20_000), ("Meta, Jade Sea, soo-won", many_tags)):
+        for old, new in ((FILE, "[" + "](" * 30_000), (FILE, "[](" * 20_000), ("Meta, Jade Sea, soo-won", many_tags),
+                         (NO_CODE, "### Share code\n\n" + "```text\n" * 7_000)):
             started = time.perf_counter()
             self.refused(changed(old, new))
             self.assertLess(time.perf_counter() - started, 0.5, new[:9])
@@ -126,6 +154,12 @@ class TheFormItself(unittest.TestCase):
     def test_labels(self):
         self.assertEqual(self.values(r"^      label: (.*)$"), list(SHARE.values()))
         self.assertEqual(self.values(r"^    id: (.*)$"), list(SHARE))
+
+    def test_a_code_or_a_file(self):  # so GitHub can't insist on one, and has to leave the code as it is
+        fields = {part.split("\n")[0]: part for part in self.form.split("    id: ")}
+        self.assertIn("      render: text\n", fields["code"])
+        for field in ("code", "file"):
+            self.assertIn("      required: false\n", fields[field])
 
     def test_choices(self):
         self.assertEqual(self.values(r"^        - (?!label:)(.*)$"), [*TYPES.values(), *LANGUAGES.values()])

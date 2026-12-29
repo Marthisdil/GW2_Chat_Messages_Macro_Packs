@@ -5,7 +5,7 @@
     py scripts/submission.py apply <issue> <read's out folder>
     py scripts/submission.py withdraw <issue>
 
-read has no right to write anything on GitHub. It reads the issue and its file, checks them, and leaves
+read has no right to write anything on GitHub. It reads the issue and its file or share code, checks them, and leaves
 what it found in the out folder. apply believes none of that: it checks it again, answers in a comment,
 and opens or updates the pack's pull request. withdraw closes that again when the issue is closed.
 """
@@ -20,6 +20,7 @@ from contents import contents_md, cut_md, md_code, md_list, points, points_md
 from forms import SHARE, share_fields
 from github_api import Api, ApiError, download
 from packlib import MAX_FILE, SECTIONS, PackError, check_info, dump, make_id, marked, name_tree, sections, valid_id
+from share_code import decode
 
 MAX_NAMES = 32 * 1024  # of a pack in packs.json
 LABEL = "pack"
@@ -51,7 +52,8 @@ def read(api, issue: int, command: list[str], out: Path) -> None:
     body = _open_submission(api, issue)["body"]  # as it is now, not as it was when the workflow started
     try:
         fields = share_fields(body)
-        data = download(fields.pop("file_url"), MAX_FILE)
+        code, file_url = fields.pop("code"), fields.pop("file_url")
+        data = decode(code) if code else download(file_url, MAX_FILE)
         result["fields"] = fields
         checked, pack = run_check(command, data, fields["name"], load_pin()["max_format"])
         result.update(errors=checked["errors"], cleaned=checked["cleaned"])
@@ -366,7 +368,8 @@ def _refused(errors: list[str], cleaned: list[str]) -> str:
     return "\n\n".join([
         "Your pack can't be taken like this:", md_list([md_code(text) for text in errors], 40_000),
         "To fix it, edit this issue (**...** at the top right of your text, then **Edit**). It's checked again a few "
-        "minutes after you save. For another file, delete the old one's line and drag the new one there.",
+        "minutes after you save. For another share code or file, delete the old one and put the new one there. To change "
+        "from one to the other, also delete the words `_No response_` where the new one goes.",
         *_cleaned(cleaned)])
 
 

@@ -122,6 +122,10 @@ class NewPack(Case):
 
 
 class Refused(Case):
+    def test_how_to_change_from_a_code_to_a_file(self):
+        self.apply(errors=["The share code is too long."])
+        self.assertIn("`_No response_`", self.comment())
+
     def test_it_only_gets_a_comment(self):
         self.apply(errors=["Hi, line 1: too long.", "Another."])
         self.assertIn("Hi, line 1: too long.", self.comment())
