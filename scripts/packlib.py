@@ -206,6 +206,7 @@ def _check_node(node, section: str, level: int, in_chain: bool = False) -> None:
     maps, modes = node.get("map_ids", []), node.get("game_modes", [])
     _require(isinstance(maps, list) and all(_is_int(map_id) for map_id in maps))
     _require(isinstance(modes, list) and all(isinstance(m, str) and m in GAME_MODES for m in modes))
+    _require(isinstance(node.get("schedule", {}), dict))
     for note in ("note", "chain_note"):
         _require(isinstance(node.get(note, ""), str))
     if kind == "macro":

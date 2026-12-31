@@ -201,7 +201,7 @@ function detailsOf(pack) {
     el("p", { className: "by" }, `by ${pack.author} `, marksOf(pack)),
     el("p", { className: "description" }, pack.description),
     ...(pack.min_addon ? [el("p", { className: "needs" },
-      `Needs Chat Messages ${pack.min_addon} or newer, because it holds scheduled macros.`)] : []),
+      `Needs Chat Messages ${pack.min_addon} or newer for its scheduled macros and their sounds.`)] : []),
     el("p", { className: "actions" }, el("a", { className: "button", href: file }, "Download"),
       el("a", { href: rate }, "Rate this pack"), el("a", { href: report }, "Report a problem")),
     el("details", { className: "how" }, el("summary", {}, "How to import the file"), el("ol", {},

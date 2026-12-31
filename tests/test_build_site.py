@@ -105,6 +105,14 @@ class TheLists(SiteCase):
         self.assertEqual({one["id"]: one.get("min_addon") for one in self.read()["packs"]},
                          {"empty": None, "timed": "2026.12.26.0130"})
 
+    def test_a_scheduled_macros_sound_needs_an_even_newer_addon(self):
+        for issue, sound in enumerate(("chimes", "default", "off"), 7):  # an older addon knows none of them
+            timed = macro("Timed", line("Now"), schedule={"kind": "every", "every_min": 5, "sound": sound})
+            self.publish(issue, name=f"With {sound}", made=pack(scheduled=[folder("Times", timed)]))
+        self.build()
+        self.assertEqual({one["id"]: one.get("min_addon") for one in self.read()["packs"]},
+                         dict.fromkeys(("with-chimes", "with-default", "with-off"), "2026.12.28.2303"))
+
     def test_nothing_about_the_submitters_account(self):
         self.publish(by=(987654321, "secret-account"))
         self.build()

@@ -20,7 +20,7 @@ from urllib.parse import urlsplit
 
 from check_packs import ROOT, for_log, read_info
 from github_api import Api, ApiError, Once, fetch
-from packlib import MAX_FILE, PackError, facts, name_tree
+from packlib import MAX_FILE, PackError, facts, name_tree, nodes
 from publish import check_origin, is_whole, retired, split_tag, website
 from ratings import LABEL, count
 
@@ -31,6 +31,7 @@ MAPS_HOST, MAPS_PATH = "api.guildwars2.com", "/v2/maps?lang=en&ids="
 MAPS_AT_ONCE = 200  # the most that the API gives
 MAX_MAP_NAME = 100
 SCHEDULED_SINCE = "2026.12.26.0130"  # the addon's first release that reads scheduled macros (export format 3)
+SOUNDS_SINCE = "2026.12.28.2303"  # and the first that reads their sounds: an older one goes by its settings
 _KEPT = ("id", "name", "description", "type", "language", "tags", "author", "version", "added", "updated",
          "official", "machine_translated")  # of info.json: nothing about the submitter's account
 _TROUBLE = (ApiError, PackError, OSError, http.client.HTTPException, ValueError, RecursionError)
@@ -183,6 +184,8 @@ def _entry(info: dict, data: bytes) -> dict:
     pack = json.loads(data)
     tree = name_tree(pack)  # without the sections that hold nothing
     needs = {"min_addon": SCHEDULED_SINCE} if "scheduled" in tree else {}
+    if any("sound" in node.get("schedule", {}) for node in nodes(pack)):
+        needs = {"min_addon": SOUNDS_SINCE}
     return {**{field: info[field] for field in _KEPT}, "size": len(data), "sha256": hashlib.sha256(data).hexdigest(),
             **facts(pack), **needs, "tree": tree}
 
