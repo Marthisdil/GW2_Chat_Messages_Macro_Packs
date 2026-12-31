@@ -164,7 +164,9 @@ class NameTree(unittest.TestCase):
                     pack([macro("x", line("a", whisper_to=1))]), pack([macro("x", note=1)]),
                     pack([], [chain("x", chain_note=[])]), pack([macro("x", map_ids=["1"])]),
                     pack([macro("x", map_ids=[True])]), pack([macro("x", game_modes=["nope"])]),
-                    pack([macro("x", cooldown_sec="5")]), pack([deep])):
+                    pack([macro("x", cooldown_sec="5")]), pack([deep]),
+                    pack(scheduled=[macro("x", schedule="sound")]), pack(scheduled=[macro("x", schedule=None)]),
+                    pack(scheduled=[folder("x", schedule=None)])):
             with self.subTest(bad), self.assertRaises(PackError):
                 name_tree(bad)
             with self.subTest(bad), self.assertRaises(PackError):
