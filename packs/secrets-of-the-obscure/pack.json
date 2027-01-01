@@ -4,7 +4,7 @@
       {
         "children": [
           {
-            "chain_note": "Secrets of the Obscure pack: Skywatch Archipelago: Wizard's Tower (Skywatch Archipelago, map 1510).\nStarts (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Unlocking the Wizard's Tower 3221803, event timer data 3217039.\nBuilt 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:52 UTC).",
+            "chain_note": "Secrets of the Obscure pack: Skywatch Archipelago: Wizard's Tower (Skywatch Archipelago, map 1510).\nStarts (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00\nGenerated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nSource wiki pages (revision): Unlocking the Wizard's Tower 3221803, event timer data 3217039.\nBuilt 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:52 UTC).",
             "children": [
               {
                 "lines": [
@@ -79,7 +79,7 @@
             "type": "chain"
           },
           {
-            "chain_note": "Secrets of the Obscure pack: Amnytas: The Defense of Amnytas (Amnytas, map 1517).\nStarts (UTC): 00:00 02:00 04:00 06:00 08:00 10:00 12:00 14:00 16:00 18:00 20:00 22:00\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The Defense of Amnytas 3221800, event timer data 3217039.\nBuilt 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:52 UTC).",
+            "chain_note": "Secrets of the Obscure pack: Amnytas: The Defense of Amnytas (Amnytas, map 1517).\nStarts (UTC): 00:00 02:00 04:00 06:00 08:00 10:00 12:00 14:00 16:00 18:00 20:00 22:00\nGenerated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nSource wiki pages (revision): The Defense of Amnytas 3221800, event timer data 3217039.\nBuilt 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:52 UTC).",
             "children": [
               {
                 "lines": [
@@ -143,7 +143,7 @@
             "type": "chain"
           },
           {
-            "chain_note": "Secrets of the Obscure pack: Inner Nayos: The Road to Heitor (Inner Nayos, map 1526).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The Road to Heitor 3094490, event timer data 3217039.\nBuilt 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:52 UTC).",
+            "chain_note": "Secrets of the Obscure pack: Inner Nayos: The Road to Heitor (Inner Nayos, map 1526).\nGenerated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nSource wiki pages (revision): The Road to Heitor 3094490, event timer data 3217039.\nBuilt 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:52 UTC).",
             "children": [
               {
                 "lines": [
@@ -196,7 +196,7 @@
             "type": "chain"
           },
           {
-            "chain_note": "Secrets of the Obscure pack: Inner Nayos: The Fangs That Gnash (Inner Nayos, map 1526).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: The Fangs That Gnash 3080360, event timer data 3217039.\nBuilt 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:52 UTC).",
+            "chain_note": "Secrets of the Obscure pack: Inner Nayos: The Fangs That Gnash (Inner Nayos, map 1526).\nGenerated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nSource wiki pages (revision): The Fangs That Gnash 3080360, event timer data 3217039.\nBuilt 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:52 UTC).",
             "children": [
               {
                 "lines": [
@@ -260,7 +260,7 @@
             "type": "chain"
           },
           {
-            "chain_note": "Secrets of the Obscure pack: Inner Nayos: Into the Spider's Lair (Inner Nayos, map 1526).\nFacts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nWiki revisions: Into the Spider's Lair 3117449, event timer data 3217039.\nBuilt 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:52 UTC).",
+            "chain_note": "Secrets of the Obscure pack: Inner Nayos: Into the Spider's Lair (Inner Nayos, map 1526).\nGenerated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.\nSource wiki pages (revision): Into the Spider's Lair 3117449, event timer data 3217039.\nBuilt 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:52 UTC).",
             "children": [
               {
                 "lines": [
@@ -346,7 +346,7 @@
     "author": "Chat Messages",
     "id": "secrets-of-the-obscure",
     "name": "Secrets of the Obscure",
-    "version": 2
+    "version": 3
   },
   "root": {
     "children": []

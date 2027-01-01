@@ -2,7 +2,7 @@
 
 `Callouts for the metas of Castora, from Hammerhart Rumble to Depths of Cruelty.`
 
-By `Chat Messages`. Metas and world bosses, French. Version 2.
+By `Chat Messages`. Metas and world bosses, French. Version 3.
 
 ## Chains
 
@@ -11,9 +11,9 @@ Folder: Visions of Eternity (FR)
   Chain: Rive aux épaves : Bagarre des Cerf-marteau (maps: 1595)
     Note: Pack Visions of Eternity (FR) : Rive aux épaves : Bagarre des Cerf-marteau (Rive aux épaves, carte 1595).
     Note: Début (UTC): 00:40 02:40 04:40 06:40 08:40 10:40 12:40 14:40 16:40 18:40 20:40 22:40
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Hammerhart Rumble! 3221796, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:50 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Hammerhart Rumble! 3221796, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:50 UTC).
     Macro: Rassemblement
       [Map] Bagarre des Cerf-marteau bientôt aux Vallons sinueux ! Rejoignez l'escouade au Pub Canach [&BJEPAAA=] Le téléporteur "Found" dans la réserve du pub vous y mène vite.
     Macro: Polarité
@@ -27,9 +27,9 @@ Folder: Visions of Eternity (FR)
   Chain: Bois étoilé : Secrets du Bois (maps: 1593)
     Note: Pack Visions of Eternity (FR) : Bois étoilé : Secrets du Bois (Bois étoilé, carte 1593).
     Note: Début (UTC): 01:40 03:40 05:40 07:40 09:40 11:40 13:40 15:40 17:40 19:40 21:40 23:40
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Secrets of the Weald 3221797, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:50 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Secrets of the Weald 3221797, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:50 UTC).
     Macro: Rassemblement
       [Map] Secrets du Bois bientôt au Cloître des étoiles ! Rejoignez l'escouade à l'expédition du Prieuré [&BJ4PAAA=]
     Macro: Excavators
@@ -43,9 +43,9 @@ Folder: Visions of Eternity (FR)
   Chain: Jardin de l'éternité : Shackles of the Ancients (maps: 1622)
     Note: Pack Visions of Eternity (FR) : Jardin de l'éternité : Shackles of the Ancients (Jardin de l'éternité, carte 1622).
     Note: Début (UTC): 01:15 03:15 05:15 07:15 09:15 11:15 13:15 15:15 17:15 19:15 21:15 23:15
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Shackles of the Ancients 3221798, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:50 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Shackles of the Ancients 3221798, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:50 UTC).
     Macro: Rassemblement
       [Map] Shackles of the Ancients bientôt au Jardin de l'éternité ! Rejoignez l'escouade, rassemblement à Repos du pèlerin [&BPwPAAA=]
     Macro: La forge
@@ -59,9 +59,9 @@ Folder: Visions of Eternity (FR)
   Chain: Crevasses aux sources des lignes de force : Depths of Cruelty (maps: 1633)
     Note: Pack Visions of Eternity (FR) : Crevasses aux sources des lignes de force : Depths of Cruelty (Crevasses aux sources des lignes de force, carte 1633).
     Note: Début (UTC): 02:00 05:00 08:00 11:00 14:00 17:00 20:00 23:00
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Depths of Cruelty 3221795, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:50 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Depths of Cruelty 3221795, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:50 UTC).
     Macro: Rassemblement
       [Map] Depths of Cruelty bientôt aux Crevasses aux sources des lignes de force ! Rejoignez l'escouade au Hall d'assemblée [&BDYQAAA=]
     Macro: Failles

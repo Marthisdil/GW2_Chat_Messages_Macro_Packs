@@ -2,7 +2,7 @@
 
 `Callouts for the metas and big events of Grothmar Valley, Bjora Marches and Drizzlewood Coast.`
 
-By `Chat Messages`. Metas and world bosses, French. Version 2.
+By `Chat Messages`. Metas and world bosses, French. Version 3.
 
 ## Chains
 
@@ -11,9 +11,9 @@ Folder: The Icebrood Saga (FR)
   Chain: Vallée de Grothmar : Cérémonie de la flamme sacrée (maps: 1330)
     Note: Pack The Icebrood Saga (FR) : Vallée de Grothmar : Cérémonie de la flamme sacrée (Vallée de Grothmar, carte 1330).
     Note: Début (UTC): 00:10 02:10 04:10 06:10 08:10 10:10 12:10 14:10 16:10 18:10 20:10 22:10
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Ceremony of the Sacred Flame 3221792, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:56 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Ceremony of the Sacred Flame 3221792, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:56 UTC).
     Macro: Rassemblement
       [Map] Cérémonie de la flamme sacrée bientôt en Vallée de Grothmar ! Rejoignez l'escouade à l'effigie du Camp de la Légion de la Flamme, point de passage Forêt de Dalada [&BA4MAAA=]
     Macro: Élémentaire
@@ -27,9 +27,9 @@ Folder: The Icebrood Saga (FR)
   Chain: Vallée de Grothmar : L'apparition du Sanctuaire de la légende funeste (maps: 1330)
     Note: Pack The Icebrood Saga (FR) : Vallée de Grothmar : L'apparition du Sanctuaire de la légende funeste (Vallée de Grothmar, carte 1330).
     Note: Début (UTC): 00:38 02:38 04:38 06:38 08:38 10:38 12:38 14:38 16:38 18:38 20:38 22:38
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : The Haunting of Doomlore Shrine 3221801, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:56 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : The Haunting of Doomlore Shrine 3221801, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:56 UTC).
     Macro: Rassemblement
       [Map] Sanctuaire de la légende funeste bientôt en Vallée de Grothmar ! Rejoignez l'escouade, point de passage Forêt de Dalada [&BA4MAAA=]
     Macro: Escorte
@@ -43,9 +43,9 @@ Folder: The Icebrood Saga (FR)
   Chain: Vallée de Grothmar : Épreuves de la Fosse à limons (maps: 1330)
     Note: Pack The Icebrood Saga (FR) : Vallée de Grothmar : Épreuves de la Fosse à limons (Vallée de Grothmar, carte 1330).
     Note: Début (UTC): 01:05 03:05 05:05 07:05 09:05 11:05 13:05 15:05 17:05 19:05 21:05 23:05
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : The Ooze Pit Trials 3221802, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:56 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : The Ooze Pit Trials 3221802, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:56 UTC).
     Macro: Rassemblement
       [Map] Épreuves de la Fosse à limons bientôt ! Rejoignez l'escouade, point de passage du Sentier de la guerre [&BPgLAAA=]
     Macro: Serment
@@ -59,9 +59,9 @@ Folder: The Icebrood Saga (FR)
   Chain: Vallée de Grothmar : Un concert qui restera dans les annales (maps: 1330)
     Note: Pack The Icebrood Saga (FR) : Vallée de Grothmar : Un concert qui restera dans les annales (Vallée de Grothmar, carte 1330).
     Note: Début (UTC): 01:40 03:40 05:40 07:40 09:40 11:40 13:40 15:40 17:40 19:40 21:40 23:40
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : A Concert for the Ages 3221789, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:56 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : A Concert for the Ages 3221789, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:56 UTC).
     Macro: Rassemblement
       [Map] Un concert qui restera dans les annales bientôt au Roc, à l'est du Sentier de la guerre [&BPgLAAA=] Rejoignez l'escouade et profitez du spectacle !
     Macro: Mini-événements
@@ -73,9 +73,9 @@ Folder: The Icebrood Saga (FR)
   Chain: Frontière de Bjora : Champion du dragon des glaces (maps: 1343)
     Note: Pack The Icebrood Saga (FR) : Frontière de Bjora : Champion du dragon des glaces (Frontière de Bjora, carte 1343).
     Note: Début (UTC): 01:05 03:05 05:05 07:05 09:05 11:05 13:05 15:05 17:05 19:05 21:05 23:05
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Champion of the Ice Dragon 3181481, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:56 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Champion of the Ice Dragon 3181481, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:56 UTC).
     Macro: Rassemblement
       [Map] Drakkar bientôt à la Frontière de Bjora ! Rejoignez l'escouade, point de passage des Eaux calmes [&BDkMAAA=]
     Macro: Repaire
@@ -88,9 +88,9 @@ Folder: The Icebrood Saga (FR)
     Note: Pack The Icebrood Saga (FR) : Frontière de Bjora : Tempêtes hivernales (Frontière de Bjora, carte 1343).
     Note: Fort de Jora (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45
     Note: Éclats (UTC): 00:00 02:00 04:00 06:00 08:00 10:00 12:00 14:00 16:00 18:00 20:00 22:00
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Storms of Winter 3221799, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:56 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Storms of Winter 3221799, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:56 UTC).
     Macro: Rassemblement
       [Map] Tempêtes hivernales bientôt au Fort de Jora ! Rejoignez l'escouade, point de passage Fort de Jora [&BCcMAAA=]
     Macro: Préparatifs
@@ -105,9 +105,9 @@ Folder: The Icebrood Saga (FR)
       [Squad] Le blizzard est passé, le Corbeau protège le fort. Merci à tous !
   Chain: Côte de Bruinebois : sud (Cri de guerre) (maps: 1371)
     Note: Pack The Icebrood Saga (FR) : Côte de Bruinebois : sud (Cri de guerre) (Côte de Bruinebois, carte 1371).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Battle Cry 3212481, Vloxen Mine (meta event) 2097166, Fort Defiance (meta event) 2447114, Leadfoot Village (meta event) 2097167, Petraj Overlook (meta event) 3054196, Port Cascadia (meta event) 2447115, Lighthouse Point (meta event) 3054228, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:56 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Battle Cry 3212481, Vloxen Mine (meta event) 2097166, Fort Defiance (meta event) 2447114, Leadfoot Village (meta event) 2097167, Petraj Overlook (meta event) 3054196, Port Cascadia (meta event) 2447115, Lighthouse Point (meta event) 3054228, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:56 UTC).
     Macro: Rassemblement
       [Map] Sud de Bruinebois (Cri de guerre) ! Rejoignez l'escouade et choisissez un côté, Ouest (Mine de Vlox) ou Est (Belvédère de Petraj). Camp de base [&BGQMAAA=]
     Macro: Ouest
@@ -120,9 +120,9 @@ Folder: The Icebrood Saga (FR)
       [Squad] Les deux côtés se rejoignent au pont de la Croisée du Loup : foncez ! Merci à tous.
   Chain: Côte de Bruinebois : nord (maps: 1371)
     Note: Pack The Icebrood Saga (FR) : Côte de Bruinebois : nord (Côte de Bruinebois, carte 1371).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Alluring Sabotage 3212482, Assault on the Frost Citadel 3135295, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:56 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Alluring Sabotage 3212482, Assault on the Frost Citadel 3135295, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:56 UTC).
     Macro: Rassemblement
       [Map] Nord de Bruinebois ! Rejoignez l'escouade, point de passage du Camp avant [&BHIMAAA=]
     Macro: Tribuns

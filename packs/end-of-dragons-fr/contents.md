@@ -2,7 +2,7 @@
 
 `Callouts for the metas of Cantha, up to the Battle for the Jade Sea with Soo-Won.`
 
-By `Chat Messages`. Metas and world bosses, French. Version 2.
+By `Chat Messages`. Metas and world bosses, French. Version 3.
 
 ## Chains
 
@@ -11,9 +11,9 @@ Folder: End of Dragons (FR)
   Chain: Province de Seitung : Assaut étherlame (maps: 1442)
     Note: Pack End of Dragons (FR) : Province de Seitung : Assaut étherlame (Province de Seitung, carte 1442).
     Note: Début (UTC): 01:30 03:30 05:30 07:30 09:30 11:30 13:30 15:30 17:30 19:30 21:30 23:30
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Aetherblade Assault 3066905, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:10 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Aetherblade Assault 3066905, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:10 UTC).
     Macro: Rassemblement
       [Map] Assaut étherlame bientôt à la Province de Seitung ! Rejoignez l'escouade, point de passage Quartier Daigo [&BGUNAAA=] Le canon de jade au nord-ouest vous envoie au combat.
     Macro: Trois fronts
@@ -25,9 +25,9 @@ Folder: End of Dragons (FR)
   Chain: Néo-Kaineng : Panne totale à Kaineng (maps: 1438)
     Note: Pack End of Dragons (FR) : Néo-Kaineng : Panne totale à Kaineng (Néo-Kaineng, carte 1438).
     Note: Début (UTC): 00:00 02:00 04:00 06:00 08:00 10:00 12:00 14:00 16:00 18:00 20:00 22:00
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Kaineng Blackout 3140144, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:10 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Kaineng Blackout 3140144, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:10 UTC).
     Macro: Rassemblement
       [Map] Panne totale à Kaineng bientôt ! Rejoignez l'escouade, point de passage Quartier des ministères [&BBkNAAA=]
     Macro: Zones électriques
@@ -43,9 +43,9 @@ Folder: End of Dragons (FR)
   Chain: Terres sauvages d'Echovald : guerre des gangs (maps: 1452)
     Note: Pack End of Dragons (FR) : Terres sauvages d'Echovald : guerre des gangs (Terres sauvages d'Echovald, carte 1452).
     Note: Début (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : The Gang War of Echovald 3106374, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:10 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : The Gang War of Echovald 3106374, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:10 UTC).
     Macro: Rassemblement
       [Map] Guerre des gangs d'Echovald bientôt ! Rejoignez l'escouade, point de passage Kropa [&BMwMAAA=]
     Macro: Avant-postes
@@ -59,9 +59,9 @@ Folder: End of Dragons (FR)
   Chain: Terres sauvages d'Echovald : Trembleforêt (maps: 1452)
     Note: Pack End of Dragons (FR) : Terres sauvages d'Echovald : Trembleforêt (Terres sauvages d'Echovald, carte 1452).
     Note: Début (UTC): 01:40 03:40 05:40 07:40 09:40 11:40 13:40 15:40 17:40 19:40 21:40 23:40
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Use the siege turtles to destroy the shield generators as you fight through the fort 3189797, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:10 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Use the siege turtles to destroy the shield generators as you fight through the fort 3189797, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:10 UTC).
     Macro: Rassemblement
       [Map] Trembleforêt bientôt (au début de la nuit de Cantha) ! Rejoignez l'escouade, point de passage de la Porte de jade [&BPkMAAA=]
     Macro: Siege Turtles
@@ -76,9 +76,9 @@ Folder: End of Dragons (FR)
     Note: Pack End of Dragons (FR) : Trépas du dragon : La Bataille de la Mer de Jade (Trépas du dragon, carte 1422).
     Note: Préparatifs (UTC): 00:00 00:13 00:53 02:00 02:13 02:53 04:00 04:13 04:53 06:00 06:13 06:53 08:00 08:13 08:53 10:00 10:13 10:53 12:00 12:13 12:53 14:00 14:13 14:53 16:00 16:13 16:53 18:00 18:13 18:53 20:00 20:13 20:53 22:00 22:13 22:53
     Note: Mer de Jade (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Preparations 3066819, The Battle for the Jade Sea 3116320, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:10 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Preparations 3066819, The Battle for the Jade Sea 3116320, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:10 UTC).
     Macro: Rassemblement
       [Map] Mer de Jade bientôt au Trépas du dragon ! Rejoignez l'escouade et faites les événements de préparation Nord, Centre et Sud : chacun donne une charge pour les coffres.
     Macro: Rendez-vous
@@ -95,9 +95,9 @@ Folder: End of Dragons (FR)
       [Squad] La Mer de Jade est en paix. Merci à tous !
   Chain: Fosse de Gyala : La crise du jade (maps: 1490)
     Note: Pack End of Dragons (FR) : Fosse de Gyala : La crise du jade (Fosse de Gyala, carte 1490).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : The Jade Crisis 2784028, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:10 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : The Jade Crisis 2784028, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:10 UTC).
     Macro: Rassemblement
       [Map] La crise du jade dans la Fosse de Gyala ! Rejoignez l'escouade pour entendre la demande de Chul-Moo, point de passage de la Position du pilier de jade [&BKQNAAA=]
     Macro: Pilier de jade
@@ -112,9 +112,9 @@ Folder: End of Dragons (FR)
       [Squad] Nettoyez les dernières menaces de L'abîme avant la fermeture de la carte. Merci à tous !
   Chain: Pierre Arborea : Club Canach (maps: 1428)
     Note: Pack End of Dragons (FR) : Pierre Arborea : Club Canach (Pierre Arborea, carte 1428).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Club Canach (meta event) 3031164, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:10 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Club Canach (meta event) 3031164, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:10 UTC).
     Macro: Rassemblement
       [Map] Jeux du Club Canach à Pierre Arborea ! Rejoignez l'escouade, point de passage Club Canach [&BHoNAAA=]
     Macro: Course de moas

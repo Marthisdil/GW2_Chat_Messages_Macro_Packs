@@ -2,7 +2,7 @@
 
 `Callouts for the big group events on the core maps, from Queensdale to the temples of Orr. The world bosses have a pack of their own.`
 
-By `Chat Messages`. Metas and world bosses, French. Version 2.
+By `Chat Messages`. Metas and world bosses, French. Version 3.
 
 ## Chains
 
@@ -10,9 +10,9 @@ By `Chat Messages`. Metas and world bosses, French. Version 2.
 Folder: Core Tyria (FR)
   Chain: Les Steppes de la strie flamboyante : L'assaut des Ogres (maps: 20)
     Note: Pack Core Tyria (FR) : Les Steppes de la strie flamboyante : L'assaut des Ogres (Les Steppes de la strie flamboyante, carte 20).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : The Ogre Assault 2713323, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : The Ogre Assault 2713323, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta L'assaut des Ogres : rejoignez l'escouade, rendez-vous près du Fort de Crête-Fendue [&BFEDAAA=]
     Macro: Forts
@@ -23,9 +23,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Les Steppes de la strie flamboyante : La Travée de l'Œil-d'acier (maps: 20)
     Note: Pack Core Tyria (FR) : Les Steppes de la strie flamboyante : La Travée de l'Œil-d'acier (Les Steppes de la strie flamboyante, carte 20).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : The Steeleye Span 2878044, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : The Steeleye Span 2878044, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta La Travée de l'Œil-d'acier : rejoignez l'escouade, rendez-vous près de la Travée de l'Œil-d'acier [&BPoBAAA=]
     Macro: Murs
@@ -36,9 +36,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Plateau de Diessa : La Fête de la viande (maps: 32)
     Note: Pack Core Tyria (FR) : Plateau de Diessa : La Fête de la viande (Plateau de Diessa, carte 32).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : A Celebration of Meat 2646332, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : A Celebration of Meat 2646332, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta La Fête de la viande : rejoignez l'escouade, rendez-vous près du Bloc du boucher [&BF8BAAA=]
     Macro: Fête
@@ -47,9 +47,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Plateau de Diessa : Batailles de la Légion de la Flamme (maps: 32)
     Note: Pack Core Tyria (FR) : Plateau de Diessa : Batailles de la Légion de la Flamme (Plateau de Diessa, carte 32).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Flame Legion Battles 2648312, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Flame Legion Battles 2648312, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Batailles de la Légion de la Flamme : rejoignez l'escouade près du Temple d'Incendio [&BGIBAAA=]
     Macro: Capture
@@ -60,9 +60,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Plateau de Diessa : L'Assaut draguerre (maps: 32)
     Note: Pack Core Tyria (FR) : Plateau de Diessa : L'Assaut draguerre (Plateau de Diessa, carte 32).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : The Dredge Assault 2649518, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : The Dredge Assault 2649518, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta L'Assaut draguerre : rejoignez l'escouade près de la Carrière de Rougefalaise [&BMQDAAA=]
     Macro: Carrière
@@ -73,9 +73,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Champs de ruine : Guerre contre les Ogres (maps: 21)
     Note: Pack Core Tyria (FR) : Champs de ruine : Guerre contre les Ogres (Champs de ruine, carte 21).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Ogre Wars 3180574, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Ogre Wars 3180574, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Guerre contre les Ogres : rejoignez l'escouade près du front du Guet de Gorgesang [&BEwBAAA=]
     Macro: Guets
@@ -86,9 +86,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Montée de Flambecœur : Assaut sur Atrox (maps: 22)
     Note: Pack Core Tyria (FR) : Montée de Flambecœur : Assaut sur Atrox (Montée de Flambecœur, carte 22).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Assault on Atrox: Uniting the Grawl 2791987, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Assault on Atrox: Uniting the Grawl 2791987, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Assaut sur Atrox : rejoignez l'escouade près du front du Camp fortifié d'Atrox [&BB0CAAA=]
     Macro: Grawls
@@ -99,9 +99,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Montée de Flambecœur : Croisée de Buloh (maps: 22)
     Note: Pack Core Tyria (FR) : Montée de Flambecœur : Croisée de Buloh (Montée de Flambecœur, carte 22).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : The Battle for Buloh Crossing 2791989, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : The Battle for Buloh Crossing 2791989, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Croisée de Buloh : rejoignez l'escouade, rendez-vous près du Camp fortifié de Vidius [&BBwCAAA=]
     Macro: Siège
@@ -112,9 +112,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Montée de Flambecœur : Citadelle de la Flamme (maps: 22)
     Note: Pack Core Tyria (FR) : Montée de Flambecœur : Citadelle de la Flamme (Montée de Flambecœur, carte 22).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : The Battle for the Citadel of Flame and Senecus Castrum 2791971, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : The Battle for the Citadel of Flame and Senecus Castrum 2791971, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Citadelle de la Flamme : rejoignez l'escouade, rendez-vous près du Camp fortifié de Sénécus [&BCQCAAA=]
     Macro: Camp fortifié
@@ -125,9 +125,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Montée de Flambecœur : Campagne du Pacte (maps: 22)
     Note: Pack Core Tyria (FR) : Montée de Flambecœur : Campagne du Pacte (Montée de Flambecœur, carte 22).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : The Pact Campaign Against the Flame Legion 2791988, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : The Pact Campaign Against the Flame Legion 2791988, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Campagne du Pacte : rejoignez l'escouade, rendez-vous près du Camp de la Crête de neige [&BCECAAA=]
     Macro: Noyaux
@@ -138,9 +138,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Marais de fer : Dévorer le Stigmate (maps: 25)
     Note: Pack Core Tyria (FR) : Marais de fer : Dévorer le Stigmate (Marais de fer, carte 25).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Devouring the Brand 2726008, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Devouring the Brand 2726008, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Dévorer le Stigmate : rejoignez l'escouade près du Campement du Guet du stigmate [&BOkBAAA=]
     Macro: Allié
@@ -153,9 +153,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Plaines d'Ashford : Combat dans le caveau (maps: 19)
     Note: Pack Core Tyria (FR) : Plaines d'Ashford : Combat dans le caveau (Plaines d'Ashford, carte 19).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Battle in the Vault 3042678, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Battle in the Vault 3042678, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Combat dans le caveau : rejoignez l'escouade près du Domaine de l'ancien Duc (Barradin's Vaults) [&BPgGAAA=]
     Macro: Caveaux
@@ -164,9 +164,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Plaines d'Ashford : La bataille de la Cité d'Ascalon (maps: 19)
     Note: Pack Core Tyria (FR) : Plaines d'Ashford : La bataille de la Cité d'Ascalon (Plaines d'Ashford, carte 19).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : The Battle for Ascalon City 2627031, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : The Battle for Ascalon City 2627031, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta La bataille de la Cité d'Ascalon : rejoignez l'escouade, rendez-vous près de la Cité d'Ascalon [&BIcBAAA=]
     Macro: Statues
@@ -177,9 +177,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Champs de Gendarran : Colonie d'Ascalon (maps: 24)
     Note: Pack Core Tyria (FR) : Champs de Gendarran : Colonie d'Ascalon (Champs de Gendarran, carte 24).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Assault on Ascalon Settlement 2713198, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Assault on Ascalon Settlement 2713198, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Colonie d'Ascalon : rejoignez l'escouade, rendez-vous près de la Colonie d'Ascalon [&BI8BAAA=]
     Macro: Tenir
@@ -190,9 +190,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Hinterlands harathis : Roche du tonnerre (maps: 17)
     Note: Pack Core Tyria (FR) : Hinterlands harathis : Roche du tonnerre (Hinterlands harathis, carte 17).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Assault on Thunder Rock 2806557, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Assault on Thunder Rock 2806557, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Roche du tonnerre : rejoignez l'escouade, rendez-vous près de Grey Gritta [&BKkAAAA=]
     Macro: Sabotage
@@ -203,9 +203,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Collines de Kessex : nord-est (maps: 23)
     Note: Pack Core Tyria (FR) : Collines de Kessex : nord-est (Collines de Kessex, carte 23).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : The Battle for Northeast Kessex Hills 2713409, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : The Battle for Northeast Kessex Hills 2713409, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Collines de Kessex nord-est : rejoignez l'escouade, rendez-vous près des retranchements [&BLkDAAA=]
     Macro: Retranchements
@@ -216,9 +216,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Collines de Kessex : bataille de Fort Salma (maps: 23)
     Note: Pack Core Tyria (FR) : Collines de Kessex : bataille de Fort Salma (Collines de Kessex, carte 23).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : The Battle of Fort Salma 2713606, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : The Battle of Fort Salma 2713606, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta bataille de Fort Salma : rejoignez l'escouade, rendez-vous près de Fort Salma [&BAMAAAA=]
     Macro: Siège
@@ -229,9 +229,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: La Vallée de la reine : La Bataille de Beetletun (maps: 15)
     Note: Pack Core Tyria (FR) : La Vallée de la reine : La Bataille de Beetletun (La Vallée de la reine, carte 15).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : The Battle for Beetletun 2807147, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : The Battle for Beetletun 2807147, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta La Bataille de Beetletun : rejoignez l'escouade, rendez-vous près de Beetletun [&BPoAAAA=]
     Macro: Fermiers
@@ -242,9 +242,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Terres sauvages de Brisban : Centre de Skrittsburgh (maps: 54)
     Note: Pack Core Tyria (FR) : Terres sauvages de Brisban : Centre de Skrittsburgh (Terres sauvages de Brisban, carte 54).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Skrittsburgh Center (meta event) 3209441, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Skrittsburgh Center (meta event) 3209441, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Centre de Skrittsburgh : rejoignez l'escouade, rendez-vous près des tunnels skritts [&BF8AAAA=]
     Macro: Roi
@@ -255,9 +255,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Forêt de Caledon : Champion of the Sun (maps: 34)
     Note: Pack Core Tyria (FR) : Forêt de Caledon : Champion of the Sun (Forêt de Caledon, carte 34).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Champion of the Sun 2712594, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Champion of the Sun 2712594, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Champion of the Sun : rejoignez l'escouade, rendez-vous près des quatre bêtes [&BD8BAAA=]
     Macro: Bêtes
@@ -268,9 +268,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Province de Metrica : Power Overwhelming (maps: 35)
     Note: Pack Core Tyria (FR) : Province de Metrica : Power Overwhelming (Province de Metrica, carte 35).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Power Overwhelming (meta event) 2209801, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Power Overwhelming (meta event) 2209801, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Power Overwhelming : rejoignez l'escouade, rendez-vous près de la centrale [&BEcAAAA=]
     Macro: Golems
@@ -281,9 +281,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Mont Maelström : Toil for the Coil (maps: 39)
     Note: Pack Core Tyria (FR) : Mont Maelström : Toil for the Coil (Mont Maelström, carte 39).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Toil for the Coil 2712863, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Toil for the Coil 2712863, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Toil for the Coil : rejoignez l'escouade près de Gallant's Folly et de la Bobine d'infinité [&BNMCAAA=]
     Macro: Trolls
@@ -294,9 +294,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Marais de Lumillule : Fort Cadence (maps: 53)
     Note: Pack Core Tyria (FR) : Marais de Lumillule : Fort Cadence (Marais de Lumillule, carte 53).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Assault on Fort Cadence 2795001, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Assault on Fort Cadence 2795001, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Fort Cadence : rejoignez l'escouade, rendez-vous près de Fort Cadence [&BMUBAAA=]
     Macro: Plage
@@ -307,9 +307,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Marais de Lumillule : Fabled Djannor (maps: 53)
     Note: Pack Core Tyria (FR) : Marais de Lumillule : Fabled Djannor (Marais de Lumillule, carte 53).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Danger at Fabled Djannor 3176233, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Danger at Fabled Djannor 3176233, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Fabled Djannor : rejoignez l'escouade, rendez-vous près de Fabled Djannor [&BNABAAA=]
     Macro: Défense
@@ -318,9 +318,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Marais de Lumillule : Terres sacrées de Zintl (maps: 53)
     Note: Pack Core Tyria (FR) : Marais de Lumillule : Terres sacrées de Zintl (Marais de Lumillule, carte 53).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Protecting the Zintl Holy Grounds 2713477, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Protecting the Zintl Holy Grounds 2713477, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Terres sacrées de Zintl : rejoignez l'escouade près des Terres sacrées de Zintl [&BMgBAAA=]
     Macro: Avant-postes
@@ -331,9 +331,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Rivage maudit : Portes d'Arah (maps: 62)
     Note: Pack Core Tyria (FR) : Rivage maudit : Portes d'Arah (Rivage maudit, carte 62).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Gates of Arah 3161277, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Gates of Arah 3161277, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Portes d'Arah : rejoignez l'escouade, rendez-vous près de la Crête indiscrète [&BB4DAAA=]
     Macro: Marche
@@ -346,9 +346,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Rivage maudit : Southern Advancement (maps: 62)
     Note: Pack Core Tyria (FR) : Rivage maudit : Southern Advancement (Rivage maudit, carte 62).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Pact Operation Southern Advancement 3191101, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Pact Operation Southern Advancement 3191101, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Southern Advancement : rejoignez l'escouade, rendez-vous près du Camp du pénitent [&BBkDAAA=]
     Macro: Camps
@@ -359,9 +359,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Rivage maudit : Temple of Grenth (maps: 62)
     Note: Pack Core Tyria (FR) : Rivage maudit : Temple of Grenth (Rivage maudit, carte 62).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Temple of Grenth 3011207, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Temple of Grenth 3011207, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Temple of Grenth : rejoignez l'escouade près de la marche vers le Temple of Grenth [&BBsDAAA=]
     Macro: Marche
@@ -372,9 +372,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Rivage maudit : Temple de Melandru (maps: 62)
     Note: Pack Core Tyria (FR) : Rivage maudit : Temple de Melandru (Rivage maudit, carte 62).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Temple of Melandru 2940412, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Temple of Melandru 2940412, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Temple de Melandru : rejoignez l'escouade, rendez-vous près de la Plage de Gavbeorn [&BBoDAAA=]
     Macro: Plage
@@ -387,9 +387,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Saut de Malchor : Produits alchimiques de bauxite (maps: 65)
     Note: Pack Core Tyria (FR) : Saut de Malchor : Produits alchimiques de bauxite (Saut de Malchor, carte 65).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Bashing Bauxite Alchemicals 3228873, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Bashing Bauxite Alchemicals 3228873, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Produits alchimiques de bauxite : rejoignez l'escouade près du site du crash des Soupirs [&BKgCAAA=]
     Macro: Entrée
@@ -400,9 +400,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Saut de Malchor : Cathédrale de la lueur éternelle (maps: 65)
     Note: Pack Core Tyria (FR) : Saut de Malchor : Cathédrale de la lueur éternelle (Saut de Malchor, carte 65).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Cathedral of Eternal Radiance (meta event) 3010814, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Cathedral of Eternal Radiance (meta event) 3010814, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Cathédrale de la lueur éternelle : rejoignez l'escouade près de la cathédrale de Lyssa [&BK0CAAA=]
     Macro: Sceaux
@@ -413,9 +413,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Saut de Malchor : Cathédrale des zéphyrs (maps: 65)
     Note: Pack Core Tyria (FR) : Saut de Malchor : Cathédrale des zéphyrs (Saut de Malchor, carte 65).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Cathedral of Zephyrs (meta event) 3228989, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Cathedral of Zephyrs (meta event) 3228989, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Cathédrale des zéphyrs : rejoignez l'escouade près de l'Autel des tempêtes [&BLACAAA=]
     Macro: Vermoth
@@ -426,9 +426,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Saut de Malchor : Pact troops, move out! (maps: 65)
     Note: Pack Core Tyria (FR) : Saut de Malchor : Pact troops, move out! (Saut de Malchor, carte 65).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Pact troops, move out! 3164966, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Pact troops, move out! 3164966, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Pact Troops, Move Out : rejoignez l'escouade, rendez-vous près de la Colonnade est [&BKkCAAA=]
     Macro: Camps
@@ -437,9 +437,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Saut de Malchor : La voie d'Arah (maps: 65)
     Note: Pack Core Tyria (FR) : Saut de Malchor : La voie d'Arah (Saut de Malchor, carte 65).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : The Path to Arah 2713324, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : The Path to Arah 2713324, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta La voie d'Arah : rejoignez l'escouade, rendez-vous près des Plaines de Karst [&BKcCAAA=]
     Macro: Voie
@@ -448,9 +448,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Saut de Malchor : The Road to Ruin (maps: 65)
     Note: Pack Core Tyria (FR) : Saut de Malchor : The Road to Ruin (Saut de Malchor, carte 65).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : The Road to Ruin 3174652, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : The Road to Ruin 3174652, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta The Road to Ruin : rejoignez l'escouade, rendez-vous près de Wren [&BKwCAAA=]
     Macro: Route
@@ -459,9 +459,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Détroit de la dévastation : Temple de Balthazar (maps: 51)
     Note: Pack Core Tyria (FR) : Détroit de la dévastation : Temple de Balthazar (Détroit de la dévastation, carte 51).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Central Invasion of Orr 2795013, Northern Invasion of Orr 2795024, Southern Invasion of Orr 3007267, Temple of Balthazar 2713510, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Central Invasion of Orr 2795013, Northern Invasion of Orr 2795024, Southern Invasion of Orr 3007267, Temple of Balthazar 2713510, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Temple de Balthazar : rejoignez l'escouade, rendez-vous près du Fort Trinité [&BO4CAAA=]
     Macro: Invasions
@@ -474,9 +474,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Falaises de Hantedraguerre : In Pursuit of Knowledge (maps: 26)
     Note: Pack Core Tyria (FR) : Falaises de Hantedraguerre : In Pursuit of Knowledge (Falaises de Hantedraguerre, carte 26).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : In Pursuit of Knowledge 2712737, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : In Pursuit of Knowledge 2712737, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta In Pursuit of Knowledge : rejoignez l'escouade près des camps du centre [&BF4CAAA=]
     Macro: Camps
@@ -487,9 +487,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Détroit des gorges glacées : Briser la glace (maps: 30)
     Note: Pack Core Tyria (FR) : Détroit des gorges glacées : Briser la glace (Détroit des gorges glacées, carte 30).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Breaking the Ice 3193284, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Breaking the Ice 3193284, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Briser la glace : rejoignez l'escouade, rendez-vous près du Guet du serpent [&BH0CAAA=]
     Macro: Guet
@@ -500,9 +500,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Détroit des gorges glacées : Abetting a Revolution (maps: 30)
     Note: Pack Core Tyria (FR) : Détroit des gorges glacées : Abetting a Revolution (Détroit des gorges glacées, carte 30).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Abetting a Revolution 2712822, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Abetting a Revolution 2712822, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Abetting a Revolution : rejoignez l'escouade, rendez-vous près de Borlynch [&BHoCAAA=]
     Macro: Généraux
@@ -513,9 +513,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Passage de Lornar : Un pirate peu ordinaire (maps: 27)
     Note: Pack Core Tyria (FR) : Passage de Lornar : Un pirate peu ordinaire (Passage de Lornar, carte 27).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : An Unlikely Pirate 3222643, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : An Unlikely Pirate 3222643, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Un pirate peu ordinaire : rejoignez l'escouade, rendez-vous près de Jetsam Isle [&BOgAAAA=]
     Macro: Maîtres d'équipage
@@ -526,9 +526,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Passage de Lornar : Steam Insurgence (maps: 27)
     Note: Pack Core Tyria (FR) : Passage de Lornar : Steam Insurgence (Passage de Lornar, carte 27).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Steam Insurgence 2712823, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Steam Insurgence 2712823, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Steam Insurgence : rejoignez l'escouade, rendez-vous près d'Afgar's Steading [&BFMGAAA=]
     Macro: Portails
@@ -539,9 +539,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Congères d'Antreneige : La Griffe kodan (maps: 31)
     Note: Pack Core Tyria (FR) : Congères d'Antreneige : La Griffe kodan (Congères d'Antreneige, carte 31).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : The Kodan Claw 3171226, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : The Kodan Claw 3171226, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta La Griffe kodan : rejoignez l'escouade près du Son du Chant de l'exode final [&BLwAAAA=]
     Macro: Émissaire
@@ -552,9 +552,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Chutes de la canopée : Lac Nonmoa (maps: 29)
     Note: Pack Core Tyria (FR) : Chutes de la canopée : Lac Nonmoa (Chutes de la canopée, carte 29).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Nonmoa Lake (meta event) 2648846, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Nonmoa Lake (meta event) 2648846, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta Lac Nonmoa : rejoignez l'escouade, rendez-vous près du Lac Nonmoa [&BEkCAAA=]
     Macro: Lac
@@ -563,9 +563,9 @@ Folder: Core Tyria (FR)
       [Squad] Merci à tous d'être venus !
   Chain: Contreforts du voyageur : L'attaque du Dôme de Svanir (maps: 28)
     Note: Pack Core Tyria (FR) : Contreforts du voyageur : L'attaque du Dôme de Svanir (Contreforts du voyageur, carte 28).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Assault on Svanir's Dome 2713197, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Assault on Svanir's Dome 2713197, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:50 UTC avec tools/meta_pack (faits lus le 2026-12-23 04:20 UTC).
     Macro: Rassemblement
       [Map] Méta L'attaque du Dôme de Svanir : rejoignez l'escouade près du Dôme de Svanir [&BHoBAAA=]
     Macro: Tours

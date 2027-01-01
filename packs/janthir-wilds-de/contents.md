@@ -2,7 +2,7 @@
 
 `Callouts for the metas and big events of Janthir, up to A Titanic Voyage in Bava Nisos.`
 
-By `Chat Messages`. Metas and world bosses, German. Version 2.
+By `Chat Messages`. Metas and world bosses, German. Version 3.
 
 ## Chains
 
@@ -10,9 +10,9 @@ By `Chat Messages`. Metas and world bosses, German. Version 2.
 Folder: Janthir Wilds (DE)
   Chain: Tiefland-Küste: Sleuth Brawlfields (maps: 1550)
     Note: Paket Janthir Wilds (DE): Tiefland-Küste: Sleuth Brawlfields (Tiefland-Küste, Karte 1550).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Sleuth Brawlfields 2906827, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:51 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Sleuth Brawlfields 2906827, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:51 UTC).
     Macro: Sammeln
       [Map] Sleuth Brawlfields an der Tiefland-Küste: Kommt zum Zuschauen und Kämpfen in die Kodan-Arena! Kommt in den Trupp.
     Macro: Kämpfe
@@ -26,9 +26,9 @@ Folder: Janthir Wilds (DE)
   Chain: Janthir Syntri: Of Mists and Monsters (maps: 1554)
     Note: Paket Janthir Wilds (DE): Janthir Syntri: Of Mists and Monsters (Janthir Syntri, Karte 1554).
     Note: Beginn (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Of Mists and Monsters 3210976, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:51 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Of Mists and Monsters 3210976, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:51 UTC).
     Macro: Sammeln
       [Map] Bald Of Mists and Monsters in Janthir Syntri! Kommt in den Trupp, Wegmarke Geplagte Ebene [&BCoPAAA=]
     Macro: Aufteilen
@@ -41,9 +41,9 @@ Folder: Janthir Wilds (DE)
       [Squad] Den Titanen bleibt das Festmahl verwehrt. Danke an alle!
   Chain: Nebelbrand-Ödland: Tal der Qual (maps: 1575)
     Note: Paket Janthir Wilds (DE): Nebelbrand-Ödland: Tal der Qual (Nebelbrand-Ödland, Karte 1575).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Survey: Into the Valley of Agony 2947880, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:51 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Survey: Into the Valley of Agony 2947880, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:51 UTC).
     Macro: Sammeln
       [Map] Survey: Into the Valley of Agony (Nord-Lane, Nebelbrand-Ödland)! Kommt in den Trupp, Wegmarke Sammelpunkt der Allianz [&BFAPAAA=]
     Macro: Eskorte
@@ -54,9 +54,9 @@ Folder: Janthir Wilds (DE)
       [Squad] Die Spectral Agony ist vorerst vorbei. Danke an alle!
   Chain: Nebelbrand-Ödland: Wraith's Pass (maps: 1575)
     Note: Paket Janthir Wilds (DE): Nebelbrand-Ödland: Wraith's Pass (Nebelbrand-Ödland, Karte 1575).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Survey: Wraith's Pass 3037218, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:51 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Survey: Wraith's Pass 3037218, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:51 UTC).
     Macro: Sammeln
       [Map] Survey: Wraith's Pass (mittlere Lane, Nebelbrand-Ödland)! Kommt in den Trupp, Wegmarke Sammelpunkt der Allianz [&BFAPAAA=]
     Macro: Vorbereiten
@@ -69,9 +69,9 @@ Folder: Janthir Wilds (DE)
       [Squad] Vermessung geschafft! Danke an alle!
   Chain: Nebelbrand-Ödland: Blood Phenom's Corridor (maps: 1575)
     Note: Paket Janthir Wilds (DE): Nebelbrand-Ödland: Blood Phenom's Corridor (Nebelbrand-Ödland, Karte 1575).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Survey: The Blood Phenom's Corridor 2950408, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:51 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Survey: The Blood Phenom's Corridor 2950408, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:51 UTC).
     Macro: Sammeln
       [Map] Survey: The Blood Phenom's Corridor (Süd-Lane, Nebelbrand-Ödland)! Kommt in den Trupp, Wegmarke Sammelpunkt der Allianz [&BFAPAAA=]
     Macro: Eskorte
@@ -85,9 +85,9 @@ Folder: Janthir Wilds (DE)
   Chain: Bava Nisos: A Titanic Voyage (maps: 1574)
     Note: Paket Janthir Wilds (DE): Bava Nisos: A Titanic Voyage (Bava Nisos, Karte 1574).
     Note: Beginn (UTC): 01:20 03:20 05:20 07:20 09:20 11:20 13:20 15:20 17:20 19:20 21:20 23:20
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: A Titanic Voyage 3158862, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:51 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): A Titanic Voyage 3158862, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:51 UTC).
     Macro: Sammeln
       [Map] Bald A Titanic Voyage in Bava Nisos! Kommt in den Trupp, Wegmarke Mantels Ankunft [&BGEPAAA=]
     Macro: Livia

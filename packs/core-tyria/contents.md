@@ -2,7 +2,7 @@
 
 `Callouts for the big group events on the core maps, from Queensdale to the temples of Orr. The world bosses have a pack of their own.`
 
-By `Chat Messages`. Metas and world bosses, English. Version 2.
+By `Chat Messages`. Metas and world bosses, English. Version 3.
 
 ## Chains
 
@@ -10,9 +10,9 @@ By `Chat Messages`. Metas and world bosses, English. Version 2.
 Folder: Core Tyria
   Chain: Blazeridge: The Ogre Assault (maps: 20)
     Note: Core Tyria pack: Blazeridge: The Ogre Assault (Blazeridge Steppes, map 20).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: The Ogre Assault 2713323, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): The Ogre Assault 2713323, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] The Ogre Assault meta: join the squad and meet near Splintercrest Fort [&BFEDAAA=]
     Macro: Forts
@@ -23,9 +23,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Blazeridge: The Steeleye Span (maps: 20)
     Note: Core Tyria pack: Blazeridge: The Steeleye Span (Blazeridge Steppes, map 20).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: The Steeleye Span 2878044, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): The Steeleye Span 2878044, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] The Steeleye Span meta: join the squad and meet near Steeleye Span [&BPoBAAA=]
     Macro: Walls
@@ -36,9 +36,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Diessa: A Celebration of Meat (maps: 32)
     Note: Core Tyria pack: Diessa: A Celebration of Meat (Diessa Plateau, map 32).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: A Celebration of Meat 2646332, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): A Celebration of Meat 2646332, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] A Celebration of Meat meta: join the squad and meet near Butcher's Block [&BF8BAAA=]
     Macro: Festival
@@ -47,9 +47,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Diessa: Flame Legion Battles (maps: 32)
     Note: Core Tyria pack: Diessa: Flame Legion Battles (Diessa Plateau, map 32).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Flame Legion Battles 2648312, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Flame Legion Battles 2648312, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Flame Legion Battles meta: join the squad and meet near Incendio Templum [&BGIBAAA=]
     Macro: Capture
@@ -60,9 +60,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Diessa: The Dredge Assault (maps: 32)
     Note: Core Tyria pack: Diessa: The Dredge Assault (Diessa Plateau, map 32).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: The Dredge Assault 2649518, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): The Dredge Assault 2649518, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] The Dredge Assault meta: join the squad and meet near Bloodcliff Quarry [&BMQDAAA=]
     Macro: Quarry
@@ -73,9 +73,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Fields of Ruin: Ogre Wars (maps: 21)
     Note: Core Tyria pack: Fields of Ruin: Ogre Wars (Fields of Ruin, map 21).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Ogre Wars 3180574, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Ogre Wars 3180574, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Ogre Wars meta: join the squad and meet near the Bloodgorge Watch front [&BEwBAAA=]
     Macro: Watches
@@ -86,9 +86,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Fireheart Rise: Assault on Atrox (maps: 22)
     Note: Core Tyria pack: Fireheart Rise: Assault on Atrox (Fireheart Rise, map 22).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Assault on Atrox: Uniting the Grawl 2791987, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Assault on Atrox: Uniting the Grawl 2791987, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Assault on Atrox meta: join the squad and meet near the Atrox Castrum front [&BB0CAAA=]
     Macro: Grawl
@@ -99,9 +99,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Fireheart Rise: Buloh Crossing (maps: 22)
     Note: Core Tyria pack: Fireheart Rise: Buloh Crossing (Fireheart Rise, map 22).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: The Battle for Buloh Crossing 2791989, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): The Battle for Buloh Crossing 2791989, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Buloh Crossing meta: join the squad and meet near Vidius Castrum [&BBwCAAA=]
     Macro: Siege
@@ -112,9 +112,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Fireheart Rise: Citadel of Flame (maps: 22)
     Note: Core Tyria pack: Fireheart Rise: Citadel of Flame (Fireheart Rise, map 22).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: The Battle for the Citadel of Flame and Senecus Castrum 2791971, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): The Battle for the Citadel of Flame and Senecus Castrum 2791971, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Citadel of Flame meta: join the squad and meet near Senecus Castrum [&BCQCAAA=]
     Macro: Castrum
@@ -125,9 +125,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Fireheart Rise: Pact Campaign (maps: 22)
     Note: Core Tyria pack: Fireheart Rise: Pact Campaign (Fireheart Rise, map 22).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: The Pact Campaign Against the Flame Legion 2791988, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): The Pact Campaign Against the Flame Legion 2791988, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Pact Campaign meta: join the squad and meet near Snow Ridge Camp [&BCECAAA=]
     Macro: Cores
@@ -138,9 +138,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Iron Marches: Devouring the Brand (maps: 25)
     Note: Core Tyria pack: Iron Marches: Devouring the Brand (Iron Marches, map 25).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Devouring the Brand 2726008, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Devouring the Brand 2726008, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Devouring the Brand meta: join the squad and meet near Brandwatch Encampment [&BOkBAAA=]
     Macro: Ally
@@ -153,9 +153,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Ashford: Battle in the Vault (maps: 19)
     Note: Core Tyria pack: Ashford: Battle in the Vault (Plains of Ashford, map 19).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Battle in the Vault 3042678, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Battle in the Vault 3042678, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Battle in the Vault meta: join the squad and meet near the Old Duke's Estate (Barradin's Vaults) [&BPgGAAA=]
     Macro: Vaults
@@ -164,9 +164,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Ashford: Battle for Ascalon City (maps: 19)
     Note: Core Tyria pack: Ashford: Battle for Ascalon City (Plains of Ashford, map 19).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: The Battle for Ascalon City 2627031, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): The Battle for Ascalon City 2627031, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Battle for Ascalon City meta: join the squad and meet near Ascalon City [&BIcBAAA=]
     Macro: Statues
@@ -177,9 +177,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Gendarran: Ascalon Settlement (maps: 24)
     Note: Core Tyria pack: Gendarran: Ascalon Settlement (Gendarran Fields, map 24).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Assault on Ascalon Settlement 2713198, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Assault on Ascalon Settlement 2713198, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Ascalon Settlement meta: join the squad and meet near Ascalon Settlement [&BI8BAAA=]
     Macro: Hold
@@ -190,9 +190,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Harathi: Thunder Rock (maps: 17)
     Note: Core Tyria pack: Harathi: Thunder Rock (Harathi Hinterlands, map 17).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Assault on Thunder Rock 2806557, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Assault on Thunder Rock 2806557, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Thunder Rock meta: join the squad and meet near Grey Gritta's Post [&BKkAAAA=]
     Macro: Sabotage
@@ -203,9 +203,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Kessex: Northeast Kessex Hills (maps: 23)
     Note: Core Tyria pack: Kessex: Northeast Kessex Hills (Kessex Hills, map 23).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: The Battle for Northeast Kessex Hills 2713409, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): The Battle for Northeast Kessex Hills 2713409, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Northeast Kessex Hills meta: join the squad and meet near the earthworks [&BLkDAAA=]
     Macro: Earthworks
@@ -216,9 +216,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Kessex: Battle of Fort Salma (maps: 23)
     Note: Core Tyria pack: Kessex: Battle of Fort Salma (Kessex Hills, map 23).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: The Battle of Fort Salma 2713606, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): The Battle of Fort Salma 2713606, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Battle of Fort Salma meta: join the squad and meet near Fort Salma [&BAMAAAA=]
     Macro: Siege
@@ -229,9 +229,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Queensdale: Battle for Beetletun (maps: 15)
     Note: Core Tyria pack: Queensdale: Battle for Beetletun (Queensdale, map 15).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: The Battle for Beetletun 2807147, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): The Battle for Beetletun 2807147, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Battle for Beetletun meta: join the squad and meet near Beetletun [&BPoAAAA=]
     Macro: Farmers
@@ -242,9 +242,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Brisban: Skrittsburgh Center (maps: 54)
     Note: Core Tyria pack: Brisban: Skrittsburgh Center (Brisban Wildlands, map 54).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Skrittsburgh Center (meta event) 3209441, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Skrittsburgh Center (meta event) 3209441, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Skrittsburgh Center meta: join the squad and meet near the Skritt tunnels [&BF8AAAA=]
     Macro: King
@@ -255,9 +255,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Caledon: Champion of the Sun (maps: 34)
     Note: Core Tyria pack: Caledon: Champion of the Sun (Caledon Forest, map 34).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Champion of the Sun 2712594, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Champion of the Sun 2712594, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Champion of the Sun meta: join the squad and meet near the four beasts [&BD8BAAA=]
     Macro: Beasts
@@ -268,9 +268,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Metrica: Power Overwhelming (maps: 35)
     Note: Core Tyria pack: Metrica: Power Overwhelming (Metrica Province, map 35).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Power Overwhelming (meta event) 2209801, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Power Overwhelming (meta event) 2209801, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Power Overwhelming meta: join the squad and meet near the power station [&BEcAAAA=]
     Macro: Golems
@@ -281,9 +281,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Maelstrom: Toil for the Coil (maps: 39)
     Note: Core Tyria pack: Maelstrom: Toil for the Coil (Mount Maelstrom, map 39).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Toil for the Coil 2712863, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Toil for the Coil 2712863, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Toil for the Coil meta: join the squad and meet near Gallant's Folly and the Infinite Coil [&BNMCAAA=]
     Macro: Trolls
@@ -294,9 +294,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Sparkfly Fen: Fort Cadence (maps: 53)
     Note: Core Tyria pack: Sparkfly Fen: Fort Cadence (Sparkfly Fen, map 53).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Assault on Fort Cadence 2795001, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Assault on Fort Cadence 2795001, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Fort Cadence meta: join the squad and meet near Fort Cadence [&BMUBAAA=]
     Macro: Beach
@@ -307,9 +307,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Sparkfly Fen: Fabled Djannor (maps: 53)
     Note: Core Tyria pack: Sparkfly Fen: Fabled Djannor (Sparkfly Fen, map 53).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Danger at Fabled Djannor 3176233, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Danger at Fabled Djannor 3176233, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Fabled Djannor meta: join the squad and meet near Fabled Djannor [&BNABAAA=]
     Macro: Defend
@@ -318,9 +318,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Sparkfly Fen: Zintl Holy Grounds (maps: 53)
     Note: Core Tyria pack: Sparkfly Fen: Zintl Holy Grounds (Sparkfly Fen, map 53).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Protecting the Zintl Holy Grounds 2713477, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Protecting the Zintl Holy Grounds 2713477, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Zintl Holy Grounds meta: join the squad and meet near the Zintl Holy Grounds [&BMgBAAA=]
     Macro: Outposts
@@ -331,9 +331,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Cursed Shore: Gates of Arah (maps: 62)
     Note: Core Tyria pack: Cursed Shore: Gates of Arah (Cursed Shore, map 62).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Gates of Arah 3161277, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Gates of Arah 3161277, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Gates of Arah meta: join the squad and meet near Meddler's Summit [&BB4DAAA=]
     Macro: March
@@ -346,9 +346,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Cursed Shore: Southern Advancement (maps: 62)
     Note: Core Tyria pack: Cursed Shore: Southern Advancement (Cursed Shore, map 62).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Pact Operation Southern Advancement 3191101, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Pact Operation Southern Advancement 3191101, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Southern Advancement meta: join the squad and meet near Penitent Camp [&BBkDAAA=]
     Macro: Camps
@@ -359,9 +359,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Cursed Shore: Temple of Grenth (maps: 62)
     Note: Core Tyria pack: Cursed Shore: Temple of Grenth (Cursed Shore, map 62).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Temple of Grenth 3011207, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Temple of Grenth 3011207, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Temple of Grenth meta: join the squad and meet near the march on the Temple of Grenth [&BBsDAAA=]
     Macro: March
@@ -372,9 +372,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Cursed Shore: Temple of Melandru (maps: 62)
     Note: Core Tyria pack: Cursed Shore: Temple of Melandru (Cursed Shore, map 62).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Temple of Melandru 2940412, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Temple of Melandru 2940412, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Temple of Melandru meta: join the squad and meet near Gavbeorn's Landing [&BBoDAAA=]
     Macro: Landing
@@ -387,9 +387,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Malchor: Bauxite Alchemicals (maps: 65)
     Note: Core Tyria pack: Malchor: Bauxite Alchemicals (Malchor's Leap, map 65).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Bashing Bauxite Alchemicals 3228873, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Bashing Bauxite Alchemicals 3228873, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Bauxite Alchemicals meta: join the squad and meet near the Whispers crash site [&BKgCAAA=]
     Macro: Entry
@@ -400,9 +400,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Malchor: Cathedral of Eternal Radiance (maps: 65)
     Note: Core Tyria pack: Malchor: Cathedral of Eternal Radiance (Malchor's Leap, map 65).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Cathedral of Eternal Radiance (meta event) 3010814, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Cathedral of Eternal Radiance (meta event) 3010814, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Cathedral of Eternal Radiance meta: join the squad and meet near the Cathedral of Lyssa [&BK0CAAA=]
     Macro: Seals
@@ -413,9 +413,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Malchor: Cathedral of Zephyrs (maps: 65)
     Note: Core Tyria pack: Malchor: Cathedral of Zephyrs (Malchor's Leap, map 65).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Cathedral of Zephyrs (meta event) 3228989, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Cathedral of Zephyrs (meta event) 3228989, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Cathedral of Zephyrs meta: join the squad and meet near the Altar of Tempests [&BLACAAA=]
     Macro: Vermoth
@@ -426,9 +426,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Malchor: Pact Troops, Move Out (maps: 65)
     Note: Core Tyria pack: Malchor: Pact Troops, Move Out (Malchor's Leap, map 65).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Pact troops, move out! 3164966, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Pact troops, move out! 3164966, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Pact Troops, Move Out meta: join the squad and meet near Eastern Colonnade [&BKkCAAA=]
     Macro: Camps
@@ -437,9 +437,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Malchor: The Path to Arah (maps: 65)
     Note: Core Tyria pack: Malchor: The Path to Arah (Malchor's Leap, map 65).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: The Path to Arah 2713324, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): The Path to Arah 2713324, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] The Path to Arah meta: join the squad and meet near the Karst Plains [&BKcCAAA=]
     Macro: Path
@@ -448,9 +448,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Malchor: The Road to Ruin (maps: 65)
     Note: Core Tyria pack: Malchor: The Road to Ruin (Malchor's Leap, map 65).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: The Road to Ruin 3174652, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): The Road to Ruin 3174652, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] The Road to Ruin meta: join the squad and meet near the Village of Wren [&BKwCAAA=]
     Macro: Road
@@ -459,9 +459,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Straits: Temple of Balthazar (maps: 51)
     Note: Core Tyria pack: Straits: Temple of Balthazar (Straits of Devastation, map 51).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Central Invasion of Orr 2795013, Northern Invasion of Orr 2795024, Southern Invasion of Orr 3007267, Temple of Balthazar 2713510, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Central Invasion of Orr 2795013, Northern Invasion of Orr 2795024, Southern Invasion of Orr 3007267, Temple of Balthazar 2713510, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Temple of Balthazar meta: join the squad and meet near Fort Trinity [&BO4CAAA=]
     Macro: Invasions
@@ -474,9 +474,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Dredgehaunt: In Pursuit of Knowledge (maps: 26)
     Note: Core Tyria pack: Dredgehaunt: In Pursuit of Knowledge (Dredgehaunt Cliffs, map 26).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: In Pursuit of Knowledge 2712737, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): In Pursuit of Knowledge 2712737, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] In Pursuit of Knowledge meta: join the squad and meet near the center camps [&BF4CAAA=]
     Macro: Camps
@@ -487,9 +487,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Frostgorge: Breaking the Ice (maps: 30)
     Note: Core Tyria pack: Frostgorge: Breaking the Ice (Frostgorge Sound, map 30).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Breaking the Ice 3193284, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Breaking the Ice 3193284, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Breaking the Ice meta: join the squad and meet near Coiled Watch [&BH0CAAA=]
     Macro: Watch
@@ -500,9 +500,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Frostgorge: Abetting a Revolution (maps: 30)
     Note: Core Tyria pack: Frostgorge: Abetting a Revolution (Frostgorge Sound, map 30).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Abetting a Revolution 2712822, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Abetting a Revolution 2712822, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Abetting a Revolution meta: join the squad and meet near Bore Lynch [&BHoCAAA=]
     Macro: Generals
@@ -513,9 +513,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Lornar's Pass: An Unlikely Pirate (maps: 27)
     Note: Core Tyria pack: Lornar's Pass: An Unlikely Pirate (Lornar's Pass, map 27).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: An Unlikely Pirate 3222643, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): An Unlikely Pirate 3222643, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] An Unlikely Pirate meta: join the squad and meet near Jetsam Isle [&BOgAAAA=]
     Macro: Crewmasters
@@ -526,9 +526,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Lornar's Pass: Steam Insurgence (maps: 27)
     Note: Core Tyria pack: Lornar's Pass: Steam Insurgence (Lornar's Pass, map 27).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Steam Insurgence 2712823, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Steam Insurgence 2712823, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Steam Insurgence meta: join the squad and meet near Afgar's Steading [&BFMGAAA=]
     Macro: Portals
@@ -539,9 +539,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Snowden: The Kodan Claw (maps: 31)
     Note: Core Tyria pack: Snowden: The Kodan Claw (Snowden Drifts, map 31).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: The Kodan Claw 3171226, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): The Kodan Claw 3171226, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] The Kodan Claw meta: join the squad and meet near the Song of Final Exile [&BLwAAAA=]
     Macro: Envoy
@@ -552,9 +552,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Timberline: Nonmoa Lake (maps: 29)
     Note: Core Tyria pack: Timberline: Nonmoa Lake (Timberline Falls, map 29).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Nonmoa Lake (meta event) 2648846, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Nonmoa Lake (meta event) 2648846, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Nonmoa Lake meta: join the squad and meet near Nonmoa Lake [&BEkCAAA=]
     Macro: Lake
@@ -563,9 +563,9 @@ Folder: Core Tyria
       [Squad] Thanks for coming, everyone!
   Chain: Wayfarer: Assault on Svanir's Dome (maps: 28)
     Note: Core Tyria pack: Wayfarer: Assault on Svanir's Dome (Wayfarer Foothills, map 28).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Assault on Svanir's Dome 2713197, event timer data 3217039.
-    Note: Built 2026-12-23 04:22 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Assault on Svanir's Dome 2713197, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 04:20 UTC).
     Macro: Formup
       [Map] Assault on Svanir's Dome meta: join the squad and meet near Svanir's Dome [&BHoBAAA=]
     Macro: Towers

@@ -2,7 +2,7 @@
 
 `Callouts for the metas and big events of Janthir, up to A Titanic Voyage in Bava Nisos.`
 
-By `Chat Messages`. Metas and world bosses, French. Version 2.
+By `Chat Messages`. Metas and world bosses, French. Version 3.
 
 ## Chains
 
@@ -10,9 +10,9 @@ By `Chat Messages`. Metas and world bosses, French. Version 2.
 Folder: Janthir Wilds (FR)
   Chain: Côte des basses terres : Sleuth Brawlfields (maps: 1550)
     Note: Pack Janthir Wilds (FR) : Côte des basses terres : Sleuth Brawlfields (Côte des basses terres, carte 1550).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Sleuth Brawlfields 2906827, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:51 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Sleuth Brawlfields 2906827, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:51 UTC).
     Macro: Rassemblement
       [Map] Sleuth Brawlfields à la Côte des basses terres : venez regarder et combattre dans l'arène kodan ! Rejoignez l'escouade.
     Macro: Matchs
@@ -26,9 +26,9 @@ Folder: Janthir Wilds (FR)
   Chain: Syntri de Janthir : Of Mists and Monsters (maps: 1554)
     Note: Pack Janthir Wilds (FR) : Syntri de Janthir : Of Mists and Monsters (Syntri de Janthir, carte 1554).
     Note: Début (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Of Mists and Monsters 3210976, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:51 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Of Mists and Monsters 3210976, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:51 UTC).
     Macro: Rassemblement
       [Map] Of Mists and Monsters bientôt à Syntri de Janthir ! Rejoignez l'escouade, point de passage Plaines affligées [&BCoPAAA=]
     Macro: Séparation
@@ -41,9 +41,9 @@ Folder: Janthir Wilds (FR)
       [Squad] Les titans sont privés de leur festin. Merci à tous !
   Chain: Landes de Feu-de-Brume : Vallée de l'agonie (maps: 1575)
     Note: Pack Janthir Wilds (FR) : Landes de Feu-de-Brume : Vallée de l'agonie (Landes de Feu-de-Brume, carte 1575).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Survey: Into the Valley of Agony 2947880, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:51 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Survey: Into the Valley of Agony 2947880, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:51 UTC).
     Macro: Rassemblement
       [Map] Survey: Into the Valley of Agony (voie nord, Landes de Feu-de-Brume) ! Rejoignez l'escouade : Base opérationnelle de l'alliance [&BFAPAAA=]
     Macro: Escorte
@@ -54,9 +54,9 @@ Folder: Janthir Wilds (FR)
       [Squad] La Spectral Agony est passée pour l'instant. Merci à tous !
   Chain: Landes de Feu-de-Brume : Wraith's Pass (maps: 1575)
     Note: Pack Janthir Wilds (FR) : Landes de Feu-de-Brume : Wraith's Pass (Landes de Feu-de-Brume, carte 1575).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Survey: Wraith's Pass 3037218, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:51 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Survey: Wraith's Pass 3037218, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:51 UTC).
     Macro: Rassemblement
       [Map] Survey: Wraith's Pass (voie centrale, Landes de Feu-de-Brume) ! Rejoignez l'escouade : Base opérationnelle de l'alliance [&BFAPAAA=]
     Macro: Préparatifs
@@ -69,9 +69,9 @@ Folder: Janthir Wilds (FR)
       [Squad] Étude terminée ! Merci à tous !
   Chain: Landes de Feu-de-Brume : Blood Phenom's Corridor (maps: 1575)
     Note: Pack Janthir Wilds (FR) : Landes de Feu-de-Brume : Blood Phenom's Corridor (Landes de Feu-de-Brume, carte 1575).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Survey: The Blood Phenom's Corridor 2950408, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:51 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Survey: The Blood Phenom's Corridor 2950408, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:51 UTC).
     Macro: Rassemblement
       [Map] Survey: The Blood Phenom's Corridor (voie sud, Landes de Feu-de-Brume) ! Rejoignez l'escouade : Base opérationnelle de l'alliance [&BFAPAAA=]
     Macro: Escorte
@@ -85,9 +85,9 @@ Folder: Janthir Wilds (FR)
   Chain: Bava Nisos : A Titanic Voyage (maps: 1574)
     Note: Pack Janthir Wilds (FR) : Bava Nisos : A Titanic Voyage (Bava Nisos, carte 1574).
     Note: Début (UTC): 01:20 03:20 05:20 07:20 09:20 11:20 13:20 15:20 17:20 19:20 21:20 23:20
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : A Titanic Voyage 3158862, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:51 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : A Titanic Voyage 3158862, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:51 UTC).
     Macro: Rassemblement
       [Map] A Titanic Voyage bientôt à Bava Nisos ! Rejoignez l'escouade, point de passage Arrivage du Manteau [&BGEPAAA=]
     Macro: Livia

@@ -2,7 +2,7 @@
 
 `Callouts for the big group events on the core maps, from Queensdale to the temples of Orr. The world bosses have a pack of their own.`
 
-By `Chat Messages`. Metas and world bosses, German. Version 2.
+By `Chat Messages`. Metas and world bosses, German. Version 3.
 
 ## Chains
 
@@ -10,9 +10,9 @@ By `Chat Messages`. Metas and world bosses, German. Version 2.
 Folder: Core Tyria (DE)
   Chain: Flammenkamm-Steppe: Der Ogerangriff (maps: 20)
     Note: Paket Core Tyria (DE): Flammenkamm-Steppe: Der Ogerangriff (Flammenkamm-Steppe, Karte 20).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: The Ogre Assault 2713323, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): The Ogre Assault 2713323, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Der Ogerangriff: Kommt in den Trupp, Treffpunkt beim Splitterkamm-Fort [&BFEDAAA=]
     Macro: Forts
@@ -23,9 +23,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Flammenkamm-Steppe: Die Stahlaugen-Spanne (maps: 20)
     Note: Paket Core Tyria (DE): Flammenkamm-Steppe: Die Stahlaugen-Spanne (Flammenkamm-Steppe, Karte 20).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: The Steeleye Span 2878044, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): The Steeleye Span 2878044, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Die Stahlaugen-Spanne: Kommt in den Trupp, Treffpunkt bei der Stahlaugen-Spanne [&BPoBAAA=]
     Macro: Mauern
@@ -36,9 +36,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Diessa-Plateau: Ein Fest des Fleisches (maps: 32)
     Note: Paket Core Tyria (DE): Diessa-Plateau: Ein Fest des Fleisches (Diessa-Plateau, Karte 32).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: A Celebration of Meat 2646332, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): A Celebration of Meat 2646332, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Ein Fest des Fleisches: Kommt in den Trupp, Treffpunkt beim Schlachterblock [&BF8BAAA=]
     Macro: Fest
@@ -47,9 +47,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Diessa-Plateau: Kämpfe der Flammen-Legion (maps: 32)
     Note: Paket Core Tyria (DE): Diessa-Plateau: Kämpfe der Flammen-Legion (Diessa-Plateau, Karte 32).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Flame Legion Battles 2648312, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Flame Legion Battles 2648312, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Kämpfe der Flammen-Legion: Kommt in den Trupp, Treffpunkt bei Incendio Templum [&BGIBAAA=]
     Macro: Einnehmen
@@ -60,9 +60,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Diessa-Plateau: Der Ansturm der Schaufler (maps: 32)
     Note: Paket Core Tyria (DE): Diessa-Plateau: Der Ansturm der Schaufler (Diessa-Plateau, Karte 32).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: The Dredge Assault 2649518, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): The Dredge Assault 2649518, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Der Ansturm der Schaufler: Kommt in den Trupp, Treffpunkt beim Blutklippen-Steinbruch [&BMQDAAA=]
     Macro: Steinbruch
@@ -73,9 +73,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Felder der Verwüstung: Oger-Kriege (maps: 21)
     Note: Paket Core Tyria (DE): Felder der Verwüstung: Oger-Kriege (Felder der Verwüstung, Karte 21).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Ogre Wars 3180574, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Ogre Wars 3180574, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Oger-Kriege: Kommt in den Trupp, Treffpunkt bei der Front an der Blutschluchtwacht [&BEwBAAA=]
     Macro: Wachten
@@ -86,9 +86,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Feuerherzhügel: Angriff auf Atrox (maps: 22)
     Note: Paket Core Tyria (DE): Feuerherzhügel: Angriff auf Atrox (Feuerherzhügel, Karte 22).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Assault on Atrox: Uniting the Grawl 2791987, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Assault on Atrox: Uniting the Grawl 2791987, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Angriff auf Atrox: Kommt in den Trupp, Treffpunkt an der Front vor Atrox Castrum [&BB0CAAA=]
     Macro: Grawl
@@ -99,9 +99,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Feuerherzhügel: Buloh-Kreuzung (maps: 22)
     Note: Paket Core Tyria (DE): Feuerherzhügel: Buloh-Kreuzung (Feuerherzhügel, Karte 22).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: The Battle for Buloh Crossing 2791989, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): The Battle for Buloh Crossing 2791989, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Buloh-Kreuzung: Kommt in den Trupp, Treffpunkt bei Vidius Castrum [&BBwCAAA=]
     Macro: Belagerung
@@ -112,9 +112,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Feuerherzhügel: Zitadelle der Flamme (maps: 22)
     Note: Paket Core Tyria (DE): Feuerherzhügel: Zitadelle der Flamme (Feuerherzhügel, Karte 22).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: The Battle for the Citadel of Flame and Senecus Castrum 2791971, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): The Battle for the Citadel of Flame and Senecus Castrum 2791971, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Zitadelle der Flamme: Kommt in den Trupp, Treffpunkt bei Senecus Castrum [&BCQCAAA=]
     Macro: Castrum
@@ -125,9 +125,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Feuerherzhügel: Paktfeldzug (maps: 22)
     Note: Paket Core Tyria (DE): Feuerherzhügel: Paktfeldzug (Feuerherzhügel, Karte 22).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: The Pact Campaign Against the Flame Legion 2791988, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): The Pact Campaign Against the Flame Legion 2791988, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Paktfeldzug: Kommt in den Trupp, Treffpunkt beim Schneegrat-Lager [&BCECAAA=]
     Macro: Kerne
@@ -138,9 +138,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Eisenmark: Den Brand verschlingen (maps: 25)
     Note: Paket Core Tyria (DE): Eisenmark: Den Brand verschlingen (Eisenmark, Karte 25).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Devouring the Brand 2726008, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Devouring the Brand 2726008, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Den Brand verschlingen: Kommt in den Trupp, Treffpunkt beim Brandwacht-Lager [&BOkBAAA=]
     Macro: Verbündeter
@@ -153,9 +153,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Ebenen von Aschfurt: Schlacht im Gewölbe (maps: 19)
     Note: Paket Core Tyria (DE): Ebenen von Aschfurt: Schlacht im Gewölbe (Ebenen von Aschfurt, Karte 19).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Battle in the Vault 3042678, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Battle in the Vault 3042678, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Schlacht im Gewölbe: Kommt in den Trupp, Treffpunkt beim Anwesen des alten Herzogs (Barradin's Vaults) [&BPgGAAA=]
     Macro: Gewölbe
@@ -164,9 +164,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Ebenen von Aschfurt: Schlacht um die Stadt Ascalon (maps: 19)
     Note: Paket Core Tyria (DE): Ebenen von Aschfurt: Schlacht um die Stadt Ascalon (Ebenen von Aschfurt, Karte 19).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: The Battle for Ascalon City 2627031, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): The Battle for Ascalon City 2627031, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Schlacht um die Stadt Ascalon: Kommt in den Trupp, Treffpunkt bei der Stadt Ascalon [&BIcBAAA=]
     Macro: Statuen
@@ -177,9 +177,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Gendarran-Felder: Siedlung Ascalon (maps: 24)
     Note: Paket Core Tyria (DE): Gendarran-Felder: Siedlung Ascalon (Gendarran-Felder, Karte 24).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Assault on Ascalon Settlement 2713198, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Assault on Ascalon Settlement 2713198, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Siedlung Ascalon: Kommt in den Trupp, Treffpunkt bei der Siedlung Ascalon [&BI8BAAA=]
     Macro: Halten
@@ -190,9 +190,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Harathi-Hinterland: Donnerfels (maps: 17)
     Note: Paket Core Tyria (DE): Harathi-Hinterland: Donnerfels (Harathi-Hinterland, Karte 17).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Assault on Thunder Rock 2806557, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Assault on Thunder Rock 2806557, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Donnerfels: Kommt in den Trupp, Treffpunkt bei Grau-Grittas Posten [&BKkAAAA=]
     Macro: Sabotage
@@ -203,9 +203,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Kessex-Hügel: Nordosten (maps: 23)
     Note: Paket Core Tyria (DE): Kessex-Hügel: Nordosten (Kessex-Hügel, Karte 23).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: The Battle for Northeast Kessex Hills 2713409, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): The Battle for Northeast Kessex Hills 2713409, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Nordöstliche Kessex-Hügel: Kommt in den Trupp, Treffpunkt bei den Schanzen [&BLkDAAA=]
     Macro: Schanzen
@@ -216,9 +216,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Kessex-Hügel: Schlacht um Fort Salma (maps: 23)
     Note: Paket Core Tyria (DE): Kessex-Hügel: Schlacht um Fort Salma (Kessex-Hügel, Karte 23).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: The Battle of Fort Salma 2713606, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): The Battle of Fort Salma 2713606, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Schlacht um Fort Salma: Kommt in den Trupp, Treffpunkt bei Fort Salma [&BAMAAAA=]
     Macro: Belagerung
@@ -229,9 +229,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Königintal: Schlacht um Beetletun (maps: 15)
     Note: Paket Core Tyria (DE): Königintal: Schlacht um Beetletun (Königintal, Karte 15).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: The Battle for Beetletun 2807147, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): The Battle for Beetletun 2807147, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Schlacht um Beetletun: Kommt in den Trupp, Treffpunkt bei Beetletun [&BPoAAAA=]
     Macro: Bauern
@@ -242,9 +242,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Brisban-Wildnis: Skrittsburg-Zentrum (maps: 54)
     Note: Paket Core Tyria (DE): Brisban-Wildnis: Skrittsburg-Zentrum (Brisban-Wildnis, Karte 54).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Skrittsburgh Center (meta event) 3209441, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Skrittsburgh Center (meta event) 3209441, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Skrittsburg-Zentrum: Kommt in den Trupp, Treffpunkt bei den Skritt-Tunneln [&BF8AAAA=]
     Macro: König
@@ -255,9 +255,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Caledon-Wald: Champion der Sonne (maps: 34)
     Note: Paket Core Tyria (DE): Caledon-Wald: Champion der Sonne (Caledon-Wald, Karte 34).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Champion of the Sun 2712594, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Champion of the Sun 2712594, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Champion der Sonne: Kommt in den Trupp, Treffpunkt bei den vier Bestien [&BD8BAAA=]
     Macro: Bestien
@@ -268,9 +268,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Provinz Metrica: Überwältigende Energie (maps: 35)
     Note: Paket Core Tyria (DE): Provinz Metrica: Überwältigende Energie (Provinz Metrica, Karte 35).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Power Overwhelming (meta event) 2209801, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Power Overwhelming (meta event) 2209801, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Überwältigende Energie: Kommt in den Trupp, Treffpunkt beim Kraftwerk [&BEcAAAA=]
     Macro: Golems
@@ -281,9 +281,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Mahlstromgipfel: Von der Winde verweht (maps: 39)
     Note: Paket Core Tyria (DE): Mahlstromgipfel: Von der Winde verweht (Mahlstromgipfel, Karte 39).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Toil for the Coil 2712863, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Toil for the Coil 2712863, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Von der Winde verweht: Kommt in den Trupp, Treffpunkt bei Gallant's Folly und der Ewigkeitswinde [&BNMCAAA=]
     Macro: Trolle
@@ -294,9 +294,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Funkenschwärmersumpf: Fort Gleichschritt (maps: 53)
     Note: Paket Core Tyria (DE): Funkenschwärmersumpf: Fort Gleichschritt (Funkenschwärmersumpf, Karte 53).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Assault on Fort Cadence 2795001, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Assault on Fort Cadence 2795001, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Fort Gleichschritt: Kommt in den Trupp, Treffpunkt bei Fort Gleichschritt [&BMUBAAA=]
     Macro: Strand
@@ -307,9 +307,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Funkenschwärmersumpf: Sagenumwobener Djannor (maps: 53)
     Note: Paket Core Tyria (DE): Funkenschwärmersumpf: Sagenumwobener Djannor (Funkenschwärmersumpf, Karte 53).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Danger at Fabled Djannor 3176233, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Danger at Fabled Djannor 3176233, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Sagenumwobener Djannor: Kommt in den Trupp, Treffpunkt beim Sagenumwobenen Djannor [&BNABAAA=]
     Macro: Verteidigen
@@ -318,9 +318,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Funkenschwärmersumpf: Zintl-Heiligtum (maps: 53)
     Note: Paket Core Tyria (DE): Funkenschwärmersumpf: Zintl-Heiligtum (Funkenschwärmersumpf, Karte 53).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Protecting the Zintl Holy Grounds 2713477, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Protecting the Zintl Holy Grounds 2713477, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Zintl-Heiligtum: Kommt in den Trupp, Treffpunkt beim Zintl-Heiligtum [&BMgBAAA=]
     Macro: Außenposten
@@ -331,9 +331,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Fluchküste: Tore von Arah (maps: 62)
     Note: Paket Core Tyria (DE): Fluchküste: Tore von Arah (Fluchküste, Karte 62).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Gates of Arah 3161277, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Gates of Arah 3161277, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Tore von Arah: Kommt in den Trupp, Treffpunkt beim Wichtigtuergipfel [&BB4DAAA=]
     Macro: Marsch
@@ -346,9 +346,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Fluchküste: Südlicher Vormarsch (maps: 62)
     Note: Paket Core Tyria (DE): Fluchküste: Südlicher Vormarsch (Fluchküste, Karte 62).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Pact Operation Southern Advancement 3191101, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Pact Operation Southern Advancement 3191101, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Südlicher Vormarsch: Kommt in den Trupp, Treffpunkt beim Bußfertigen Lager [&BBkDAAA=]
     Macro: Lager
@@ -359,9 +359,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Fluchküste: Tempel des Grenth (maps: 62)
     Note: Paket Core Tyria (DE): Fluchküste: Tempel des Grenth (Fluchküste, Karte 62).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Temple of Grenth 3011207, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Temple of Grenth 3011207, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Tempel des Grenth: Kommt in den Trupp, Treffpunkt beim Marsch zum Tempel des Grenth [&BBsDAAA=]
     Macro: Marsch
@@ -372,9 +372,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Fluchküste: Tempel der Melandru (maps: 62)
     Note: Paket Core Tyria (DE): Fluchküste: Tempel der Melandru (Fluchküste, Karte 62).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Temple of Melandru 2940412, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Temple of Melandru 2940412, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Tempel der Melandru: Kommt in den Trupp, Treffpunkt bei Gavbeorns Anlegestelle [&BBoDAAA=]
     Macro: Anlegestelle
@@ -387,9 +387,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Malchors Sprung: Bauxit-Alchemikalien (maps: 65)
     Note: Paket Core Tyria (DE): Malchors Sprung: Bauxit-Alchemikalien (Malchors Sprung, Karte 65).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Bashing Bauxite Alchemicals 3228873, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Bashing Bauxite Alchemicals 3228873, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Bauxit-Alchemikalien: Kommt in den Trupp, Treffpunkt bei der Absturzstelle der Gerüchte [&BKgCAAA=]
     Macro: Eingang
@@ -400,9 +400,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Malchors Sprung: Kathedrale des Ewigen Leuchtens (maps: 65)
     Note: Paket Core Tyria (DE): Malchors Sprung: Kathedrale des Ewigen Leuchtens (Malchors Sprung, Karte 65).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Cathedral of Eternal Radiance (meta event) 3010814, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Cathedral of Eternal Radiance (meta event) 3010814, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Kathedrale des Ewigen Leuchtens: Kommt in den Trupp, Treffpunkt bei der Kathedrale der Lyssa [&BK0CAAA=]
     Macro: Siegel
@@ -413,9 +413,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Malchors Sprung: Kathedrale der Zephyre (maps: 65)
     Note: Paket Core Tyria (DE): Malchors Sprung: Kathedrale der Zephyre (Malchors Sprung, Karte 65).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Cathedral of Zephyrs (meta event) 3228989, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Cathedral of Zephyrs (meta event) 3228989, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Kathedrale der Zephyre: Kommt in den Trupp, Treffpunkt beim Altar der Gezeiten [&BLACAAA=]
     Macro: Vermoth
@@ -426,9 +426,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Malchors Sprung: Truppen des Pakts, vorwärts! (maps: 65)
     Note: Paket Core Tyria (DE): Malchors Sprung: Truppen des Pakts, vorwärts! (Malchors Sprung, Karte 65).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Pact troops, move out! 3164966, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Pact troops, move out! 3164966, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Truppen des Pakts, vorwärts! Kommt in den Trupp, Treffpunkt beim Östlichen Säulengang [&BKkCAAA=]
     Macro: Lager
@@ -437,9 +437,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Malchors Sprung: Der Pfad nach Arah (maps: 65)
     Note: Paket Core Tyria (DE): Malchors Sprung: Der Pfad nach Arah (Malchors Sprung, Karte 65).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: The Path to Arah 2713324, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): The Path to Arah 2713324, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Der Pfad nach Arah: Kommt in den Trupp, Treffpunkt bei den Karstebenen [&BKcCAAA=]
     Macro: Pfad
@@ -448,9 +448,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Malchors Sprung: Der Weg in den Untergang (maps: 65)
     Note: Paket Core Tyria (DE): Malchors Sprung: Der Weg in den Untergang (Malchors Sprung, Karte 65).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: The Road to Ruin 3174652, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): The Road to Ruin 3174652, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Der Weg in den Untergang: Kommt in den Trupp, Treffpunkt bei Wren [&BKwCAAA=]
     Macro: Straße
@@ -459,9 +459,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Meerenge der Verwüstung: Tempel des Balthasar (maps: 51)
     Note: Paket Core Tyria (DE): Meerenge der Verwüstung: Tempel des Balthasar (Meerenge der Verwüstung, Karte 51).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Central Invasion of Orr 2795013, Northern Invasion of Orr 2795024, Southern Invasion of Orr 3007267, Temple of Balthazar 2713510, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Central Invasion of Orr 2795013, Northern Invasion of Orr 2795024, Southern Invasion of Orr 3007267, Temple of Balthazar 2713510, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Tempel des Balthasar: Kommt in den Trupp, Treffpunkt beim Fort der Dreifaltigkeit [&BO4CAAA=]
     Macro: Invasionen
@@ -474,9 +474,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Schauflerschreck-Klippen: Auf der Jagd nach Wissen (maps: 26)
     Note: Paket Core Tyria (DE): Schauflerschreck-Klippen: Auf der Jagd nach Wissen (Schauflerschreck-Klippen, Karte 26).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: In Pursuit of Knowledge 2712737, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): In Pursuit of Knowledge 2712737, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Auf der Jagd nach Wissen: Kommt in den Trupp, Treffpunkt bei den Lagern in der Mitte [&BF4CAAA=]
     Macro: Lager
@@ -487,9 +487,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Eisklamm-Sund: Das Eis brechen (maps: 30)
     Note: Paket Core Tyria (DE): Eisklamm-Sund: Das Eis brechen (Eisklamm-Sund, Karte 30).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Breaking the Ice 3193284, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Breaking the Ice 3193284, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Das Eis brechen: Kommt in den Trupp, Treffpunkt bei der Windewacht [&BH0CAAA=]
     Macro: Windewacht
@@ -500,9 +500,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Eisklamm-Sund: Unterstützung für die Revolution (maps: 30)
     Note: Paket Core Tyria (DE): Eisklamm-Sund: Unterstützung für die Revolution (Eisklamm-Sund, Karte 30).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Abetting a Revolution 2712822, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Abetting a Revolution 2712822, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Unterstützung für die Revolution: Kommt in den Trupp, Treffpunkt bei der Bohrterrasse [&BHoCAAA=]
     Macro: Generäle
@@ -513,9 +513,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Lornars Pass: Ein untypischer Pirat (maps: 27)
     Note: Paket Core Tyria (DE): Lornars Pass: Ein untypischer Pirat (Lornars Pass, Karte 27).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: An Unlikely Pirate 3222643, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): An Unlikely Pirate 3222643, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Ein untypischer Pirat: Kommt in den Trupp, Treffpunkt bei Jetsam Isle [&BOgAAAA=]
     Macro: Besatzungsmeister
@@ -526,9 +526,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Lornars Pass: Dampf-Aufstand (maps: 27)
     Note: Paket Core Tyria (DE): Lornars Pass: Dampf-Aufstand (Lornars Pass, Karte 27).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Steam Insurgence 2712823, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Steam Insurgence 2712823, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Dampf-Aufstand: Kommt in den Trupp, Treffpunkt bei Afgar's Steading [&BFMGAAA=]
     Macro: Portale
@@ -539,9 +539,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Schneekuhlenhöhen: Die Kodan-Klaue (maps: 31)
     Note: Paket Core Tyria (DE): Schneekuhlenhöhen: Die Kodan-Klaue (Schneekuhlenhöhen, Karte 31).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: The Kodan Claw 3171226, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): The Kodan Claw 3171226, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Die Kodan-Klaue: Kommt in den Trupp, Treffpunkt beim Lied des Letzten Exils [&BLwAAAA=]
     Macro: Gesandter
@@ -552,9 +552,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Baumgrenzen-Fälle: Nonmoa-See (maps: 29)
     Note: Paket Core Tyria (DE): Baumgrenzen-Fälle: Nonmoa-See (Baumgrenzen-Fälle, Karte 29).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Nonmoa Lake (meta event) 2648846, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Nonmoa Lake (meta event) 2648846, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Nonmoa-See: Kommt in den Trupp, Treffpunkt beim Nonmoa-See [&BEkCAAA=]
     Macro: See
@@ -563,9 +563,9 @@ Folder: Core Tyria (DE)
       [Squad] Danke an alle fürs Mitmachen!
   Chain: Wanderer-Hügel: Angriff auf den Svanir-Dom (maps: 28)
     Note: Paket Core Tyria (DE): Wanderer-Hügel: Angriff auf den Svanir-Dom (Wanderer-Hügel, Karte 28).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Assault on Svanir's Dome 2713197, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Assault on Svanir's Dome 2713197, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 04:20 UTC).
     Macro: Sammeln
       [Map] Meta Angriff auf den Svanir-Dom: Kommt in den Trupp, Treffpunkt beim Svanir-Dom [&BHoBAAA=]
     Macro: Türme

@@ -2,7 +2,7 @@
 
 `Callouts for the metas of the Maguuma Jungle: the night bosses, Tarir, the Chak Gerent and Dragon's Stand.`
 
-By `Chat Messages`. Metas and world bosses, English. Version 2.
+By `Chat Messages`. Metas and world bosses, English. Version 3.
 
 ## Chains
 
@@ -12,9 +12,9 @@ Folder: Heart of Thorns
     Note: Heart of Thorns pack: Verdant Brink: Night bosses (Verdant Brink, map 1052).
     Note: Night starts (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45
     Note: Canopy bosses (UTC): 00:10 02:10 04:10 06:10 08:10 10:10 12:10 14:10 16:10 18:10 20:10 22:10
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Night and the Enemy 3066917, event timer data 3217039.
-    Note: Built 2026-12-23 03:25 UTC with tools/meta_pack (facts read 2026-12-19 20:00 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Night and the Enemy 3066917, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-19 20:00 UTC).
     Macro: Formup
       [Map] Verdant Brink night meta soon! Join the squad, we meet at Pact Encampment [&BAgIAAA=].
     Macro: Night: rally points
@@ -30,9 +30,9 @@ Folder: Heart of Thorns
     Note: Heart of Thorns pack: Auric Basin: Tarir (Auric Basin, map 1043).
     Note: Pylons start (UTC): 01:30 03:30 05:30 07:30 09:30 11:30 13:30 15:30 17:30 19:30 21:30 23:30
     Note: Octovine (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Defending Tarir 3221794, Battle in Tarir 3221790, event timer data 3217039.
-    Note: Built 2026-12-23 03:25 UTC with tools/meta_pack (facts read 2026-12-19 20:00 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Defending Tarir 3221794, Battle in Tarir 3221790, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-19 20:00 UTC).
     Macro: Formup
       [Map] Auric Basin meta (Tarir) soon! Join the squad, we meet at Forgotten City [&BMYHAAA=].
     Macro: Pylons: outposts
@@ -50,9 +50,9 @@ Folder: Heart of Thorns
   Chain: Tangled Depths: Chak Gerent (maps: 1045)
     Note: Heart of Thorns pack: Tangled Depths: Chak Gerent (Tangled Depths, map 1045).
     Note: Chak Gerent (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: King of the Jungle 3208196, Rata Novus Lane 3200389, Nuhoch Lane 2973300, Ogre Lane 2556488, SCAR Lane 2584298, event timer data 3217039.
-    Note: Built 2026-12-23 03:25 UTC with tools/meta_pack (facts read 2026-12-19 20:00 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): King of the Jungle 3208196, Rata Novus Lane 3200389, Nuhoch Lane 2973300, Ogre Lane 2556488, SCAR Lane 2584298, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-19 20:00 UTC).
     Macro: Formup
       [Map] Tangled Depths Chak Gerent soon! Join the squad: four lanes (Rata Novus, Nuhoch, Ogre, SCAR), about 15 people each.
     Macro: Lanes: split up
@@ -67,9 +67,9 @@ Folder: Heart of Thorns
   Chain: Dragon's Stand (maps: 1041)
     Note: Heart of Thorns pack: Dragon's Stand (Dragon's Stand, map 1041).
     Note: Starts (UTC): 01:30 03:30 05:30 07:30 09:30 11:30 13:30 15:30 17:30 19:30 21:30 23:30
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Advancing on the Blighting Towers 3066822, Dragon's Stand (meta event) 3206342, event timer data 3217039.
-    Note: Built 2026-12-23 03:25 UTC with tools/meta_pack (facts read 2026-12-19 20:00 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Advancing on the Blighting Towers 3066822, Dragon's Stand (meta event) 3206342, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-19 20:00 UTC).
     Macro: Formup
       [Map] Dragon's Stand meta soon! Join the squad at Pact Base Camp [&BBAIAAA=]. Three lanes need 5+ people each to start.
     Macro: Lanes: split up

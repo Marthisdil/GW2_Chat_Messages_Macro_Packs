@@ -2,7 +2,7 @@
 
 `Callouts for the metas of the Maguuma Jungle: the night bosses, Tarir, the Chak Gerent and Dragon's Stand.`
 
-By `Chat Messages`. Metas and world bosses, German. Version 2.
+By `Chat Messages`. Metas and world bosses, German. Version 3.
 
 ## Chains
 
@@ -12,9 +12,9 @@ Folder: Heart of Thorns (DE)
     Note: Paket Heart of Thorns (DE): Grasgrüne Schwelle: Nachtbosse (Grasgrüne Schwelle, Karte 1052).
     Note: Nachtbeginn (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45
     Note: Kronendach-Bosse (UTC): 00:10 02:10 04:10 06:10 08:10 10:10 12:10 14:10 16:10 18:10 20:10 22:10
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Night and the Enemy 3066917, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-19 20:00 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Night and the Enemy 3066917, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-19 20:00 UTC).
     Macro: Sammeln
       [Map] Bald Nacht-Meta (Grasgrüne Schwelle)! Kommt in den Trupp, Treffpunkt Pakt-Lager [&BAgIAAA=].
     Macro: Nacht: Sammelpunkte
@@ -30,9 +30,9 @@ Folder: Heart of Thorns (DE)
     Note: Paket Heart of Thorns (DE): Güldener Talkessel: Tarir (Güldener Talkessel, Karte 1043).
     Note: Pylonen beginnen (UTC): 01:30 03:30 05:30 07:30 09:30 11:30 13:30 15:30 17:30 19:30 21:30 23:30
     Note: Rankenkraken (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Defending Tarir 3221794, Battle in Tarir 3221790, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-19 20:00 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Defending Tarir 3221794, Battle in Tarir 3221790, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-19 20:00 UTC).
     Macro: Sammeln
       [Map] Bald Meta (Güldener Talkessel, Tarir)! Kommt in den Trupp, Treffpunkt Vergessene Stadt [&BMYHAAA=].
     Macro: Pylonen: Außenposten
@@ -50,9 +50,9 @@ Folder: Heart of Thorns (DE)
   Chain: Verschlungene Tiefen: Chak-Potentat (maps: 1045)
     Note: Paket Heart of Thorns (DE): Verschlungene Tiefen: Chak-Potentat (Verschlungene Tiefen, Karte 1045).
     Note: Chak-Potentat (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: King of the Jungle 3208196, Rata Novus Lane 3200389, Nuhoch Lane 2973300, Ogre Lane 2556488, SCAR Lane 2584298, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-19 20:00 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): King of the Jungle 3208196, Rata Novus Lane 3200389, Nuhoch Lane 2973300, Ogre Lane 2556488, SCAR Lane 2584298, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-19 20:00 UTC).
     Macro: Sammeln
       [Map] Bald Chak-Potentat in den Verschlungenen Tiefen! Kommt in den Trupp: vier Lanes (Rata Novus, Nuhoch, Oger, NARBE), je etwa 15 Leute.
     Macro: Lanes: aufteilen
@@ -67,9 +67,9 @@ Folder: Heart of Thorns (DE)
   Chain: Widerstand des Drachen (maps: 1041)
     Note: Paket Heart of Thorns (DE): Widerstand des Drachen (Widerstand des Drachen, Karte 1041).
     Note: Beginn (UTC): 01:30 03:30 05:30 07:30 09:30 11:30 13:30 15:30 17:30 19:30 21:30 23:30
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Advancing on the Blighting Towers 3066822, Dragon's Stand (meta event) 3206342, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-19 20:00 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Advancing on the Blighting Towers 3066822, Dragon's Stand (meta event) 3206342, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-19 20:00 UTC).
     Macro: Sammeln
       [Map] Bald Meta (Widerstand des Drachen)! Kommt in den Trupp am Basislager des Pakts [&BBAIAAA=]. Drei Lanes brauchen je 5+ Leute zum Start.
     Macro: Lanes: aufteilen

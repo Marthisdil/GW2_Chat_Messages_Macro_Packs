@@ -2,7 +2,7 @@
 
 `Callouts for Dry Top and the Silverwastes: the crash site, the sandstorm, the breach and the Vinewrath.`
 
-By `Chat Messages`. Metas and world bosses, German. Version 2.
+By `Chat Messages`. Metas and world bosses, German. Version 3.
 
 ## Chains
 
@@ -12,9 +12,9 @@ Folder: Living World Season 2 (DE)
     Note: Paket Living World Season 2 (DE): Trockenkuppe: Absturzstelle und Sandsturm (Trockenkuppe, Karte 988).
     Note: Absturzstelle (UTC): 00:00 01:00 02:00 03:00 04:00 05:00 06:00 07:00 08:00 09:00 10:00 11:00 12:00 13:00 14:00 15:00 16:00 17:00 18:00 19:00 20:00 21:00 22:00 23:00
     Note: Sandsturm (UTC): 00:40 01:40 02:40 03:40 04:40 05:40 06:40 07:40 08:40 09:40 10:40 11:40 12:40 13:40 14:40 15:40 16:40 17:40 18:40 19:40 20:40 21:40 22:40 23:40
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Crash Site (meta event) 3221804, Sandstorm! 3221806, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:57 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Crash Site (meta event) 3221804, Sandstorm! 3221806, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:57 UTC).
     Macro: Sammeln
       [Map] Trockenkuppe, Absturzstelle: Kommt in den Trupp! Helft den Zephyriten, vor dem Sandsturm Favor zu sammeln. Treffpunkt Wohlstand [&BHoHAAA=]
     Macro: Favor
@@ -27,9 +27,9 @@ Folder: Living World Season 2 (DE)
       [Squad] Der Sandsturm ist vorbei. Danke an alle!
   Chain: Die Silberwüste: Bresche und Rankenzorn (maps: 1015)
     Note: Paket Living World Season 2 (DE): Die Silberwüste: Bresche und Rankenzorn (Die Silberwüste, Karte 1015).
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Foothold 2972114, The Breach 3011000, Mordrem Vinewrath 3123444, Time Out (meta event) 3127720, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:57 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Foothold 2972114, The Breach 3011000, Mordrem Vinewrath 3123444, Time Out (meta event) 3127720, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:57 UTC).
     Macro: Sammeln
       [Map] Silberwüsten-Zug! Kommt in den Trupp, Wegmarke Lager der Standhaftigkeit [&BH8HAAA=]
     Macro: Forts

@@ -2,7 +2,7 @@
 
 `Callouts for the metas of Skywatch Archipelago, Amnytas and Inner Nayos.`
 
-By `Chat Messages`. Metas and world bosses, Spanish. Version 2.
+By `Chat Messages`. Metas and world bosses, Spanish. Version 3.
 
 ## Chains
 
@@ -11,9 +11,9 @@ Folder: Secrets of the Obscure (ES)
   Chain: Archipiélago Vistacielo: Torre del Brujo (maps: 1510)
     Note: Paquete Secrets of the Obscure (ES): Archipiélago Vistacielo: Torre del Brujo (Archipiélago Vistacielo, mapa 1510).
     Note: Inicio (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Unlocking the Wizard's Tower 3221803, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:52 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Unlocking the Wizard's Tower 3221803, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:52 UTC).
     Macro: Reunión
       [Map] ¡"Accediendo a la torre del brujo" pronto en el Archipiélago Vistacielo! Al escuadrón en la Luz de Droknar [&BL4NAAA=]
     Macro: Asombro
@@ -29,9 +29,9 @@ Folder: Secrets of the Obscure (ES)
   Chain: Amnytas: La Defensa de Amnytas (maps: 1517)
     Note: Paquete Secrets of the Obscure (ES): Amnytas: La Defensa de Amnytas (Amnytas, mapa 1517).
     Note: Inicio (UTC): 00:00 02:00 04:00 06:00 08:00 10:00 12:00 14:00 16:00 18:00 20:00 22:00
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: The Defense of Amnytas 3221800, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:52 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): The Defense of Amnytas 3221800, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:52 UTC).
     Macro: Reunión
       [Map] ¡La Defensa de Amnytas pronto! Al escuadrón, punto de ruta Bastión de lo Natural [&BDQOAAA=]
     Macro: Grietas
@@ -44,9 +44,9 @@ Folder: Secrets of the Obscure (ES)
       [Squad] La barrera aguanta. ¡Gracias a todos!
   Chain: Zona interior de Nayos: El camino a Heitor (maps: 1526)
     Note: Paquete Secrets of the Obscure (ES): Zona interior de Nayos: El camino a Heitor (Zona interior de Nayos, mapa 1526).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: The Road to Heitor 3094490, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:52 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): The Road to Heitor 3094490, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:52 UTC).
     Macro: Reunión
       [Map] ¡El camino a Heitor en la zona interior de Nayos! Eventos para preparar el Resguardo Astral y al escuadrón en el Campamento del Resguardo Astral [&BGYOAAA=]
     Macro: Balizas
@@ -57,9 +57,9 @@ Folder: Secrets of the Obscure (ES)
       [Squad] El territorio de Heitor está limpio. ¡Gracias a todos!
   Chain: Zona interior de Nayos: Los colmillos que rechinan (maps: 1526)
     Note: Paquete Secrets of the Obscure (ES): Zona interior de Nayos: Los colmillos que rechinan (Zona interior de Nayos, mapa 1526).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: The Fangs That Gnash 3080360, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:52 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): The Fangs That Gnash 3080360, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:52 UTC).
     Macro: Reunión
       [Map] ¡Los colmillos que rechinan en Nyedra! Al escuadrón, punto de ruta Vivac avanzado [&BHYOAAA=]
     Macro: Asalto
@@ -72,9 +72,9 @@ Folder: Secrets of the Obscure (ES)
       [Squad] Nyedra está libre de leales. ¡Gracias a todos!
   Chain: Zona interior de Nayos: En la guarida de la araña (maps: 1526)
     Note: Paquete Secrets of the Obscure (ES): Zona interior de Nayos: En la guarida de la araña (Zona interior de Nayos, mapa 1526).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Into the Spider's Lair 3117449, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:52 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Into the Spider's Lair 3117449, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:52 UTC).
     Macro: Reunión
       [Map] En la guarida de la araña (Zakiros) se abre cuando acaban El camino a Heitor y Los colmillos que rechinan. ¡Al escuadrón!
     Macro: Niebla

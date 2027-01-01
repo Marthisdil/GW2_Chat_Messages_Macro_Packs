@@ -2,7 +2,7 @@
 
 `Callouts for the bigger events of Living World Season 3, from Bloodstone Fen to Draconis Mons.`
 
-By `Chat Messages`. Metas and world bosses, English. Version 2.
+By `Chat Messages`. Metas and world bosses, English. Version 3.
 
 ## Chains
 
@@ -10,9 +10,9 @@ By `Chat Messages`. Metas and world bosses, English. Version 2.
 Folder: Living World Season 3
   Chain: Bloodstone Fen: Bloodstone Maw (maps: 1165)
     Note: Living World Season 3 pack: Bloodstone Fen: Bloodstone Maw (Bloodstone Fen, map 1165).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Bloodstone Maw (meta event) 2912632, event timer data 3217039.
-    Note: Built 2026-12-23 04:00 UTC with tools/meta_pack (facts read 2026-12-23 03:58 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Bloodstone Maw (meta event) 2912632, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:58 UTC).
     Macro: Formup
       [Map] Bloodstone Maw in Bloodstone Fen! Join the squad, waypoint Depths of the Maw [&BD8JAAA=]
     Macro: Constructs
@@ -23,9 +23,9 @@ Folder: Living World Season 3
       [Squad] Done. Thanks, everyone!
   Chain: Bloodstone Fen: Fragmented Wastes (maps: 1165)
     Note: Living World Season 3 pack: Bloodstone Fen: Fragmented Wastes (Bloodstone Fen, map 1165).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Fragmented Wastes (meta event) 2921980, event timer data 3217039.
-    Note: Built 2026-12-23 04:00 UTC with tools/meta_pack (facts read 2026-12-23 03:58 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Fragmented Wastes (meta event) 2921980, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:58 UTC).
     Macro: Formup
       [Map] Fragmented Wastes rifts in Bloodstone Fen! Join the squad, waypoint Ground Zero [&BEEJAAA=]
     Macro: Rifts
@@ -36,9 +36,9 @@ Folder: Living World Season 3
       [Squad] Thanks, everyone!
   Chain: Bloodstone Fen: Spirits of the Canyons (maps: 1165)
     Note: Living World Season 3 pack: Bloodstone Fen: Spirits of the Canyons (Bloodstone Fen, map 1165).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: The spirits mostly come out at night. Mostly... 3066807, event timer data 3217039.
-    Note: Built 2026-12-23 04:00 UTC with tools/meta_pack (facts read 2026-12-23 03:58 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): The spirits mostly come out at night. Mostly... 3066807, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:58 UTC).
     Macro: Formup
       [Map] Haunted Canyons spirits in Bloodstone Fen (night meta): join the squad! Waypoint Zealot's Overlook [&BE4JAAA=]
     Macro: Exorcise
@@ -49,9 +49,9 @@ Folder: Living World Season 3
       [Squad] The canyons are quiet. Thanks, everyone!
   Chain: Bitterfrost: Beacons of Koda (maps: 1178)
     Note: Living World Season 3 pack: Bitterfrost: Beacons of Koda (Bitterfrost Frontier, map 1178).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Beacons of Koda 2395196, event timer data 3217039.
-    Note: Built 2026-12-23 04:00 UTC with tools/meta_pack (facts read 2026-12-23 03:58 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Beacons of Koda 2395196, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:58 UTC).
     Macro: Formup
       [Map] Beacons of Koda in Bitterfrost Frontier! Join the squad, waypoint Koda's Welcome [&BIEJAAA=]
     Macro: Light
@@ -67,9 +67,9 @@ Folder: Living World Season 3
     Note: Saidra (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00
     Note: Loamhurst (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45
     Note: Noran (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Lake Doric White Mantle Control 3175913, event timer data 3217039.
-    Note: Built 2026-12-23 04:00 UTC with tools/meta_pack (facts read 2026-12-23 03:58 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Lake Doric White Mantle Control 3175913, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:58 UTC).
     Macro: Formup
       [Map] Lake Doric settlement fights: join the squad! The target is announced 5 minutes before it starts. Doric's Landing [&BK0JAAA=]
     Macro: Settlements
@@ -80,9 +80,9 @@ Folder: Living World Season 3
       [Squad] Well fought. Thanks, everyone!
   Chain: Siren's Landing: Shrine Power Grid (maps: 1203)
     Note: Living World Season 3 pack: Siren's Landing: Shrine Power Grid (Siren's Landing, map 1203).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Orrian Shrine Power Grid 2648853, event timer data 3217039.
-    Note: Built 2026-12-23 04:00 UTC with tools/meta_pack (facts read 2026-12-23 03:58 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Orrian Shrine Power Grid 2648853, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:58 UTC).
     Macro: Formup
       [Map] Orrian Shrine Power Grid in Siren's Landing! Join the squad, waypoint Camp Reclamation [&BO8JAAA=]
     Macro: Power
@@ -93,9 +93,9 @@ Folder: Living World Season 3
       [Squad] The grid is restored. Thanks, everyone!
   Chain: Draconis Mons: Cull the Destroyers (maps: 1195)
     Note: Living World Season 3 pack: Draconis Mons: Cull the Destroyers (Draconis Mons, map 1195).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Cull the destroyers 3180962, event timer data 3217039.
-    Note: Built 2026-12-23 04:00 UTC with tools/meta_pack (facts read 2026-12-23 03:58 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Cull the destroyers 3180962, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:58 UTC).
     Macro: Formup
       [Map] Cull the destroyers in Draconis Mons! Join the squad, waypoint Mariner Landing [&BL0JAAA=]
     Macro: Amassing

@@ -2,7 +2,7 @@
 
 `Callouts for the metas of the Maguuma Jungle: the night bosses, Tarir, the Chak Gerent and Dragon's Stand.`
 
-By `Chat Messages`. Metas and world bosses, Spanish. Version 2.
+By `Chat Messages`. Metas and world bosses, Spanish. Version 3.
 
 ## Chains
 
@@ -12,9 +12,9 @@ Folder: Heart of Thorns (ES)
     Note: Paquete Heart of Thorns (ES): Umbral Verdeante: jefes nocturnos (Umbral Verdeante, mapa 1052).
     Note: Empieza la noche (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45
     Note: Jefes del dosel (UTC): 00:10 02:10 04:10 06:10 08:10 10:10 12:10 14:10 16:10 18:10 20:10 22:10
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Night and the Enemy 3066917, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-19 20:00 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Night and the Enemy 3066917, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-19 20:00 UTC).
     Macro: Reunión
       [Map] ¡Meta nocturna de Umbral Verdeante pronto! Al escuadrón. Punto de reunión: Campamento del Pacto [&BAgIAAA=].
     Macro: Noche: puntos de unión
@@ -30,9 +30,9 @@ Folder: Heart of Thorns (ES)
     Note: Paquete Heart of Thorns (ES): Valle Áurico: Tarir (Valle Áurico, mapa 1043).
     Note: Empiezan los pilones (UTC): 01:30 03:30 05:30 07:30 09:30 11:30 13:30 15:30 17:30 19:30 21:30 23:30
     Note: Octohiedra (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Defending Tarir 3221794, Battle in Tarir 3221790, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-19 20:00 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Defending Tarir 3221794, Battle in Tarir 3221790, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-19 20:00 UTC).
     Macro: Reunión
       [Map] ¡Meta del Valle Áurico (Tarir) pronto! Al escuadrón. Punto de reunión: Ciudad de los Olvidados [&BMYHAAA=].
     Macro: Pilones: avanzadillas
@@ -50,9 +50,9 @@ Folder: Heart of Thorns (ES)
   Chain: Profundidades Enredadas: Regente chak (maps: 1045)
     Note: Paquete Heart of Thorns (ES): Profundidades Enredadas: Regente chak (Profundidades Enredadas, mapa 1045).
     Note: Regente chak (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: King of the Jungle 3208196, Rata Novus Lane 3200389, Nuhoch Lane 2973300, Ogre Lane 2556488, SCAR Lane 2584298, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-19 20:00 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): King of the Jungle 3208196, Rata Novus Lane 3200389, Nuhoch Lane 2973300, Ogre Lane 2556488, SCAR Lane 2584298, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-19 20:00 UTC).
     Macro: Reunión
       [Map] ¡Regente chak de Profundidades Enredadas pronto! Al escuadrón: cuatro carriles (Rata Novus, Nuhoch, Ogros, RACE), unas 15 personas cada uno.
     Macro: Carriles: dividirse
@@ -67,9 +67,9 @@ Folder: Heart of Thorns (ES)
   Chain: Defensa del Dragón (maps: 1041)
     Note: Paquete Heart of Thorns (ES): Defensa del Dragón (Defensa del Dragón, mapa 1041).
     Note: Inicio (UTC): 01:30 03:30 05:30 07:30 09:30 11:30 13:30 15:30 17:30 19:30 21:30 23:30
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Advancing on the Blighting Towers 3066822, Dragon's Stand (meta event) 3206342, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-19 20:00 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Advancing on the Blighting Towers 3066822, Dragon's Stand (meta event) 3206342, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-19 20:00 UTC).
     Macro: Reunión
       [Map] ¡Meta de Defensa del Dragón pronto! Al escuadrón en el Campamento Base del Pacto [&BBAIAAA=]. Tres carriles, 5+ personas cada uno para empezar.
     Macro: Carriles: dividirse

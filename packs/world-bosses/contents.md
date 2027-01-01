@@ -2,7 +2,7 @@
 
 `Callouts for the core world bosses, from the Shadow Behemoth to Tequatl, Triple Trouble and the Karka Queen.`
 
-By `Chat Messages`. Metas and world bosses, English. Version 2.
+By `Chat Messages`. Metas and world bosses, English. Version 3.
 
 ## Chains
 
@@ -11,9 +11,9 @@ Folder: World bosses
   Chain: Queensdale: Shadow Behemoth (maps: 15)
     Note: World bosses pack: Queensdale: Shadow Behemoth (Queensdale, map 15).
     Note: Starts (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Shadow Behemoth 3029864, Defeat the shadow behemoth 3006237, event timer data 3217039.
-    Note: Built 2026-12-23 03:46 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Shadow Behemoth 3029864, Defeat the shadow behemoth 3006237, event timer data 3217039.
+    Note: Built 2027-01-01 23:50 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
     Macro: Formup
       [Map] Shadow Behemoth soon in Queensdale! Join the squad at Godslost Swamp, waypoint Swamplost Haven [&BPcAAAA=]
     Macro: Portals
@@ -25,9 +25,9 @@ Folder: World bosses
   Chain: Metrica Province: Fire Elemental (maps: 35)
     Note: World bosses pack: Metrica Province: Fire Elemental (Metrica Province, map 35).
     Note: Starts (UTC): 00:45 02:45 04:45 06:45 08:45 10:45 12:45 14:45 16:45 18:45 20:45 22:45
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Fire Elemental 3120381, Destroy the fire elemental created from chaotic energy fusing with the C.L.E.A.N. 5000's energy core 3175959, event timer data 3217039.
-    Note: Built 2026-12-23 03:46 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Fire Elemental 3120381, Destroy the fire elemental created from chaotic energy fusing with the C.L.E.A.N. 5000's energy core 3175959, event timer data 3217039.
+    Note: Built 2027-01-01 23:50 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
     Macro: Formup
       [Map] Fire Elemental soon in Metrica Province! Join the squad at the Thaumanova Reactor, waypoint Muridian [&BEcAAAA=]
     Macro: Fight
@@ -39,9 +39,9 @@ Folder: World bosses
   Chain: Caledon Forest: Great Jungle Wurm (maps: 34)
     Note: World bosses pack: Caledon Forest: Great Jungle Wurm (Caledon Forest, map 34).
     Note: Starts (UTC): 01:15 03:15 05:15 07:15 09:15 11:15 13:15 15:15 17:15 19:15 21:15 23:15
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Great Jungle Wurm 3193454, Defeat the great jungle wurm 3198917, event timer data 3217039.
-    Note: Built 2026-12-23 03:46 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Great Jungle Wurm 3193454, Defeat the great jungle wurm 3198917, event timer data 3217039.
+    Note: Built 2027-01-01 23:50 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
     Macro: Formup
       [Map] Great Jungle Wurm soon in Caledon Forest! Join the squad at Wychmire Swamp, waypoint Twilight Arbor [&BEEFAAA=]
     Macro: Husks
@@ -53,9 +53,9 @@ Folder: World bosses
   Chain: Wayfarer Foothills: Svanir Shaman Chief (maps: 28)
     Note: World bosses pack: Wayfarer Foothills: Svanir Shaman Chief (Wayfarer Foothills, map 28).
     Note: Starts (UTC): 00:15 02:15 04:15 06:15 08:15 10:15 12:15 14:15 16:15 18:15 20:15 22:15
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Champion Svanir Shaman Chief 3029861, Kill the Svanir shaman chief to break his control over the ice elemental 3119651, event timer data 3217039.
-    Note: Built 2026-12-23 03:46 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Champion Svanir Shaman Chief 3029861, Kill the Svanir shaman chief to break his control over the ice elemental 3119651, event timer data 3217039.
+    Note: Built 2027-01-01 23:50 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
     Macro: Formup
       [Map] Svanir Shaman Chief soon in Wayfarer Foothills! Join the squad, waypoint Krennak's Homestead [&BMIDAAA=]
     Macro: Fight
@@ -67,9 +67,9 @@ Folder: World bosses
   Chain: Harathi Hinterlands: Modniir Ulgoth (maps: 17)
     Note: World bosses pack: Harathi Hinterlands: Modniir Ulgoth (Harathi Hinterlands, map 17).
     Note: Starts (UTC): 01:30 04:30 07:30 10:30 13:30 16:30 19:30 22:30
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Modniir Ulgoth 3217570, Defeat Ulgoth the Modniir and his minions 3087406, event timer data 3217039.
-    Note: Built 2026-12-23 03:46 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Modniir Ulgoth 3217570, Defeat Ulgoth the Modniir and his minions 3087406, event timer data 3217039.
+    Note: Built 2027-01-01 23:50 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
     Macro: Formup
       [Map] Modniir Ulgoth soon in Harathi Hinterlands! Join the squad, waypoint Junction Camp [&BLAAAAA=]
     Macro: Beasts and hands
@@ -81,9 +81,9 @@ Folder: World bosses
   Chain: Bloodtide Coast: Taidha Covington (maps: 73)
     Note: World bosses pack: Bloodtide Coast: Taidha Covington (Bloodtide Coast, map 73).
     Note: Starts (UTC): 00:00 03:00 06:00 09:00 12:00 15:00 18:00 21:00
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Admiral Taidha Covington 3194960, Kill Admiral Taidha Covington 3119650, event timer data 3217039.
-    Note: Built 2026-12-23 03:46 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Admiral Taidha Covington 3194960, Kill Admiral Taidha Covington 3119650, event timer data 3217039.
+    Note: Built 2027-01-01 23:50 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
     Macro: Formup
       [Map] Admiral Taidha Covington soon in Bloodtide Coast! Join the squad at Laughing Gull Island [&BKgBAAA=]
     Macro: Fight
@@ -95,9 +95,9 @@ Folder: World bosses
   Chain: Blazeridge Steppes: The Shatterer (maps: 20)
     Note: World bosses pack: Blazeridge Steppes: The Shatterer (Blazeridge Steppes, map 20).
     Note: Starts (UTC): 01:00 04:00 07:00 10:00 13:00 16:00 19:00 22:00
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: The Shatterer 3203297, Slay the Shatterer 3203298, event timer data 3217039.
-    Note: Built 2026-12-23 03:46 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): The Shatterer 3203297, Slay the Shatterer 3203298, event timer data 3217039.
+    Note: Built 2027-01-01 23:50 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
     Macro: Formup
       [Map] The Shatterer soon in Blazeridge Steppes! Join the squad at Lowland Burns [&BE4DAAA=]
     Macro: Turrets
@@ -111,9 +111,9 @@ Folder: World bosses
   Chain: Mount Maelstrom: Megadestroyer (maps: 39)
     Note: World bosses pack: Mount Maelstrom: Megadestroyer (Mount Maelstrom, map 39).
     Note: Starts (UTC): 00:30 03:30 06:30 09:30 12:30 15:30 18:30 21:30
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Megadestroyer 3196055, Kill the megadestroyer before it blows everyone up 3003165, event timer data 3217039.
-    Note: Built 2026-12-23 03:46 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Megadestroyer 3196055, Kill the megadestroyer before it blows everyone up 3003165, event timer data 3217039.
+    Note: Built 2027-01-01 23:50 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
     Macro: Formup
       [Map] Megadestroyer soon in Mount Maelstrom! Join the squad, waypoint Maelstrom's [&BM0CAAA=]
     Macro: Fight
@@ -125,9 +125,9 @@ Folder: World bosses
   Chain: Mount Maelstrom: Golem Mark II (maps: 39)
     Note: World bosses pack: Mount Maelstrom: Golem Mark II (Mount Maelstrom, map 39).
     Note: Starts (UTC): 02:00 05:00 08:00 11:00 14:00 17:00 20:00 23:00
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Inquest Golem Mark II 3176537, Defeat the Inquest's golem Mark II 3200172, event timer data 3217039.
-    Note: Built 2026-12-23 03:46 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Inquest Golem Mark II 3176537, Defeat the Inquest's golem Mark II 3200172, event timer data 3217039.
+    Note: Built 2027-01-01 23:50 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
     Macro: Formup
       [Map] Inquest Golem Mark II soon in Mount Maelstrom! Join the squad, waypoint Old Sledge Site [&BNQCAAA=]
     Macro: Fight
@@ -139,9 +139,9 @@ Folder: World bosses
   Chain: Frostgorge Sound: Claw of Jormag (maps: 30)
     Note: World bosses pack: Frostgorge Sound: Claw of Jormag (Frostgorge Sound, map 30).
     Note: Starts (UTC): 02:30 05:30 08:30 11:30 14:30 17:30 20:30 23:30
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Claw of Jormag 3087458, Defeat the Claw of Jormag 3175242, event timer data 3217039.
-    Note: Built 2026-12-23 03:46 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Claw of Jormag 3087458, Defeat the Claw of Jormag 3175242, event timer data 3217039.
+    Note: Built 2027-01-01 23:50 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
     Macro: Formup
       [Map] Claw of Jormag soon in Frostgorge Sound! Join the squad, waypoint Earthshake [&BHoCAAA=]
     Macro: Phase 1: ice wall
@@ -153,9 +153,9 @@ Folder: World bosses
   Chain: Bloodtide Coast: Triple Trouble (maps: 73)
     Note: World bosses pack: Bloodtide Coast: Triple Trouble (Bloodtide Coast, map 73).
     Note: Starts (UTC): 01:00 04:00 08:00 12:30 17:00 20:00
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Triple Trouble 3190829, Defeat the amber head of the great jungle wurm 3186417, Defeat the cobalt head of the great jungle wurm 3186416, Defeat the crimson head of the great jungle wurm 3186418, event timer data 3217039.
-    Note: Built 2026-12-23 03:46 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Triple Trouble 3190829, Defeat the amber head of the great jungle wurm 3186417, Defeat the cobalt head of the great jungle wurm 3186416, Defeat the crimson head of the great jungle wurm 3186418, event timer data 3217039.
+    Note: Built 2027-01-01 23:50 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
     Macro: Formup
       [Map] Triple Trouble (three wurms) soon in Bloodtide Coast! Join the squad at Firthside Vigil [&BKoBAAA=] It needs a big, organised group.
     Macro: Escort
@@ -175,9 +175,9 @@ Folder: World bosses
   Chain: Sparkfly Fen: Tequatl the Sunless (maps: 53)
     Note: World bosses pack: Sparkfly Fen: Tequatl the Sunless (Sparkfly Fen, map 53).
     Note: Starts (UTC): 00:00 03:00 07:00 11:30 16:00 19:00
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Tequatl the Sunless 3176236, Defeat Tequatl the Sunless 3160912, event timer data 3217039.
-    Note: Built 2026-12-23 03:46 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Tequatl the Sunless 3176236, Defeat Tequatl the Sunless 3160912, event timer data 3217039.
+    Note: Built 2027-01-01 23:50 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
     Macro: Formup
       [Map] Tequatl the Sunless soon in Sparkfly Fen! Join the squad, waypoint Splintered Coast [&BNABAAA=]
     Macro: Fight
@@ -193,9 +193,9 @@ Folder: World bosses
   Chain: Southsun Cove: Karka Queen (maps: 873)
     Note: World bosses pack: Southsun Cove: Karka Queen (Southsun Cove, map 873).
     Note: Starts (UTC): 02:00 06:00 10:30 15:00 18:00 23:00
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Legendary Karka Queen 3193486, Defeat the Karka Queen threatening the settlements 3137931, event timer data 3217039.
-    Note: Built 2026-12-23 03:46 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Legendary Karka Queen 3193486, Defeat the Karka Queen threatening the settlements 3137931, event timer data 3217039.
+    Note: Built 2027-01-01 23:50 UTC with tools/meta_pack (facts read 2026-12-23 03:44 UTC).
     Macro: Formup
       [Map] Karka Queen soon in Southsun Cove! Join the squad, waypoint Pearl Islet [&BNUGAAA=]
     Macro: Settlements

@@ -2,7 +2,7 @@
 
 `Callouts for the bigger events of Living World Season 3, from Bloodstone Fen to Draconis Mons.`
 
-By `Chat Messages`. Metas and world bosses, Spanish. Version 2.
+By `Chat Messages`. Metas and world bosses, Spanish. Version 3.
 
 ## Chains
 
@@ -10,9 +10,9 @@ By `Chat Messages`. Metas and world bosses, Spanish. Version 2.
 Folder: Living World Season 3 (ES)
   Chain: Pantano de la Hematites: Fauces de la Hematites (maps: 1165)
     Note: Paquete Living World Season 3 (ES): Pantano de la Hematites: Fauces de la Hematites (Pantano de la Hematites, mapa 1165).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Bloodstone Maw (meta event) 2912632, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:58 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Bloodstone Maw (meta event) 2912632, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:58 UTC).
     Macro: Reunión
       [Map] ¡Fauces de la Hematites en el Pantano de la Hematites! Al escuadrón, punto de ruta Profundidades de las Fauces [&BD8JAAA=]
     Macro: Constructos
@@ -23,9 +23,9 @@ Folder: Living World Season 3 (ES)
       [Squad] Hecho. ¡Gracias a todos!
   Chain: Pantano de la Hematites: Erial Fragmentado (maps: 1165)
     Note: Paquete Living World Season 3 (ES): Pantano de la Hematites: Erial Fragmentado (Pantano de la Hematites, mapa 1165).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Fragmented Wastes (meta event) 2921980, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:58 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Fragmented Wastes (meta event) 2921980, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:58 UTC).
     Macro: Reunión
       [Map] ¡Grietas del Erial Fragmentado en el Pantano de la Hematites! Al escuadrón, punto de ruta Zona de Impacto [&BEEJAAA=]
     Macro: Grietas
@@ -36,9 +36,9 @@ Folder: Living World Season 3 (ES)
       [Squad] ¡Gracias a todos!
   Chain: Pantano de la Hematites: espíritus de los cañones (maps: 1165)
     Note: Paquete Living World Season 3 (ES): Pantano de la Hematites: espíritus de los cañones (Pantano de la Hematites, mapa 1165).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: The spirits mostly come out at night. Mostly... 3066807, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:58 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): The spirits mostly come out at night. Mostly... 3066807, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:58 UTC).
     Macro: Reunión
       [Map] Espíritus de los Cañones Encantados en el Pantano de la Hematites (meta nocturna): ¡al escuadrón! Punto de ruta Mirador del Zelote [&BE4JAAA=]
     Macro: Exorcizar
@@ -49,9 +49,9 @@ Folder: Living World Season 3 (ES)
       [Squad] Los cañones están en calma. ¡Gracias a todos!
   Chain: Frontera de Escarchamarga: Balizas de Koda (maps: 1178)
     Note: Paquete Living World Season 3 (ES): Frontera de Escarchamarga: Balizas de Koda (Frontera de Escarchamarga, mapa 1178).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Beacons of Koda 2395196, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:58 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Beacons of Koda 2395196, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:58 UTC).
     Macro: Reunión
       [Map] ¡Balizas de Koda en la Frontera de Escarchamarga! Al escuadrón, punto de ruta Bienvenida de Koda [&BIEJAAA=]
     Macro: Encender
@@ -67,9 +67,9 @@ Folder: Living World Season 3 (ES)
     Note: Saidra (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00
     Note: Nueva Loamhurst (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45
     Note: Noran (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Lake Doric White Mantle Control 3175913, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:58 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Lake Doric White Mantle Control 3175913, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:58 UTC).
     Macro: Reunión
       [Map] Peleas de asentamientos en el Lago Doric: ¡al escuadrón! El objetivo se anuncia 5 minutos antes. Desembarco de Doric [&BK0JAAA=]
     Macro: Asentamientos
@@ -80,9 +80,9 @@ Folder: Living World Season 3 (ES)
       [Squad] Buena pelea. ¡Gracias a todos!
   Chain: Desembarco de la Sirena: red de santuarios (maps: 1203)
     Note: Paquete Living World Season 3 (ES): Desembarco de la Sirena: red de santuarios (Desembarco de la Sirena, mapa 1203).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Orrian Shrine Power Grid 2648853, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:58 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Orrian Shrine Power Grid 2648853, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:58 UTC).
     Macro: Reunión
       [Map] ¡Red de energía del Santuario Orriano en el Desembarco de la Sirena! Al escuadrón: Campamento Reclamación [&BO8JAAA=]
     Macro: Energía
@@ -93,9 +93,9 @@ Folder: Living World Season 3 (ES)
       [Squad] La red está restaurada. ¡Gracias a todos!
   Chain: Draconis Mons: Extermina a los destructores (maps: 1195)
     Note: Paquete Living World Season 3 (ES): Draconis Mons: Extermina a los destructores (Draconis Mons, mapa 1195).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Cull the destroyers 3180962, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:58 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Cull the destroyers 3180962, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:58 UTC).
     Macro: Reunión
       [Map] ¡Extermina a los destructores en Draconis Mons! Al escuadrón, punto de ruta Desembarco del Marinero [&BL0JAAA=]
     Macro: Hordas
