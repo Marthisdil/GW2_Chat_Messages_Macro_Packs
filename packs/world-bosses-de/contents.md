@@ -2,7 +2,7 @@
 
 `Callouts for the core world bosses, from the Shadow Behemoth to Tequatl, Triple Trouble and the Karka Queen.`
 
-By `Chat Messages`. Metas and world bosses, German. Version 2.
+By `Chat Messages`. Metas and world bosses, German. Version 3.
 
 ## Chains
 
@@ -11,9 +11,9 @@ Folder: Weltbosse (DE)
   Chain: Königintal: Schatten-Behemoth (maps: 15)
     Note: Paket Weltbosse (DE): Königintal: Schatten-Behemoth (Königintal, Karte 15).
     Note: Beginn (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Shadow Behemoth 3029864, Defeat the shadow behemoth 3006237, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Shadow Behemoth 3029864, Defeat the shadow behemoth 3006237, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
     Macro: Sammeln
       [Map] Bald Schatten-Behemoth im Königintal! Kommt in den Trupp im Gottlosen Sumpf, Wegmarke Sumpf-Freistatt [&BPcAAAA=]
     Macro: Portale
@@ -25,9 +25,9 @@ Folder: Weltbosse (DE)
   Chain: Provinz Metrica: Feuer-Elementar (maps: 35)
     Note: Paket Weltbosse (DE): Provinz Metrica: Feuer-Elementar (Provinz Metrica, Karte 35).
     Note: Beginn (UTC): 00:45 02:45 04:45 06:45 08:45 10:45 12:45 14:45 16:45 18:45 20:45 22:45
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Fire Elemental 3120381, Destroy the fire elemental created from chaotic energy fusing with the C.L.E.A.N. 5000's energy core 3175959, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Fire Elemental 3120381, Destroy the fire elemental created from chaotic energy fusing with the C.L.E.A.N. 5000's energy core 3175959, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
     Macro: Sammeln
       [Map] Bald Feuer-Elementar in der Provinz Metrica! Kommt in den Trupp am Thaumanova-Reaktor, Wegmarke Muridianisches Hochland [&BEcAAAA=]
     Macro: Kampf
@@ -39,9 +39,9 @@ Folder: Weltbosse (DE)
   Chain: Caledon-Wald: Großer Dschungelwurm (maps: 34)
     Note: Paket Weltbosse (DE): Caledon-Wald: Großer Dschungelwurm (Caledon-Wald, Karte 34).
     Note: Beginn (UTC): 01:15 03:15 05:15 07:15 09:15 11:15 13:15 15:15 17:15 19:15 21:15 23:15
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Great Jungle Wurm 3193454, Defeat the great jungle wurm 3198917, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Great Jungle Wurm 3193454, Defeat the great jungle wurm 3198917, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
     Macro: Sammeln
       [Map] Bald Großer Dschungelwurm im Caledon-Wald! Kommt in den Trupp im Bergsuhlensumpf, Wegmarke Zwielichtgarten [&BEEFAAA=]
     Macro: Husks
@@ -53,9 +53,9 @@ Folder: Weltbosse (DE)
   Chain: Wanderer-Hügel: Schamanenoberhaupt der Svanir (maps: 28)
     Note: Paket Weltbosse (DE): Wanderer-Hügel: Schamanenoberhaupt der Svanir (Wanderer-Hügel, Karte 28).
     Note: Beginn (UTC): 00:15 02:15 04:15 06:15 08:15 10:15 12:15 14:15 16:15 18:15 20:15 22:15
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Champion Svanir Shaman Chief 3029861, Kill the Svanir shaman chief to break his control over the ice elemental 3119651, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Champion Svanir Shaman Chief 3029861, Kill the Svanir shaman chief to break his control over the ice elemental 3119651, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
     Macro: Sammeln
       [Map] Bald Schamanenoberhaupt der Svanir in den Wanderer-Hügeln! Kommt in den Trupp, Wegmarke Krennaks Gehöft [&BMIDAAA=]
     Macro: Kampf
@@ -67,9 +67,9 @@ Folder: Weltbosse (DE)
   Chain: Harathi-Hinterland: Modniir Ulgoth (maps: 17)
     Note: Paket Weltbosse (DE): Harathi-Hinterland: Modniir Ulgoth (Harathi-Hinterland, Karte 17).
     Note: Beginn (UTC): 01:30 04:30 07:30 10:30 13:30 16:30 19:30 22:30
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Modniir Ulgoth 3217570, Defeat Ulgoth the Modniir and his minions 3087406, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Modniir Ulgoth 3217570, Defeat Ulgoth the Modniir and his minions 3087406, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
     Macro: Sammeln
       [Map] Bald Modniir Ulgoth im Harathi-Hinterland! Kommt in den Trupp, Wegmarke Knotenpunkt-Lager [&BLAAAAA=]
     Macro: Bestien und Hände
@@ -81,9 +81,9 @@ Folder: Weltbosse (DE)
   Chain: Blutstrom-Küste: Taidha Covington (maps: 73)
     Note: Paket Weltbosse (DE): Blutstrom-Küste: Taidha Covington (Blutstrom-Küste, Karte 73).
     Note: Beginn (UTC): 00:00 03:00 06:00 09:00 12:00 15:00 18:00 21:00
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Admiral Taidha Covington 3194960, Kill Admiral Taidha Covington 3119650, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Admiral Taidha Covington 3194960, Kill Admiral Taidha Covington 3119650, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
     Macro: Sammeln
       [Map] Bald Admiral Taidha Covington an der Blutstrom-Küste! Kommt in den Trupp auf der Lachmöwen-Insel [&BKgBAAA=]
     Macro: Kampf
@@ -95,9 +95,9 @@ Folder: Weltbosse (DE)
   Chain: Flammenkamm-Steppe: Der Zerschmetterer (maps: 20)
     Note: Paket Weltbosse (DE): Flammenkamm-Steppe: Der Zerschmetterer (Flammenkamm-Steppe, Karte 20).
     Note: Beginn (UTC): 01:00 04:00 07:00 10:00 13:00 16:00 19:00 22:00
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: The Shatterer 3203297, Slay the Shatterer 3203298, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): The Shatterer 3203297, Slay the Shatterer 3203298, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
     Macro: Sammeln
       [Map] Bald der Zerschmetterer in der Flammenkamm-Steppe! Kommt in den Trupp beim Tiefland-Brand [&BE4DAAA=]
     Macro: Geschütze
@@ -111,9 +111,9 @@ Folder: Weltbosse (DE)
   Chain: Mahlstromgipfel: Mega-Zerstörer (maps: 39)
     Note: Paket Weltbosse (DE): Mahlstromgipfel: Mega-Zerstörer (Mahlstromgipfel, Karte 39).
     Note: Beginn (UTC): 00:30 03:30 06:30 09:30 12:30 15:30 18:30 21:30
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Megadestroyer 3196055, Kill the megadestroyer before it blows everyone up 3003165, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Megadestroyer 3196055, Kill the megadestroyer before it blows everyone up 3003165, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
     Macro: Sammeln
       [Map] Bald Mega-Zerstörer am Mahlstromgipfel! Kommt in den Trupp, Wegmarke Mahlstrom [&BM0CAAA=]
     Macro: Kampf
@@ -125,9 +125,9 @@ Folder: Weltbosse (DE)
   Chain: Mahlstromgipfel: Golem Typ II (maps: 39)
     Note: Paket Weltbosse (DE): Mahlstromgipfel: Golem Typ II (Mahlstromgipfel, Karte 39).
     Note: Beginn (UTC): 02:00 05:00 08:00 11:00 14:00 17:00 20:00 23:00
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Inquest Golem Mark II 3176537, Defeat the Inquest's golem Mark II 3200172, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Inquest Golem Mark II 3176537, Defeat the Inquest's golem Mark II 3200172, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
     Macro: Sammeln
       [Map] Bald Inquestur-Golem Typ II am Mahlstromgipfel! Kommt in den Trupp, Wegmarke Alter Hammergrund [&BNQCAAA=]
     Macro: Kampf
@@ -139,9 +139,9 @@ Folder: Weltbosse (DE)
   Chain: Eisklamm-Sund: Klaue von Jormag (maps: 30)
     Note: Paket Weltbosse (DE): Eisklamm-Sund: Klaue von Jormag (Eisklamm-Sund, Karte 30).
     Note: Beginn (UTC): 02:30 05:30 08:30 11:30 14:30 17:30 20:30 23:30
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Claw of Jormag 3087458, Defeat the Claw of Jormag 3175242, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Claw of Jormag 3087458, Defeat the Claw of Jormag 3175242, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
     Macro: Sammeln
       [Map] Bald Klaue von Jormag im Eisklamm-Sund! Kommt in den Trupp, Wegmarke Erdbeben [&BHoCAAA=]
     Macro: Phase 1: Eiswand
@@ -153,9 +153,9 @@ Folder: Weltbosse (DE)
   Chain: Blutstrom-Küste: Dreifacher Ärger (maps: 73)
     Note: Paket Weltbosse (DE): Blutstrom-Küste: Dreifacher Ärger (Blutstrom-Küste, Karte 73).
     Note: Beginn (UTC): 01:00 04:00 08:00 12:30 17:00 20:00
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Triple Trouble 3190829, Defeat the amber head of the great jungle wurm 3186417, Defeat the cobalt head of the great jungle wurm 3186416, Defeat the crimson head of the great jungle wurm 3186418, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Triple Trouble 3190829, Defeat the amber head of the great jungle wurm 3186417, Defeat the cobalt head of the great jungle wurm 3186416, Defeat the crimson head of the great jungle wurm 3186418, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
     Macro: Sammeln
       [Map] Bald Dreifacher Ärger (drei Würmer) an der Blutstrom-Küste! Kommt in den Trupp, Wegmarke Wachsame der Fördenmündung [&BKoBAAA=] Braucht eine große, organisierte Gruppe.
     Macro: Eskorte
@@ -175,9 +175,9 @@ Folder: Weltbosse (DE)
   Chain: Funkenschwärmersumpf: Tequatl der Sonnenlose (maps: 53)
     Note: Paket Weltbosse (DE): Funkenschwärmersumpf: Tequatl der Sonnenlose (Funkenschwärmersumpf, Karte 53).
     Note: Beginn (UTC): 00:00 03:00 07:00 11:30 16:00 19:00
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Tequatl the Sunless 3176236, Defeat Tequatl the Sunless 3160912, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Tequatl the Sunless 3176236, Defeat Tequatl the Sunless 3160912, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
     Macro: Sammeln
       [Map] Bald Tequatl der Sonnenlose im Funkenschwärmersumpf! Kommt in den Trupp, Wegmarke Splitterküste [&BNABAAA=]
     Macro: Kampf
@@ -193,9 +193,9 @@ Folder: Weltbosse (DE)
   Chain: Südlicht-Bucht: Karka-Königin (maps: 873)
     Note: Paket Weltbosse (DE): Südlicht-Bucht: Karka-Königin (Südlicht-Bucht, Karte 873).
     Note: Beginn (UTC): 02:00 06:00 10:30 15:00 18:00 23:00
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Legendary Karka Queen 3193486, Defeat the Karka Queen threatening the settlements 3137931, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Legendary Karka Queen 3193486, Defeat the Karka Queen threatening the settlements 3137931, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:44 UTC).
     Macro: Sammeln
       [Map] Bald Karka-Königin in der Südlicht-Bucht! Kommt in den Trupp, Wegmarke Perlen-Inselchen [&BNUGAAA=]
     Macro: Siedlungen

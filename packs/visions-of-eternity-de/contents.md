@@ -2,7 +2,7 @@
 
 `Callouts for the metas of Castora, from Hammerhart Rumble to Depths of Cruelty.`
 
-By `Chat Messages`. Metas and world bosses, German. Version 2.
+By `Chat Messages`. Metas and world bosses, German. Version 3.
 
 ## Chains
 
@@ -11,9 +11,9 @@ Folder: Visions of Eternity (DE)
   Chain: Strand der Wracks: Hammerhart-Krawall (maps: 1595)
     Note: Paket Visions of Eternity (DE): Strand der Wracks: Hammerhart-Krawall (Strand der Wracks, Karte 1595).
     Note: Beginn (UTC): 00:40 02:40 04:40 06:40 08:40 10:40 12:40 14:40 16:40 18:40 20:40 22:40
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Hammerhart Rumble! 3221796, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:50 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Hammerhart Rumble! 3221796, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:50 UTC).
     Macro: Sammeln
       [Map] Bald Hammerhart-Krawall in der Drallsenke! Kommt in den Trupp bei Canachs Kaschemme [&BJEPAAA=] Der "Found"-Teleporter im Lagerraum des Pubs bringt euch schnell hin.
     Macro: Polarität
@@ -27,9 +27,9 @@ Folder: Visions of Eternity (DE)
   Chain: Sternenlicht-Gehölz: Secrets of the Weald (maps: 1593)
     Note: Paket Visions of Eternity (DE): Sternenlicht-Gehölz: Secrets of the Weald (Sternenlicht-Gehölz, Karte 1593).
     Note: Beginn (UTC): 01:40 03:40 05:40 07:40 09:40 11:40 13:40 15:40 17:40 19:40 21:40 23:40
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Secrets of the Weald 3221797, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:50 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Secrets of the Weald 3221797, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:50 UTC).
     Macro: Sammeln
       [Map] Bald Secrets of the Weald am Kloster der Sterne! Kommt in den Trupp bei der Abtei-Expedition [&BJ4PAAA=]
     Macro: Excavators
@@ -43,9 +43,9 @@ Folder: Visions of Eternity (DE)
   Chain: Ewigkeitsgarten: Shackles of the Ancients (maps: 1622)
     Note: Paket Visions of Eternity (DE): Ewigkeitsgarten: Shackles of the Ancients (Ewigkeitsgarten, Karte 1622).
     Note: Beginn (UTC): 01:15 03:15 05:15 07:15 09:15 11:15 13:15 15:15 17:15 19:15 21:15 23:15
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Shackles of the Ancients 3221798, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:50 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Shackles of the Ancients 3221798, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:50 UTC).
     Macro: Sammeln
       [Map] Bald Shackles of the Ancients im Ewigkeitsgarten! Kommt in den Trupp, wir sammeln uns in Pilgersruh [&BPwPAAA=]
     Macro: Schmiede
@@ -59,9 +59,9 @@ Folder: Visions of Eternity (DE)
   Chain: Leyquellen-Senke: Depths of Cruelty (maps: 1633)
     Note: Paket Visions of Eternity (DE): Leyquellen-Senke: Depths of Cruelty (Leyquellen-Senke, Karte 1633).
     Note: Beginn (UTC): 02:00 05:00 08:00 11:00 14:00 17:00 20:00 23:00
-    Note: Fakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
-    Note: Wiki-Versionen: Depths of Cruelty 3221795, Event-Timer-Daten 3217039.
-    Note: Erstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:50 UTC).
+    Note: Erstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.
+    Note: Quellseiten im Wiki (Version): Depths of Cruelty 3221795, Event-Timer-Daten 3217039.
+    Note: Erstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:50 UTC).
     Macro: Sammeln
       [Map] Bald Depths of Cruelty in der Leyquellen-Senke! Kommt in den Trupp bei der Halle des Zusammenbaus [&BDYQAAA=]
     Macro: Risse

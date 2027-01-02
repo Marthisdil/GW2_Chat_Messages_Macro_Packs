@@ -2,7 +2,7 @@
 
 `Callouts for the metas and big events of Grothmar Valley, Bjora Marches and Drizzlewood Coast.`
 
-By `Chat Messages`. Metas and world bosses, English. Version 2.
+By `Chat Messages`. Metas and world bosses, English. Version 3.
 
 ## Chains
 
@@ -11,9 +11,9 @@ Folder: The Icebrood Saga
   Chain: Grothmar Valley: Ceremony of the Sacred Flame (maps: 1330)
     Note: The Icebrood Saga pack: Grothmar Valley: Ceremony of the Sacred Flame (Grothmar Valley, map 1330).
     Note: Starts (UTC): 00:10 02:10 04:10 06:10 08:10 10:10 12:10 14:10 16:10 18:10 20:10 22:10
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Ceremony of the Sacred Flame 3221792, event timer data 3217039.
-    Note: Built 2026-12-23 03:59 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Ceremony of the Sacred Flame 3221792, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).
     Macro: Formup
       [Map] Ceremony of the Sacred Flame soon in Grothmar Valley! Join the squad at the effigy in Flame Legion Camp, waypoint Dalada Forest [&BA4MAAA=]
     Macro: Elemental
@@ -27,9 +27,9 @@ Folder: The Icebrood Saga
   Chain: Grothmar Valley: Haunting of Doomlore Shrine (maps: 1330)
     Note: The Icebrood Saga pack: Grothmar Valley: Haunting of Doomlore Shrine (Grothmar Valley, map 1330).
     Note: Starts (UTC): 00:38 02:38 04:38 06:38 08:38 10:38 12:38 14:38 16:38 18:38 20:38 22:38
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: The Haunting of Doomlore Shrine 3221801, event timer data 3217039.
-    Note: Built 2026-12-23 03:59 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): The Haunting of Doomlore Shrine 3221801, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).
     Macro: Formup
       [Map] Doomlore Shrine soon in Grothmar Valley! Join the squad, waypoint Dalada Forest [&BA4MAAA=]
     Macro: Escort
@@ -43,9 +43,9 @@ Folder: The Icebrood Saga
   Chain: Grothmar Valley: Ooze Pit Trials (maps: 1330)
     Note: The Icebrood Saga pack: Grothmar Valley: Ooze Pit Trials (Grothmar Valley, map 1330).
     Note: Starts (UTC): 01:05 03:05 05:05 07:05 09:05 11:05 13:05 15:05 17:05 19:05 21:05 23:05
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: The Ooze Pit Trials 3221802, event timer data 3217039.
-    Note: Built 2026-12-23 03:59 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): The Ooze Pit Trials 3221802, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).
     Macro: Formup
       [Map] Ooze Pit Trials soon! Join the squad, waypoint Wardowns [&BPgLAAA=]
     Macro: Pledge
@@ -59,9 +59,9 @@ Folder: The Icebrood Saga
   Chain: Grothmar Valley: A Concert for the Ages (maps: 1330)
     Note: The Icebrood Saga pack: Grothmar Valley: A Concert for the Ages (Grothmar Valley, map 1330).
     Note: Starts (UTC): 01:40 03:40 05:40 07:40 09:40 11:40 13:40 15:40 17:40 19:40 21:40 23:40
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: A Concert for the Ages 3221789, event timer data 3217039.
-    Note: Built 2026-12-23 03:59 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): A Concert for the Ages 3221789, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).
     Macro: Formup
       [Map] Concert for the Ages soon in the Crag, east of Wardowns [&BPgLAAA=] Join the squad and enjoy the show!
     Macro: Mini events
@@ -73,9 +73,9 @@ Folder: The Icebrood Saga
   Chain: Bjora Marches: Champion of the Ice Dragon (maps: 1343)
     Note: The Icebrood Saga pack: Bjora Marches: Champion of the Ice Dragon (Bjora Marches, map 1343).
     Note: Starts (UTC): 01:05 03:05 05:05 07:05 09:05 11:05 13:05 15:05 17:05 19:05 21:05 23:05
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Champion of the Ice Dragon 3181481, event timer data 3217039.
-    Note: Built 2026-12-23 03:59 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Champion of the Ice Dragon 3181481, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).
     Macro: Formup
       [Map] Drakkar soon in Bjora Marches! Join the squad, waypoint Still Waters Speaking [&BDkMAAA=]
     Macro: Lair
@@ -88,9 +88,9 @@ Folder: The Icebrood Saga
     Note: The Icebrood Saga pack: Bjora Marches: Storms of Winter (Bjora Marches, map 1343).
     Note: Jora's Keep (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45
     Note: Shards (UTC): 00:00 02:00 04:00 06:00 08:00 10:00 12:00 14:00 16:00 18:00 20:00 22:00
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Storms of Winter 3221799, event timer data 3217039.
-    Note: Built 2026-12-23 03:59 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Storms of Winter 3221799, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).
     Macro: Formup
       [Map] Storms of Winter soon at Jora's Keep! Join the squad, waypoint Jora's Keep [&BCcMAAA=]
     Macro: Prepare
@@ -105,9 +105,9 @@ Folder: The Icebrood Saga
       [Squad] The blizzard is gone and Raven protects the keep. Thanks, everyone!
   Chain: Drizzlewood Coast: South (Battle Cry) (maps: 1371)
     Note: The Icebrood Saga pack: Drizzlewood Coast: South (Battle Cry) (Drizzlewood Coast, map 1371).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Battle Cry 3212481, Vloxen Mine (meta event) 2097166, Fort Defiance (meta event) 2447114, Leadfoot Village (meta event) 2097167, Petraj Overlook (meta event) 3054196, Port Cascadia (meta event) 2447115, Lighthouse Point (meta event) 3054228, event timer data 3217039.
-    Note: Built 2026-12-23 03:59 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Battle Cry 3212481, Vloxen Mine (meta event) 2097166, Fort Defiance (meta event) 2447114, Leadfoot Village (meta event) 2097167, Petraj Overlook (meta event) 3054196, Port Cascadia (meta event) 2447115, Lighthouse Point (meta event) 3054228, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).
     Macro: Formup
       [Map] Drizzlewood south (Battle Cry)! Join the squad and pick a side, West (Vloxen Mine) or East (Petraj Overlook). Base Camp [&BGQMAAA=]
     Macro: West
@@ -120,9 +120,9 @@ Folder: The Icebrood Saga
       [Squad] Both sides meet at the Wolf's Crossing bridge: push across! Thanks, everyone.
   Chain: Drizzlewood Coast: North (maps: 1371)
     Note: The Icebrood Saga pack: Drizzlewood Coast: North (Drizzlewood Coast, map 1371).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Alluring Sabotage 3212482, Assault on the Frost Citadel 3135295, event timer data 3217039.
-    Note: Built 2026-12-23 03:59 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Alluring Sabotage 3212482, Assault on the Frost Citadel 3135295, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:56 UTC).
     Macro: Formup
       [Map] Drizzlewood north! Join the squad, waypoint Forward Camp [&BHIMAAA=]
     Macro: Tribunes

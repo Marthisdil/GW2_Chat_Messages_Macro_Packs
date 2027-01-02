@@ -4,7 +4,7 @@
       {
         "children": [
           {
-            "chain_note": "Paket Living World Season 2 (DE): Trockenkuppe: Absturzstelle und Sandsturm (Trockenkuppe, Karte 988).\nAbsturzstelle (UTC): 00:00 01:00 02:00 03:00 04:00 05:00 06:00 07:00 08:00 09:00 10:00 11:00 12:00 13:00 14:00 15:00 16:00 17:00 18:00 19:00 20:00 21:00 22:00 23:00\nSandsturm (UTC): 00:40 01:40 02:40 03:40 04:40 05:40 06:40 07:40 08:40 09:40 10:40 11:40 12:40 13:40 14:40 15:40 16:40 17:40 18:40 19:40 20:40 21:40 22:40 23:40\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Crash Site (meta event) 3221804, Sandstorm! 3221806, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:57 UTC).",
+            "chain_note": "Paket Living World Season 2 (DE): Trockenkuppe: Absturzstelle und Sandsturm (Trockenkuppe, Karte 988).\nAbsturzstelle (UTC): 00:00 01:00 02:00 03:00 04:00 05:00 06:00 07:00 08:00 09:00 10:00 11:00 12:00 13:00 14:00 15:00 16:00 17:00 18:00 19:00 20:00 21:00 22:00 23:00\nSandsturm (UTC): 00:40 01:40 02:40 03:40 04:40 05:40 06:40 07:40 08:40 09:40 10:40 11:40 12:40 13:40 14:40 15:40 16:40 17:40 18:40 19:40 20:40 21:40 22:40 23:40\nErstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nQuellseiten im Wiki (Version): Crash Site (meta event) 3221804, Sandstorm! 3221806, Event-Timer-Daten 3217039.\nErstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:57 UTC).",
             "children": [
               {
                 "lines": [
@@ -68,7 +68,7 @@
             "type": "chain"
           },
           {
-            "chain_note": "Paket Living World Season 2 (DE): Die Silberwüste: Bresche und Rankenzorn (Die Silberwüste, Karte 1015).\nFakten aus dem Guild Wars 2 Wiki (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nWiki-Versionen: Foothold 2972114, The Breach 3011000, Mordrem Vinewrath 3123444, Time Out (meta event) 3127720, Event-Timer-Daten 3217039.\nErstellt am 2026-12-25 03:39 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:57 UTC).",
+            "chain_note": "Paket Living World Season 2 (DE): Die Silberwüste: Bresche und Rankenzorn (Die Silberwüste, Karte 1015).\nErstellt aus den Seiten des Guild Wars 2 Wikis zu diesem Event (wiki.guildwars2.com) und der GW2-API; die Texte sind für dieses Paket geschrieben, nicht kopiert. Maschinell übersetzt.\nQuellseiten im Wiki (Version): Foothold 2972114, The Breach 3011000, Mordrem Vinewrath 3123444, Time Out (meta event) 3127720, Event-Timer-Daten 3217039.\nErstellt am 2027-01-01 23:49 UTC mit tools/meta_pack (Fakten gelesen am 2026-12-23 03:57 UTC).",
             "children": [
               {
                 "lines": [
@@ -154,7 +154,7 @@
     "author": "Chat Messages",
     "id": "living-world-season-2-de",
     "name": "Living World Season 2 (DE)",
-    "version": 2
+    "version": 3
   },
   "root": {
     "children": []

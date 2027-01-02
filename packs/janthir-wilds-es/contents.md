@@ -2,7 +2,7 @@
 
 `Callouts for the metas and big events of Janthir, up to A Titanic Voyage in Bava Nisos.`
 
-By `Chat Messages`. Metas and world bosses, Spanish. Version 2.
+By `Chat Messages`. Metas and world bosses, Spanish. Version 3.
 
 ## Chains
 
@@ -10,9 +10,9 @@ By `Chat Messages`. Metas and world bosses, Spanish. Version 2.
 Folder: Janthir Wilds (ES)
   Chain: Costas Bajas: Campos de Lucha de Sabuesos (maps: 1550)
     Note: Paquete Janthir Wilds (ES): Costas Bajas: Campos de Lucha de Sabuesos (Costas Bajas, mapa 1550).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Sleuth Brawlfields 2906827, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:51 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Sleuth Brawlfields 2906827, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:51 UTC).
     Macro: Reunión
       [Map] ¡Campos de Lucha de Sabuesos en Costas Bajas: a mirar y pelear en la arena kodan! Al escuadrón.
     Macro: Combates
@@ -26,9 +26,9 @@ Folder: Janthir Wilds (ES)
   Chain: Janthir Syntri: De Niebla y monstruos (maps: 1554)
     Note: Paquete Janthir Wilds (ES): Janthir Syntri: De Niebla y monstruos (Janthir Syntri, mapa 1554).
     Note: Inicio (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Of Mists and Monsters 3210976, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:51 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Of Mists and Monsters 3210976, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:51 UTC).
     Macro: Reunión
       [Map] ¡De Niebla y monstruos pronto en Janthir Syntri! Al escuadrón, punto de ruta Llanuras Azotadas [&BCoPAAA=]
     Macro: Dividirse
@@ -41,9 +41,9 @@ Folder: Janthir Wilds (ES)
       [Squad] Los titanes se quedan sin banquete. ¡Gracias a todos!
   Chain: Yermos de Pavesas de Niebla: Valle de la Agonía (maps: 1575)
     Note: Paquete Janthir Wilds (ES): Yermos de Pavesas de Niebla: Valle de la Agonía (Yermos de Pavesas de Niebla, mapa 1575).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Survey: Into the Valley of Agony 2947880, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:51 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Survey: Into the Valley of Agony 2947880, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:51 UTC).
     Macro: Reunión
       [Map] ¡Prospección: Hacia el corazón del Valle de la Agonía (carril norte, Yermos de Pavesas de Niebla)!
       [Map] Al escuadrón, punto de ruta Zona de preparación de la Alianza [&BFAPAAA=]
@@ -55,9 +55,9 @@ Folder: Janthir Wilds (ES)
       [Squad] La agonía espectral se ha ido por ahora. ¡Gracias a todos!
   Chain: Yermos de Pavesas de Niebla: Paso del Espectro (maps: 1575)
     Note: Paquete Janthir Wilds (ES): Yermos de Pavesas de Niebla: Paso del Espectro (Yermos de Pavesas de Niebla, mapa 1575).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Survey: Wraith's Pass 3037218, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:51 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Survey: Wraith's Pass 3037218, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:51 UTC).
     Macro: Reunión
       [Map] ¡Prospección: Paso del Espectro (carril central, Yermos de Pavesas de Niebla)!
       [Map] Al escuadrón, punto de ruta Zona de preparación de la Alianza [&BFAPAAA=]
@@ -71,9 +71,9 @@ Folder: Janthir Wilds (ES)
       [Squad] ¡Prospección hecha! ¡Gracias a todos!
   Chain: Yermos de Pavesas de Niebla: Corredor del Fenómeno Sangre (maps: 1575)
     Note: Paquete Janthir Wilds (ES): Yermos de Pavesas de Niebla: Corredor del Fenómeno Sangre (Yermos de Pavesas de Niebla, mapa 1575).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Survey: The Blood Phenom's Corridor 2950408, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:51 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Survey: The Blood Phenom's Corridor 2950408, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:51 UTC).
     Macro: Reunión
       [Map] ¡Prospección: El Corredor del Fenómeno Sangre (carril sur, Yermos de Pavesas de Niebla)!
       [Map] Al escuadrón, punto de ruta Zona de preparación de la Alianza [&BFAPAAA=]
@@ -88,9 +88,9 @@ Folder: Janthir Wilds (ES)
   Chain: Bava Nisos: Un viaje titánico (maps: 1574)
     Note: Paquete Janthir Wilds (ES): Bava Nisos: Un viaje titánico (Bava Nisos, mapa 1574).
     Note: Inicio (UTC): 01:20 03:20 05:20 07:20 09:20 11:20 13:20 15:20 17:20 19:20 21:20 23:20
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: A Titanic Voyage 3158862, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:51 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): A Titanic Voyage 3158862, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 03:51 UTC).
     Macro: Reunión
       [Map] ¡Un viaje titánico pronto en Bava Nisos! Al escuadrón, punto de ruta Arribo del Manto [&BGEPAAA=]
     Macro: Livia

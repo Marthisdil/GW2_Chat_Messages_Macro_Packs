@@ -2,7 +2,7 @@
 
 `Callouts for the metas of Skywatch Archipelago, Amnytas and Inner Nayos.`
 
-By `Chat Messages`. Metas and world bosses, French. Version 2.
+By `Chat Messages`. Metas and world bosses, French. Version 3.
 
 ## Chains
 
@@ -11,9 +11,9 @@ Folder: Secrets of the Obscure (FR)
   Chain: Archipel de l'observatoire céleste : Tour du Sorcier (maps: 1510)
     Note: Pack Secrets of the Obscure (FR) : Archipel de l'observatoire céleste : Tour du Sorcier (Archipel de l'observatoire céleste, carte 1510).
     Note: Début (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Unlocking the Wizard's Tower 3221803, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:52 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Unlocking the Wizard's Tower 3221803, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:52 UTC).
     Macro: Rassemblement
       [Map] "Déverrouiller la Tour du sorcier" bientôt à l'Archipel de l'observatoire céleste ! Rejoignez l'escouade à Lumière de Droknar [&BL4NAAA=]
     Macro: Awe
@@ -29,9 +29,9 @@ Folder: Secrets of the Obscure (FR)
   Chain: Amnytas : La défense d'Amnytas (maps: 1517)
     Note: Pack Secrets of the Obscure (FR) : Amnytas : La défense d'Amnytas (Amnytas, carte 1517).
     Note: Début (UTC): 00:00 02:00 04:00 06:00 08:00 10:00 12:00 14:00 16:00 18:00 20:00 22:00
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : The Defense of Amnytas 3221800, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:52 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : The Defense of Amnytas 3221800, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:52 UTC).
     Macro: Rassemblement
       [Map] La défense d'Amnytas bientôt ! Rejoignez l'escouade, point de passage Bastion du Naturel [&BDQOAAA=]
     Macro: Failles
@@ -44,9 +44,9 @@ Folder: Secrets of the Obscure (FR)
       [Squad] La barrière tient. Merci à tous !
   Chain: Nayos intérieur : Chemin vers Heitor (maps: 1526)
     Note: Pack Secrets of the Obscure (FR) : Nayos intérieur : Chemin vers Heitor (Nayos intérieur, carte 1526).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : The Road to Heitor 3094490, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:52 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : The Road to Heitor 3094490, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:52 UTC).
     Macro: Rassemblement
       [Map] Chemin vers Heitor dans Nayos intérieur ! Faites les événements pour préparer la Garde astrale, puis rejoignez l'escouade au Camp de la Garde astrale [&BGYOAAA=]
     Macro: Balises
@@ -57,9 +57,9 @@ Folder: Secrets of the Obscure (FR)
       [Squad] Le territoire d'Heitor est dégagé. Merci à tous !
   Chain: Nayos intérieur : Les crocs qui grincent (maps: 1526)
     Note: Pack Secrets of the Obscure (FR) : Nayos intérieur : Les crocs qui grincent (Nayos intérieur, carte 1526).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : The Fangs That Gnash 3080360, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:52 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : The Fangs That Gnash 3080360, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:52 UTC).
     Macro: Rassemblement
       [Map] Les crocs qui grincent à Nyedra ! Rejoignez l'escouade, point de passage du bivouac avancé [&BHYOAAA=]
     Macro: Attaque
@@ -72,9 +72,9 @@ Folder: Secrets of the Obscure (FR)
       [Squad] Nyedra est libérée des loyalistes. Merci à tous !
   Chain: Nayos intérieur : Into the Spider's Lair (maps: 1526)
     Note: Pack Secrets of the Obscure (FR) : Nayos intérieur : Into the Spider's Lair (Nayos intérieur, carte 1526).
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Into the Spider's Lair 3117449, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:39 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:52 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Into the Spider's Lair 3117449, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-23 03:52 UTC).
     Macro: Rassemblement
       [Map] Into the Spider's Lair (Zakiros) s'ouvre quand Chemin vers Heitor et Les crocs qui grincent sont finis. Rejoignez l'escouade !
     Macro: Brume

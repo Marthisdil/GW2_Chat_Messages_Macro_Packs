@@ -2,7 +2,7 @@
 
 `Callouts for the metas of the Maguuma Jungle: the night bosses, Tarir, the Chak Gerent and Dragon's Stand.`
 
-By `Chat Messages`. Metas and world bosses, French. Version 2.
+By `Chat Messages`. Metas and world bosses, French. Version 3.
 
 ## Chains
 
@@ -12,9 +12,9 @@ Folder: Heart of Thorns (FR)
     Note: Pack Heart of Thorns (FR) : Orée d'émeraude : boss de nuit (Orée d'émeraude, carte 1052).
     Note: Début de la nuit (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45
     Note: Boss de la canopée (UTC): 00:10 02:10 04:10 06:10 08:10 10:10 12:10 14:10 16:10 18:10 20:10 22:10
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Night and the Enemy 3066917, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:49 UTC avec tools/meta_pack (faits lus le 2026-12-19 20:00 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Night and the Enemy 3066917, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-19 20:00 UTC).
     Macro: Rassemblement
       [Map] Méta de nuit (Orée d'émeraude) bientôt ! Rejoignez l'escouade, rendez-vous au Campement du Pacte [&BAgIAAA=].
     Macro: Nuit : points de ralliement
@@ -30,9 +30,9 @@ Folder: Heart of Thorns (FR)
     Note: Pack Heart of Thorns (FR) : Bassin aurique : Tarir (Bassin aurique, carte 1043).
     Note: Début des pylônes (UTC): 01:30 03:30 05:30 07:30 09:30 11:30 13:30 15:30 17:30 19:30 21:30 23:30
     Note: Octoliane (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Defending Tarir 3221794, Battle in Tarir 3221790, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:49 UTC avec tools/meta_pack (faits lus le 2026-12-19 20:00 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Defending Tarir 3221794, Battle in Tarir 3221790, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-19 20:00 UTC).
     Macro: Rassemblement
       [Map] Méta du Bassin aurique (Tarir) bientôt ! Rejoignez l'escouade, rendez-vous à la Cité des Oubliés [&BMYHAAA=].
     Macro: Pylônes : avant-postes
@@ -50,9 +50,9 @@ Folder: Heart of Thorns (FR)
   Chain: Profondeurs verdoyantes : Régent chak (maps: 1045)
     Note: Pack Heart of Thorns (FR) : Profondeurs verdoyantes : Régent chak (Profondeurs verdoyantes, carte 1045).
     Note: Régent chak (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : King of the Jungle 3208196, Rata Novus Lane 3200389, Nuhoch Lane 2973300, Ogre Lane 2556488, SCAR Lane 2584298, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:49 UTC avec tools/meta_pack (faits lus le 2026-12-19 20:00 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : King of the Jungle 3208196, Rata Novus Lane 3200389, Nuhoch Lane 2973300, Ogre Lane 2556488, SCAR Lane 2584298, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-19 20:00 UTC).
     Macro: Rassemblement
       [Map] Régent chak des Profondeurs verdoyantes bientôt ! Rejoignez l'escouade : quatre voies (Rata Novus, Nuhochs, Ogres, B.R.U.T.A.L.), environ 15 par voie.
     Macro: Voies : séparation
@@ -67,9 +67,9 @@ Folder: Heart of Thorns (FR)
   Chain: Repli du dragon (maps: 1041)
     Note: Pack Heart of Thorns (FR) : Repli du dragon (Repli du dragon, carte 1041).
     Note: Début (UTC): 01:30 03:30 05:30 07:30 09:30 11:30 13:30 15:30 17:30 19:30 21:30 23:30
-    Note: Faits tirés du Guild Wars 2 Wiki (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
-    Note: Révisions du wiki : Advancing on the Blighting Towers 3066822, Dragon's Stand (meta event) 3206342, données du minuteur d'événements 3217039.
-    Note: Créé le 2026-12-25 03:49 UTC avec tools/meta_pack (faits lus le 2026-12-19 20:00 UTC).
+    Note: Généré à partir des pages du Guild Wars 2 Wiki sur cet événement (wiki.guildwars2.com) et de l'API GW2 ; textes écrits pour ce pack, non copiés. Traduction automatique.
+    Note: Pages sources du wiki (révision) : Advancing on the Blighting Towers 3066822, Dragon's Stand (meta event) 3206342, données du minuteur d'événements 3217039.
+    Note: Créé le 2027-01-01 23:51 UTC avec tools/meta_pack (faits lus le 2026-12-19 20:00 UTC).
     Macro: Rassemblement
       [Map] Méta du Repli du dragon bientôt ! Rejoignez l'escouade au Campement de base du Pacte [&BBAIAAA=]. Trois voies, au moins 5 joueurs par voie pour démarrer.
     Macro: Voies : séparation

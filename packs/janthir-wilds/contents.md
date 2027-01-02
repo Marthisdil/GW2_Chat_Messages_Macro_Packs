@@ -2,7 +2,7 @@
 
 `Callouts for the metas and big events of Janthir, up to A Titanic Voyage in Bava Nisos.`
 
-By `Chat Messages`. Metas and world bosses, English. Version 2.
+By `Chat Messages`. Metas and world bosses, English. Version 3.
 
 ## Chains
 
@@ -10,9 +10,9 @@ By `Chat Messages`. Metas and world bosses, English. Version 2.
 Folder: Janthir Wilds
   Chain: Lowland Shore: Sleuth Brawlfields (maps: 1550)
     Note: Janthir Wilds pack: Lowland Shore: Sleuth Brawlfields (Lowland Shore, map 1550).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Sleuth Brawlfields 2906827, event timer data 3217039.
-    Note: Built 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:51 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Sleuth Brawlfields 2906827, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:51 UTC).
     Macro: Formup
       [Map] Sleuth Brawlfields in Lowland Shore: come watch and fight in the kodan arena! Join the squad.
     Macro: Matches
@@ -26,9 +26,9 @@ Folder: Janthir Wilds
   Chain: Janthir Syntri: Of Mists and Monsters (maps: 1554)
     Note: Janthir Wilds pack: Janthir Syntri: Of Mists and Monsters (Janthir Syntri, map 1554).
     Note: Starts (UTC): 00:30 02:30 04:30 06:30 08:30 10:30 12:30 14:30 16:30 18:30 20:30 22:30
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Of Mists and Monsters 3210976, event timer data 3217039.
-    Note: Built 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:51 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Of Mists and Monsters 3210976, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:51 UTC).
     Macro: Formup
       [Map] Of Mists and Monsters soon in Janthir Syntri! Join the squad, waypoint Stricken Plains [&BCoPAAA=]
     Macro: Split
@@ -41,9 +41,9 @@ Folder: Janthir Wilds
       [Squad] The titans are denied their feast. Thanks, everyone!
   Chain: Mistburned Barrens: Valley of Agony (maps: 1575)
     Note: Janthir Wilds pack: Mistburned Barrens: Valley of Agony (Mistburned Barrens, map 1575).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Survey: Into the Valley of Agony 2947880, event timer data 3217039.
-    Note: Built 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:51 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Survey: Into the Valley of Agony 2947880, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:51 UTC).
     Macro: Formup
       [Map] Survey: Into the Valley of Agony (north lane, Mistburned Barrens)! Join the squad, waypoint Alliance Staging Ground [&BFAPAAA=]
     Macro: Escort
@@ -54,9 +54,9 @@ Folder: Janthir Wilds
       [Squad] The spectral agony is gone for now. Thanks, everyone!
   Chain: Mistburned Barrens: Wraith's Pass (maps: 1575)
     Note: Janthir Wilds pack: Mistburned Barrens: Wraith's Pass (Mistburned Barrens, map 1575).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Survey: Wraith's Pass 3037218, event timer data 3217039.
-    Note: Built 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:51 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Survey: Wraith's Pass 3037218, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:51 UTC).
     Macro: Formup
       [Map] Survey: Wraith's Pass (central lane, Mistburned Barrens)! Join the squad, waypoint Alliance Staging Ground [&BFAPAAA=]
     Macro: Prepare
@@ -69,9 +69,9 @@ Folder: Janthir Wilds
       [Squad] Survey done! Thanks, everyone!
   Chain: Mistburned Barrens: Blood Phenom's Corridor (maps: 1575)
     Note: Janthir Wilds pack: Mistburned Barrens: Blood Phenom's Corridor (Mistburned Barrens, map 1575).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Survey: The Blood Phenom's Corridor 2950408, event timer data 3217039.
-    Note: Built 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:51 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Survey: The Blood Phenom's Corridor 2950408, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:51 UTC).
     Macro: Formup
       [Map] Survey: The Blood Phenom's Corridor (south lane, Mistburned Barrens)! Join the squad, waypoint Alliance Staging Ground [&BFAPAAA=]
     Macro: Escort
@@ -85,9 +85,9 @@ Folder: Janthir Wilds
   Chain: Bava Nisos: A Titanic Voyage (maps: 1574)
     Note: Janthir Wilds pack: Bava Nisos: A Titanic Voyage (Bava Nisos, map 1574).
     Note: Starts (UTC): 01:20 03:20 05:20 07:20 09:20 11:20 13:20 15:20 17:20 19:20 21:20 23:20
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: A Titanic Voyage 3158862, event timer data 3217039.
-    Note: Built 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:51 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): A Titanic Voyage 3158862, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:51 UTC).
     Macro: Formup
       [Map] A Titanic Voyage soon in Bava Nisos! Join the squad, waypoint Mantle's Arrival [&BGEPAAA=]
     Macro: Livia

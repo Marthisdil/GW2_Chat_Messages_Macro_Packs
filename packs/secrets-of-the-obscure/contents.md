@@ -2,7 +2,7 @@
 
 `Callouts for the metas of Skywatch Archipelago, Amnytas and Inner Nayos.`
 
-By `Chat Messages`. Metas and world bosses, English. Version 2.
+By `Chat Messages`. Metas and world bosses, English. Version 3.
 
 ## Chains
 
@@ -11,9 +11,9 @@ Folder: Secrets of the Obscure
   Chain: Skywatch Archipelago: Wizard's Tower (maps: 1510)
     Note: Secrets of the Obscure pack: Skywatch Archipelago: Wizard's Tower (Skywatch Archipelago, map 1510).
     Note: Starts (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Unlocking the Wizard's Tower 3221803, event timer data 3217039.
-    Note: Built 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:52 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Unlocking the Wizard's Tower 3221803, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:52 UTC).
     Macro: Formup
       [Map] Unlocking the Wizard's Tower soon in Skywatch Archipelago! Join the squad at Droknar's Light [&BL4NAAA=]
     Macro: Awe
@@ -29,9 +29,9 @@ Folder: Secrets of the Obscure
   Chain: Amnytas: The Defense of Amnytas (maps: 1517)
     Note: Secrets of the Obscure pack: Amnytas: The Defense of Amnytas (Amnytas, map 1517).
     Note: Starts (UTC): 00:00 02:00 04:00 06:00 08:00 10:00 12:00 14:00 16:00 18:00 20:00 22:00
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: The Defense of Amnytas 3221800, event timer data 3217039.
-    Note: Built 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:52 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): The Defense of Amnytas 3221800, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:52 UTC).
     Macro: Formup
       [Map] The Defense of Amnytas soon! Join the squad, waypoint Bastion of the Natural [&BDQOAAA=]
     Macro: Rifts
@@ -44,9 +44,9 @@ Folder: Secrets of the Obscure
       [Squad] The barrier holds. Thanks, everyone!
   Chain: Inner Nayos: The Road to Heitor (maps: 1526)
     Note: Secrets of the Obscure pack: Inner Nayos: The Road to Heitor (Inner Nayos, map 1526).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: The Road to Heitor 3094490, event timer data 3217039.
-    Note: Built 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:52 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): The Road to Heitor 3094490, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:52 UTC).
     Macro: Formup
       [Map] The Road to Heitor in Inner Nayos! Do the events to ready the Astral Ward, then join the squad at the Astral Ward Camp [&BGYOAAA=]
     Macro: Beacons
@@ -57,9 +57,9 @@ Folder: Secrets of the Obscure
       [Squad] Heitor's territory is clear. Thanks, everyone!
   Chain: Inner Nayos: The Fangs That Gnash (maps: 1526)
     Note: Secrets of the Obscure pack: Inner Nayos: The Fangs That Gnash (Inner Nayos, map 1526).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: The Fangs That Gnash 3080360, event timer data 3217039.
-    Note: Built 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:52 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): The Fangs That Gnash 3080360, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:52 UTC).
     Macro: Formup
       [Map] The Fangs That Gnash in Nyedra! Join the squad, waypoint Forward Bivouac [&BHYOAAA=]
     Macro: Assault
@@ -72,9 +72,9 @@ Folder: Secrets of the Obscure
       [Squad] Nyedra is free of loyalists. Thanks, everyone!
   Chain: Inner Nayos: Into the Spider's Lair (maps: 1526)
     Note: Secrets of the Obscure pack: Inner Nayos: Into the Spider's Lair (Inner Nayos, map 1526).
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Into the Spider's Lair 3117449, event timer data 3217039.
-    Note: Built 2026-12-23 03:54 UTC with tools/meta_pack (facts read 2026-12-23 03:52 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Into the Spider's Lair 3117449, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:52 UTC).
     Macro: Formup
       [Map] Into the Spider's Lair (Zakiros) opens once The Road to Heitor and The Fangs That Gnash are both done. Join the squad!
     Macro: Fog

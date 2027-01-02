@@ -2,7 +2,7 @@
 
 `Callouts for the metas of Castora, from Hammerhart Rumble to Depths of Cruelty.`
 
-By `Chat Messages`. Metas and world bosses, English. Version 2.
+By `Chat Messages`. Metas and world bosses, English. Version 3.
 
 ## Chains
 
@@ -11,9 +11,9 @@ Folder: Visions of Eternity
   Chain: Shipwreck Strand: Hammerhart Rumble (maps: 1595)
     Note: Visions of Eternity pack: Shipwreck Strand: Hammerhart Rumble (Shipwreck Strand, map 1595).
     Note: Starts (UTC): 00:40 02:40 04:40 06:40 08:40 10:40 12:40 14:40 16:40 18:40 20:40 22:40
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Hammerhart Rumble! 3221796, event timer data 3217039.
-    Note: Built 2026-12-23 03:53 UTC with tools/meta_pack (facts read 2026-12-23 03:50 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Hammerhart Rumble! 3221796, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:50 UTC).
     Macro: Formup
       [Map] Hammerhart Rumble soon at Twisting Hollows! Join the squad at Pub Canach [&BJEPAAA=] The "Found" teleporter in the pub storage area gets you there fast.
     Macro: Polarity
@@ -27,9 +27,9 @@ Folder: Visions of Eternity
   Chain: Starlit Weald: Secrets of the Weald (maps: 1593)
     Note: Visions of Eternity pack: Starlit Weald: Secrets of the Weald (Starlit Weald, map 1593).
     Note: Starts (UTC): 01:40 03:40 05:40 07:40 09:40 11:40 13:40 15:40 17:40 19:40 21:40 23:40
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Secrets of the Weald 3221797, event timer data 3217039.
-    Note: Built 2026-12-23 03:53 UTC with tools/meta_pack (facts read 2026-12-23 03:50 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Secrets of the Weald 3221797, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:50 UTC).
     Macro: Formup
       [Map] Secrets of the Weald soon at the Cloister of Stars! Join the squad at Priory Expedition [&BJ4PAAA=]
     Macro: Excavators
@@ -43,9 +43,9 @@ Folder: Visions of Eternity
   Chain: Eternity's Garden: Shackles of the Ancients (maps: 1622)
     Note: Visions of Eternity pack: Eternity's Garden: Shackles of the Ancients (Eternity's Garden, map 1622).
     Note: Starts (UTC): 01:15 03:15 05:15 07:15 09:15 11:15 13:15 15:15 17:15 19:15 21:15 23:15
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Shackles of the Ancients 3221798, event timer data 3217039.
-    Note: Built 2026-12-23 03:53 UTC with tools/meta_pack (facts read 2026-12-23 03:50 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Shackles of the Ancients 3221798, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:50 UTC).
     Macro: Formup
       [Map] Shackles of the Ancients soon in Eternity's Garden! Join the squad, we gather at Pilgrim's Rest [&BPwPAAA=]
     Macro: The Forge
@@ -59,9 +59,9 @@ Folder: Visions of Eternity
   Chain: Leyspring Hollows: Depths of Cruelty (maps: 1633)
     Note: Visions of Eternity pack: Leyspring Hollows: Depths of Cruelty (Leyspring Hollows, map 1633).
     Note: Starts (UTC): 02:00 05:00 08:00 11:00 14:00 17:00 20:00 23:00
-    Note: Facts from the Guild Wars 2 Wiki (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
-    Note: Wiki revisions: Depths of Cruelty 3221795, event timer data 3217039.
-    Note: Built 2026-12-23 03:53 UTC with tools/meta_pack (facts read 2026-12-23 03:50 UTC).
+    Note: Generated from the Guild Wars 2 Wiki pages for this event (wiki.guildwars2.com) and the GW2 API; texts written for this pack, not copied.
+    Note: Source wiki pages (revision): Depths of Cruelty 3221795, event timer data 3217039.
+    Note: Built 2027-01-01 23:49 UTC with tools/meta_pack (facts read 2026-12-23 03:50 UTC).
     Macro: Formup
       [Map] Depths of Cruelty soon in Leyspring Hollows! Join the squad at the Hall of Assemblage [&BDYQAAA=]
     Macro: Rifts

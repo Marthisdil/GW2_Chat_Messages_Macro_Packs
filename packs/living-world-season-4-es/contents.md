@@ -2,7 +2,7 @@
 
 `Callouts for the metas and big events of Living World Season 4, from Palawadan to Dragonfall.`
 
-By `Chat Messages`. Metas and world bosses, Spanish. Version 2.
+By `Chat Messages`. Metas and world bosses, Spanish. Version 3.
 
 ## Chains
 
@@ -11,9 +11,9 @@ Folder: Living World Season 4 (ES)
   Chain: Istan: Palawadan (maps: 1263)
     Note: Paquete Living World Season 4 (ES): Istan: Palawadan (Dominio de Istan, mapa 1263).
     Note: Inicio (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Palawadan, Jewel of Istan (meta event) 3087509, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Palawadan, Jewel of Istan (meta event) 3087509, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).
     Macro: Reunión
       [Map] ¡Palawadan pronto en Istan! Al escuadrón, punto de ruta Muelles de Chalon [&BAkLAAA=]
     Macro: La Brecha
@@ -28,9 +28,9 @@ Folder: Living World Season 4 (ES)
       [Squad] Tomar suministros mientras se pueda. ¡Gracias a todos!
   Chain: Istan: Rebelión de los Lanceros del Sol (maps: 1263)
     Note: Paquete Living World Season 4 (ES): Istan: Rebelión de los Lanceros del Sol (Dominio de Istan, mapa 1263).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Sunspear Uprising 3052698, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Sunspear Uprising 3052698, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).
     Macro: Reunión
       [Map] Rebelión de los Lanceros del Sol en Istan: ¡al escuadrón! Interceptar las caravanas de cadáveres y luchar contra Joko. Amanecer del Campeón [&BBoLAAA=]
     Macro: Puerta
@@ -41,9 +41,9 @@ Folder: Living World Season 4 (ES)
       [Squad] Tomar los alijos de suministros. ¡Gracias a todos!
   Chain: Islas Arenosas: Tormentas inminentes (maps: 1271)
     Note: Paquete Living World Season 4 (ES): Islas Arenosas: Tormentas inminentes (Islas Arenosas, mapa 1271).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Gathering Storms 3036147, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Gathering Storms 3036147, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).
     Macro: Reunión
       [Map] ¡Tormentas inminentes en las Islas Arenosas! Al escuadrón, punto de ruta Campamento de Anniogel [&BCULAAA=]
     Macro: Elementales
@@ -56,9 +56,9 @@ Folder: Living World Season 4 (ES)
       [Squad] El tiempo está en calma. ¡Gracias a todos!
   Chain: Islas Arenosas: La cámara de especímenes (maps: 1271)
     Note: Paquete Living World Season 4 (ES): Islas Arenosas: La cámara de especímenes (Islas Arenosas, mapa 1271).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: The Specimen Chamber 3003001, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): The Specimen Chamber 3003001, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).
     Macro: Reunión
       [Map] ¡La cámara de especímenes en las Islas Arenosas! Al escuadrón, punto de ruta Atholma [&BEMLAAA=] Se entra por Tunnel Access Epsilon.
     Macro: Defensa
@@ -71,9 +71,9 @@ Folder: Living World Season 4 (ES)
       [Squad] Los sujetos de prueba han caído. ¡Gracias a todos!
   Chain: Dominio de Kourna: Plaga de los Escarabajos (maps: 1288)
     Note: Paquete Living World Season 4 (ES): Dominio de Kourna: Plaga de los Escarabajos (Dominio de Kourna, mapa 1288).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Containing the Scarab Plague 3070116, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Containing the Scarab Plague 3070116, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).
     Macro: Reunión
       [Map] ¡Contención de la plaga de escarabajos en Kourna! Al escuadrón, punto de ruta Campamento Aliado [&BFcLAAA=]
     Macro: Preparar
@@ -88,9 +88,9 @@ Folder: Living World Season 4 (ES)
     Note: Paquete Living World Season 4 (ES): Acantilados de Jahai: Asolador marcado por la muerte (Acantilados de Jahai, mapa 1301).
     Note: Escoltas (UTC): 01:00 03:00 05:00 07:00 09:00 11:00 13:00 15:00 17:00 19:00 21:00 23:00
     Note: Asolador (UTC): 01:15 03:15 05:15 07:15 09:15 11:15 13:15 15:15 17:15 19:15 21:15 23:15
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Dangerous Prey 3203295, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Dangerous Prey 3203295, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).
     Macro: Reunión
       [Map] ¡Asolador marcado por la muerte pronto en los Acantilados de Jahai! Al escuadrón: Venganza de las Almas [&BIMLAAA=]
     Macro: Preparar
@@ -101,9 +101,9 @@ Folder: Living World Season 4 (ES)
       [Squad] El Asolador ha caído. ¡Gracias a todos!
   Chain: Acantilados de Jahai: Cazadores cazados (maps: 1301)
     Note: Paquete Living World Season 4 (ES): Acantilados de Jahai: Cazadores cazados (Acantilados de Jahai, mapa 1301).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Hunt the Hunter 2712610, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Hunt the Hunter 2712610, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).
     Macro: Reunión
       [Map] ¡Cazadores cazados en los Acantilados de Jahai! Al escuadrón, punto de ruta Aldea de Yatendi [&BH4LAAA=]
     Macro: Suministros
@@ -117,9 +117,9 @@ Folder: Living World Season 4 (ES)
   Chain: Picos del Trueno: Torre del Trueno (maps: 1310)
     Note: Paquete Living World Season 4 (ES): Picos del Trueno: Torre del Trueno (Picos del Trueno, mapa 1310).
     Note: Inicio (UTC): 01:45 03:45 05:45 07:45 09:45 11:45 13:45 15:45 17:45 19:45 21:45 23:45
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Thunderhead Keep (meta event) 3175199, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Thunderhead Keep (meta event) 3175199, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).
     Macro: Reunión
       [Map] ¡Torre del Trueno pronto! Al escuadrón, punto de ruta Fin de la Historia [&BLsLAAA=]
     Macro: Limpieza
@@ -133,9 +133,9 @@ Folder: Living World Season 4 (ES)
   Chain: Picos del Trueno: Los témpanos de petróleo (maps: 1310)
     Note: Paquete Living World Season 4 (ES): Picos del Trueno: Los témpanos de petróleo (Picos del Trueno, mapa 1310).
     Note: Inicio (UTC): 00:45 02:45 04:45 06:45 08:45 10:45 12:45 14:45 16:45 18:45 20:45 22:45
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: The Oil Floes 3066913, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): The Oil Floes 3066913, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).
     Macro: Reunión
       [Map] ¡Los témpanos de petróleo pronto en los Picos del Trueno! Al escuadrón, punto de ruta Corazón de la Revolución [&BKYLAAA=]
     Macro: Perforadoras
@@ -148,9 +148,9 @@ Folder: Living World Season 4 (ES)
       [Squad] Las perforadoras funcionan. ¡Gracias a todos!
   Chain: Dragoncaído: Quiebra al dragón de cristal (maps: 1317)
     Note: Paquete Living World Season 4 (ES): Dragoncaído: Quiebra al dragón de cristal (Dragoncaído, mapa 1317).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: The Battle of Dragonfall 3179690, Olmakhan Camp Operations 3179694, Crystal Bloom Camp Operations 3179695, Mist Warden Camp Operations 3179693, Break the Crystal Dragon 3179688, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): The Battle of Dragonfall 3179690, Olmakhan Camp Operations 3179694, Crystal Bloom Camp Operations 3179695, Mist Warden Camp Operations 3179693, Break the Crystal Dragon 3179688, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:06 UTC).
     Macro: Reunión
       [Map] ¡Meta de Dragoncaído! Al escuadrón, punto de ruta Estado Mayor del Pacto [&BN4LAAA=] Los tres campamentos deben llegar al nivel 4.
     Macro: Campamentos

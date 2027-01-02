@@ -2,7 +2,7 @@
 
 `Callouts for the big group events on the core maps, from Queensdale to the temples of Orr. The world bosses have a pack of their own.`
 
-By `Chat Messages`. Metas and world bosses, Spanish. Version 2.
+By `Chat Messages`. Metas and world bosses, Spanish. Version 3.
 
 ## Chains
 
@@ -10,9 +10,9 @@ By `Chat Messages`. Metas and world bosses, Spanish. Version 2.
 Folder: Core Tyria (ES)
   Chain: Estepas Crestafulgurante: El ataque de los ogros (maps: 20)
     Note: Paquete Core Tyria (ES): Estepas Crestafulgurante: El ataque de los ogros (Estepas Crestafulgurante, mapa 20).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: The Ogre Assault 2713323, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): The Ogre Assault 2713323, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta El ataque de los ogros: hay que unirse al escuadrón. Punto de reunión: Fuerte de Crestastilla [&BFEDAAA=]
     Macro: Fuertes
@@ -23,9 +23,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Estepas Crestafulgurante: La Franja de Ojoacero (maps: 20)
     Note: Paquete Core Tyria (ES): Estepas Crestafulgurante: La Franja de Ojoacero (Estepas Crestafulgurante, mapa 20).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: The Steeleye Span 2878044, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): The Steeleye Span 2878044, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta La Franja de Ojoacero: hay que unirse al escuadrón. Reunión cerca de la Franja de Ojoacero [&BPoBAAA=]
     Macro: Murallas
@@ -36,9 +36,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Meseta de Diessa: Una fiesta de carne (maps: 32)
     Note: Paquete Core Tyria (ES): Meseta de Diessa: Una fiesta de carne (Meseta de Diessa, mapa 32).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: A Celebration of Meat 2646332, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): A Celebration of Meat 2646332, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Una fiesta de carne: hay que unirse al escuadrón. Reunión cerca del Tajo del Carnicero [&BF8BAAA=]
     Macro: Festival
@@ -47,9 +47,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Meseta de Diessa: Batallas de la Legión de la Llama (maps: 32)
     Note: Paquete Core Tyria (ES): Meseta de Diessa: Batallas de la Legión de la Llama (Meseta de Diessa, mapa 32).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Flame Legion Battles 2648312, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Flame Legion Battles 2648312, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Batallas de la Legión de la Llama: al escuadrón. Reunión cerca del Templo del Incendio [&BGIBAAA=]
     Macro: Captura
@@ -60,9 +60,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Meseta de Diessa: Asalto draga (maps: 32)
     Note: Paquete Core Tyria (ES): Meseta de Diessa: Asalto draga (Meseta de Diessa, mapa 32).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: The Dredge Assault 2649518, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): The Dredge Assault 2649518, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Asalto draga: hay que unirse al escuadrón. Reunión cerca de Cantera Riscosangre [&BMQDAAA=]
     Macro: Cantera
@@ -73,9 +73,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Campos de la Ruina: Guerras de Ogros (maps: 21)
     Note: Paquete Core Tyria (ES): Campos de la Ruina: Guerras de Ogros (Campos de la Ruina, mapa 21).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Ogre Wars 3180574, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Ogre Wars 3180574, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Guerras de Ogros: hay que unirse al escuadrón. Reunión en el frente de la Vigilancia del Desfiladero Sangriento [&BEwBAAA=]
     Macro: Vigías
@@ -86,9 +86,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Colina del Corazón de Fuego: Ataque sobre Atrox (maps: 22)
     Note: Paquete Core Tyria (ES): Colina del Corazón de Fuego: Ataque sobre Atrox (Colina del Corazón de Fuego, mapa 22).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Assault on Atrox: Uniting the Grawl 2791987, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Assault on Atrox: Uniting the Grawl 2791987, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Ataque sobre Atrox: hay que unirse al escuadrón. Reunión cerca del frente de Atrox Castrum [&BB0CAAA=]
     Macro: Grawl
@@ -99,9 +99,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Colina del Corazón de Fuego: Cruce de Buloh (maps: 22)
     Note: Paquete Core Tyria (ES): Colina del Corazón de Fuego: Cruce de Buloh (Colina del Corazón de Fuego, mapa 22).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: The Battle for Buloh Crossing 2791989, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): The Battle for Buloh Crossing 2791989, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Cruce de Buloh: hay que unirse al escuadrón. Reunión cerca de Vidius Castrum [&BBwCAAA=]
     Macro: Asedio
@@ -112,9 +112,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Colina del Corazón de Fuego: Ciudadela de la Llama (maps: 22)
     Note: Paquete Core Tyria (ES): Colina del Corazón de Fuego: Ciudadela de la Llama (Colina del Corazón de Fuego, mapa 22).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: The Battle for the Citadel of Flame and Senecus Castrum 2791971, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): The Battle for the Citadel of Flame and Senecus Castrum 2791971, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Ciudadela de la Llama: hay que unirse al escuadrón. Reunión cerca de Senecus Castrum [&BCQCAAA=]
     Macro: Castrum
@@ -125,9 +125,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Colina del Corazón de Fuego: Campaña del Pacto (maps: 22)
     Note: Paquete Core Tyria (ES): Colina del Corazón de Fuego: Campaña del Pacto (Colina del Corazón de Fuego, mapa 22).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: The Pact Campaign Against the Flame Legion 2791988, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): The Pact Campaign Against the Flame Legion 2791988, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Campaña del Pacto: hay que unirse al escuadrón. Reunión cerca del Campamento del Cerro Nevado [&BCECAAA=]
     Macro: Núcleos
@@ -138,9 +138,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Fronteras de Hierro: Devorando la Marca (maps: 25)
     Note: Paquete Core Tyria (ES): Fronteras de Hierro: Devorando la Marca (Fronteras de Hierro, mapa 25).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Devouring the Brand 2726008, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Devouring the Brand 2726008, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Devorando la Marca: hay que unirse al escuadrón. Cerca del Campamento de Vigilamarca [&BOkBAAA=]
     Macro: Aliado
@@ -153,9 +153,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Llanuras de Ashford: Batalla en la cámara (maps: 19)
     Note: Paquete Core Tyria (ES): Llanuras de Ashford: Batalla en la cámara (Llanuras de Ashford, mapa 19).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Battle in the Vault 3042678, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Battle in the Vault 3042678, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Batalla en la cámara: al escuadrón. Reunión cerca de la Hacienda del Viejo Duque (Barradin's Vaults) [&BPgGAAA=]
     Macro: Cámaras
@@ -164,9 +164,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Llanuras de Ashford: La Batalla por Ciudad Ascalon (maps: 19)
     Note: Paquete Core Tyria (ES): Llanuras de Ashford: La Batalla por Ciudad Ascalon (Llanuras de Ashford, mapa 19).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: The Battle for Ascalon City 2627031, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): The Battle for Ascalon City 2627031, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta La Batalla por Ciudad Ascalon: hay que unirse al escuadrón. Cerca de Ciudad Ascalon [&BIcBAAA=]
     Macro: Estatuas
@@ -177,9 +177,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Campos de Gendarran: Asentamiento de Ascalon (maps: 24)
     Note: Paquete Core Tyria (ES): Campos de Gendarran: Asentamiento de Ascalon (Campos de Gendarran, mapa 24).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Assault on Ascalon Settlement 2713198, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Assault on Ascalon Settlement 2713198, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Asentamiento de Ascalon: hay que unirse al escuadrón. Cerca del Asentamiento de Ascalon [&BI8BAAA=]
     Macro: Mantener
@@ -190,9 +190,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Interior Harathi: Roca Trueno (maps: 17)
     Note: Paquete Core Tyria (ES): Interior Harathi: Roca Trueno (Interior Harathi, mapa 17).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Assault on Thunder Rock 2806557, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Assault on Thunder Rock 2806557, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Roca Trueno: hay que unirse al escuadrón. Reunión cerca de Gritta Gris [&BKkAAAA=]
     Macro: Sabotaje
@@ -203,9 +203,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Colinas Kessex: noreste (maps: 23)
     Note: Paquete Core Tyria (ES): Colinas Kessex: noreste (Colinas Kessex, mapa 23).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: The Battle for Northeast Kessex Hills 2713409, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): The Battle for Northeast Kessex Hills 2713409, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta noreste de las Colinas Kessex: al escuadrón. Reunión cerca de las trincheras [&BLkDAAA=]
     Macro: Trincheras
@@ -216,9 +216,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Colinas Kessex: batalla de Fuerte Salma (maps: 23)
     Note: Paquete Core Tyria (ES): Colinas Kessex: batalla de Fuerte Salma (Colinas Kessex, mapa 23).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: The Battle of Fort Salma 2713606, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): The Battle of Fort Salma 2713606, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta batalla de Fuerte Salma: hay que unirse al escuadrón. Cerca de Fuerte Salma [&BAMAAAA=]
     Macro: Asedio
@@ -229,9 +229,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Valle de la Reina: La batalla por Beetletun (maps: 15)
     Note: Paquete Core Tyria (ES): Valle de la Reina: La batalla por Beetletun (Valle de la Reina, mapa 15).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: The Battle for Beetletun 2807147, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): The Battle for Beetletun 2807147, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta La batalla por Beetletun: hay que unirse al escuadrón. Cerca de Beetletun [&BPoAAAA=]
     Macro: Granjeros
@@ -242,9 +242,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Selvas Brisbanas: Skrittsburgo (maps: 54)
     Note: Paquete Core Tyria (ES): Selvas Brisbanas: Skrittsburgo (Selvas Brisbanas, mapa 54).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Skrittsburgh Center (meta event) 3209441, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Skrittsburgh Center (meta event) 3209441, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Skrittsburgo: hay que unirse al escuadrón. Reunión cerca de los túneles skritt [&BF8AAAA=]
     Macro: Rey
@@ -255,9 +255,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Bosque de Caledon: Campeón del Sol (maps: 34)
     Note: Paquete Core Tyria (ES): Bosque de Caledon: Campeón del Sol (Bosque de Caledon, mapa 34).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Champion of the Sun 2712594, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Champion of the Sun 2712594, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Campeón del Sol: hay que unirse al escuadrón. Reunión cerca de las cuatro bestias [&BD8BAAA=]
     Macro: Bestias
@@ -268,9 +268,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Provincia de Métrica: Potencia arrolladora (maps: 35)
     Note: Paquete Core Tyria (ES): Provincia de Métrica: Potencia arrolladora (Provincia de Métrica, mapa 35).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Power Overwhelming (meta event) 2209801, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Power Overwhelming (meta event) 2209801, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Potencia arrolladora: hay que unirse al escuadrón. Reunión cerca de la central [&BEcAAAA=]
     Macro: Gólems
@@ -281,9 +281,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Monte Vorágine: Luchar por la Espiral (maps: 39)
     Note: Paquete Core Tyria (ES): Monte Vorágine: Luchar por la Espiral (Monte Vorágine, mapa 39).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Toil for the Coil 2712863, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Toil for the Coil 2712863, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Luchar por la Espiral: al escuadrón. Reunión cerca de Gallant's Folly y la Espiral del Infinito [&BNMCAAA=]
     Macro: Trols
@@ -294,9 +294,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Pantano de las Centellas: Fuerte Cadencia (maps: 53)
     Note: Paquete Core Tyria (ES): Pantano de las Centellas: Fuerte Cadencia (Pantano de las Centellas, mapa 53).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Assault on Fort Cadence 2795001, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Assault on Fort Cadence 2795001, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Fuerte Cadencia: hay que unirse al escuadrón. Cerca de Fuerte Cadencia [&BMUBAAA=]
     Macro: Playa
@@ -307,9 +307,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Pantano de las Centellas: Djannor Legendario (maps: 53)
     Note: Paquete Core Tyria (ES): Pantano de las Centellas: Djannor Legendario (Pantano de las Centellas, mapa 53).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Danger at Fabled Djannor 3176233, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Danger at Fabled Djannor 3176233, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Djannor Legendario: hay que unirse al escuadrón. Cerca de Djannor Legendario [&BNABAAA=]
     Macro: Defensa
@@ -318,9 +318,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Pantano de las Centellas: Territorios Sagrados Zintl (maps: 53)
     Note: Paquete Core Tyria (ES): Pantano de las Centellas: Territorios Sagrados Zintl (Pantano de las Centellas, mapa 53).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Protecting the Zintl Holy Grounds 2713477, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Protecting the Zintl Holy Grounds 2713477, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Territorios Sagrados Zintl: al escuadrón. Reunión cerca de los Territorios Sagrados Zintl [&BMgBAAA=]
     Macro: Avanzadillas
@@ -331,9 +331,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Ribera Maldita: Puertas de Arah (maps: 62)
     Note: Paquete Core Tyria (ES): Ribera Maldita: Puertas de Arah (Ribera Maldita, mapa 62).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Gates of Arah 3161277, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Gates of Arah 3161277, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Puertas de Arah: hay que unirse al escuadrón. Cerca de la Cumbre del Entrometido [&BB4DAAA=]
     Macro: Marcha
@@ -346,9 +346,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Ribera Maldita: Avance sur (maps: 62)
     Note: Paquete Core Tyria (ES): Ribera Maldita: Avance sur (Ribera Maldita, mapa 62).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Pact Operation Southern Advancement 3191101, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Pact Operation Southern Advancement 3191101, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Avance sur: hay que unirse al escuadrón. Cerca del Campamento del Penitente [&BBkDAAA=]
     Macro: Campamentos
@@ -359,9 +359,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Ribera Maldita: Templo de Grenth (maps: 62)
     Note: Paquete Core Tyria (ES): Ribera Maldita: Templo de Grenth (Ribera Maldita, mapa 62).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Temple of Grenth 3011207, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Temple of Grenth 3011207, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Templo de Grenth: al escuadrón. Reunión cerca de la marcha hacia el Templo de Grenth [&BBsDAAA=]
     Macro: Marcha
@@ -372,9 +372,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Ribera Maldita: Templo de Melandru (maps: 62)
     Note: Paquete Core Tyria (ES): Ribera Maldita: Templo de Melandru (Ribera Maldita, mapa 62).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Temple of Melandru 2940412, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Temple of Melandru 2940412, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Templo de Melandru: hay que unirse al escuadrón. Cerca del Desembarcadero de Gavbeorn [&BBoDAAA=]
     Macro: Desembarcadero
@@ -387,9 +387,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Salto de Malchor: Alquímicos de Bauxita (maps: 65)
     Note: Paquete Core Tyria (ES): Salto de Malchor: Alquímicos de Bauxita (Salto de Malchor, mapa 65).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Bashing Bauxite Alchemicals 3228873, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Bashing Bauxite Alchemicals 3228873, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Alquímicos de Bauxita: al escuadrón. Cerca del lugar del accidente de los Susurros [&BKgCAAA=]
     Macro: Entrada
@@ -400,9 +400,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Salto de Malchor: Catedral de Resplandor Eterno (maps: 65)
     Note: Paquete Core Tyria (ES): Salto de Malchor: Catedral de Resplandor Eterno (Salto de Malchor, mapa 65).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Cathedral of Eternal Radiance (meta event) 3010814, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Cathedral of Eternal Radiance (meta event) 3010814, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Catedral de Resplandor Eterno: al escuadrón. Reunión cerca de la catedral de Lyssa [&BK0CAAA=]
     Macro: Sellos
@@ -413,9 +413,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Salto de Malchor: Catedral de los Céfiros (maps: 65)
     Note: Paquete Core Tyria (ES): Salto de Malchor: Catedral de los Céfiros (Salto de Malchor, mapa 65).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Cathedral of Zephyrs (meta event) 3228989, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Cathedral of Zephyrs (meta event) 3228989, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Catedral de los Céfiros: hay que unirse al escuadrón. Cerca del Altar de Tempestades [&BLACAAA=]
     Macro: Vermoth
@@ -426,9 +426,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Salto de Malchor: ¡Tropas del Pacto, en marcha! (maps: 65)
     Note: Paquete Core Tyria (ES): Salto de Malchor: ¡Tropas del Pacto, en marcha! (Salto de Malchor, mapa 65).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Pact troops, move out! 3164966, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Pact troops, move out! 3164966, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta ¡Tropas del Pacto, en marcha! Hay que unirse al escuadrón. Cerca de la Columnata Oriental [&BKkCAAA=]
     Macro: Campamentos
@@ -437,9 +437,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Salto de Malchor: El camino que conduce a Arah (maps: 65)
     Note: Paquete Core Tyria (ES): Salto de Malchor: El camino que conduce a Arah (Salto de Malchor, mapa 65).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: The Path to Arah 2713324, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): The Path to Arah 2713324, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta El camino que conduce a Arah: al escuadrón. Cerca de las Llanuras de Karst [&BKcCAAA=]
     Macro: Camino
@@ -448,9 +448,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Salto de Malchor: El camino que conduce a las ruinas (maps: 65)
     Note: Paquete Core Tyria (ES): Salto de Malchor: El camino que conduce a las ruinas (Salto de Malchor, mapa 65).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: The Road to Ruin 3174652, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): The Road to Ruin 3174652, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta El camino que conduce a las ruinas: al escuadrón. Cerca de Wren [&BKwCAAA=]
     Macro: Carretera
@@ -459,9 +459,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Estrechos de la Devastación: Templo de Balthazar (maps: 51)
     Note: Paquete Core Tyria (ES): Estrechos de la Devastación: Templo de Balthazar (Estrechos de la Devastación, mapa 51).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Central Invasion of Orr 2795013, Northern Invasion of Orr 2795024, Southern Invasion of Orr 3007267, Temple of Balthazar 2713510, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Central Invasion of Orr 2795013, Northern Invasion of Orr 2795024, Southern Invasion of Orr 3007267, Temple of Balthazar 2713510, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Templo de Balthazar: hay que unirse al escuadrón. Cerca de Fuerte Trinidad [&BO4CAAA=]
     Macro: Invasiones
@@ -474,9 +474,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Acantilados de Guaridadraga: En busca de sabiduría (maps: 26)
     Note: Paquete Core Tyria (ES): Acantilados de Guaridadraga: En busca de sabiduría (Acantilados de Guaridadraga, mapa 26).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: In Pursuit of Knowledge 2712737, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): In Pursuit of Knowledge 2712737, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta En busca de sabiduría: al escuadrón. Reunión cerca de los campamentos centrales [&BF4CAAA=]
     Macro: Campamentos
@@ -487,9 +487,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Estrecho de Gorjaescarcha: Rompiendo el hielo (maps: 30)
     Note: Paquete Core Tyria (ES): Estrecho de Gorjaescarcha: Rompiendo el hielo (Estrecho de Gorjaescarcha, mapa 30).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Breaking the Ice 3193284, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Breaking the Ice 3193284, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Rompiendo el hielo: al escuadrón. Reunión cerca de Vigilancia Enrollada [&BH0CAAA=]
     Macro: Vigía
@@ -500,9 +500,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Estrecho de Gorjaescarcha: Instigar una revolución (maps: 30)
     Note: Paquete Core Tyria (ES): Estrecho de Gorjaescarcha: Instigar una revolución (Estrecho de Gorjaescarcha, mapa 30).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Abetting a Revolution 2712822, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Abetting a Revolution 2712822, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Instigar una revolución: al escuadrón. Reunión cerca de la Madriguera de Castigo [&BHoCAAA=]
     Macro: Generales
@@ -513,9 +513,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Paso de Lornar: Un pirata insólito (maps: 27)
     Note: Paquete Core Tyria (ES): Paso de Lornar: Un pirata insólito (Paso de Lornar, mapa 27).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: An Unlikely Pirate 3222643, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): An Unlikely Pirate 3222643, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Un pirata insólito: hay que unirse al escuadrón. Reunión cerca de Jetsam Isle [&BOgAAAA=]
     Macro: Tripulantes
@@ -526,9 +526,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Paso de Lornar: Insurgencia de vapor (maps: 27)
     Note: Paquete Core Tyria (ES): Paso de Lornar: Insurgencia de vapor (Paso de Lornar, mapa 27).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Steam Insurgence 2712823, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Steam Insurgence 2712823, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Insurgencia de vapor: al escuadrón. Reunión cerca de Afgar's Steading [&BFMGAAA=]
     Macro: Portales
@@ -539,9 +539,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Cúmulos de Guaridanieve: La Garra de Koda (maps: 31)
     Note: Paquete Core Tyria (ES): Cúmulos de Guaridanieve: La Garra de Koda (Cúmulos de Guaridanieve, mapa 31).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: The Kodan Claw 3171226, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): The Kodan Claw 3171226, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta La Garra de Koda: hay que unirse al escuadrón. Cerca de la Canción del Exilio Final [&BLwAAAA=]
     Macro: Emisario
@@ -552,9 +552,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Cataratas de Linarbórea: Lago Sinmoa (maps: 29)
     Note: Paquete Core Tyria (ES): Cataratas de Linarbórea: Lago Sinmoa (Cataratas de Linarbórea, mapa 29).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Nonmoa Lake (meta event) 2648846, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Nonmoa Lake (meta event) 2648846, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Lago Sinmoa: hay que unirse al escuadrón. Cerca del Lago Sinmoa [&BEkCAAA=]
     Macro: Lago
@@ -563,9 +563,9 @@ Folder: Core Tyria (ES)
       [Squad] ¡Gracias a todos por venir!
   Chain: Colinas del Caminante: Asalta la Cúpula de Svanir (maps: 28)
     Note: Paquete Core Tyria (ES): Colinas del Caminante: Asalta la Cúpula de Svanir (Colinas del Caminante, mapa 28).
-    Note: Datos de la Guild Wars 2 Wiki (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
-    Note: Revisiones de la wiki: Assault on Svanir's Dome 2713197, datos del temporizador de eventos 3217039.
-    Note: Creado el 2026-12-25 03:39 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
+    Note: Generado a partir de las páginas de la Guild Wars 2 Wiki sobre este evento (wiki.guildwars2.com) y de la API de GW2; textos escritos para este paquete, no copiados. Traducción automática.
+    Note: Páginas de origen en la wiki (revisión): Assault on Svanir's Dome 2713197, datos del temporizador de eventos 3217039.
+    Note: Creado el 2027-01-01 23:50 UTC con tools/meta_pack (datos leídos el 2026-12-23 04:20 UTC).
     Macro: Reunión
       [Map] Meta Asalta la Cúpula de Svanir: al escuadrón. Reunión cerca de la Cúpula Svanir [&BHoBAAA=]
     Macro: Torres
